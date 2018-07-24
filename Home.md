@@ -1,6 +1,6 @@
 ## Welcome to the tomboy-ng github wiki!
 
-Get your download here folks ! https://github.com/tomboy-notes/tomboy-ng/releases/tag/v0.15
+Get your download here folks ! https://github.com/tomboy-notes/tomboy-ng/releases/tag/v0.16a
 
 This page is probably not what you are looking for. tomboy-ng's wiki is co-located with the original Tomboy Notes, [https://wiki.gnome.org/Apps/Tomboy/tomboy-ng](https://wiki.gnome.org/Apps/Tomboy/tomboy-ng).
 
