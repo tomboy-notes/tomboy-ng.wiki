@@ -1,6 +1,6 @@
 Still trying to reverse the Tomboy Sync Model
 
-Found a presentation that appeared to indicate that the Tomboy Sync worked in a different order than I thought. And different from how tomboy-ng's file sync is implemented. This might be a much better way of doing Network Sync and help us understand how the Servers like Rainy might behave. So, filling in the gaps, this looks pretty good. The slide says, and I quote, the sync is like subversion and -
+Found a [presentation](https://www.slideshare.net/mohangk/tomboy-web-sync-explained), slide 22 that appeared to indicate that the Tomboy Sync worked in a different order than I thought. And different from how tomboy-ng's file sync is implemented. This might be a much better way of doing Network Sync and help us understand how the Servers like Rainy might behave. So, filling in the gaps, this looks pretty good. The slide says, and I quote, the sync is like subversion and -
 
 * There is a running version number for the notes on the server
 * Local copy of notes are like working directory
@@ -8,10 +8,11 @@ Found a presentation that appeared to indicate that the Tomboy Sync worked in a 
 * Download changes - apply against local copy (svn up)
 * Upload local changes (svn commit).
 
-So, I postulate that the client asks the server for a list of notes, new since the clients last sync (which the client nominates). The client knows the date of its last sync and its last revision number. The list comes back wit (at least) the note ID and the revision number applying to that note. This process then happens -
-_Image to be provided from doc/ _
+So, I postulate that the client asks the server for a list of notes, new since the client's last sync (which the client nominates). The client knows the date of its last sync and its last revision number. The list comes back with (at least) the note ID and the revision number applying to that note. This process then happens -
 
-Once completed, the client needs to only upload the notes that are not mentioned in its existing local manifest.
+![Flow Chart](https://github.com/tomboy-notes/tomboy-ng/blob/master/doc/sync-v2.png)
+
+Once completed, the client needs to only upload the notes that are not mentioned in its existing local manifest. Then update its local manifest.
 
 ### The server.
 The server needs to (apart from initialisation and authorisation stuff) -
