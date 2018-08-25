@@ -15,7 +15,7 @@ So, I postulate that the client asks the server for a list of notes, new since t
 Once completed, the client needs to only upload the notes that are not mentioned in its existing local manifest. Then update its local manifest.
 
 ### The server.
-The server needs to (apart from initialisation and authorisation stuff) -
+The server needs to (apart from initialization and authorization stuff) -
 * Provide a list of notes changed since a nominated revision number.
 * Deliver a requested note.
 * Accept a list of uploaded notes.This will increment revision number.
@@ -28,3 +28,5 @@ Writes a new local mainifest unless nothing happens. By nothing I mean none of -
 * Advised server of a delete (can then empty delete section).
 * New file uploaded (add that file to main list).
 A synced client also needs to maintain the local manifest during day to day operations, if a (synced) note is deleted, it must be added to the Deleted section.
+
+Warning - totally ignoring initialization, authorization, locking and race conditions.
