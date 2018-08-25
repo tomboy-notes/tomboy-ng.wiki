@@ -20,6 +20,7 @@ The server needs to (apart from initialization and authorization stuff) -
 * Deliver a requested note.
 * Accept a list of uploaded notes.This will increment revision number.
 * Accept advise that a note (or list of notes) has been deleted locally. This will increment revision number.
+
 I do not know if it makes sense to combine all activities that inc rev no or better to let lots of number happen.
 
 The Client
@@ -29,4 +30,4 @@ Writes a new local mainifest unless nothing happens. By nothing I mean none of -
 * New file uploaded (add that file to main list).
 A synced client also needs to maintain the local manifest during day to day operations, if a (synced) note is deleted, it must be added to the Deleted section.
 
-Warning - totally ignoring initialization, authorization, locking and race conditions.
+**Warning - totally ignoring initialization, authorization, locking and race conditions.**
