@@ -9,3 +9,5 @@ This page is intended to discuss snapshot and backup models to be build into tom
     * restore that revision replacing all existing notes or
     * restore all notes that exist in the revision but not in the notes directory or
     * selectively restore one or more notes from the revision to the notes directory.
+
+* I suspect the snapshot needs to include both the config file and the sync local manifest if it exists. Implications .....
