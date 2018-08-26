@@ -12,7 +12,7 @@ So, I postulate that the client asks the server for a list of notes, new since t
 
 ![Flow Chart](https://github.com/tomboy-notes/tomboy-ng/blob/master/doc/sync-v2.png)
 
-Once completed, the client needs to only upload the notes that are not mentioned in its existing local manifest. Then update its local manifest.
+_(See note below about the "rejoining a sync" problem.)_ Once completed, the client needs to only upload the notes that are not mentioned in its existing local manifest. Then update its local manifest.
 
 ### The server.
 The server needs to (apart from initialization and authorization stuff) -
@@ -35,5 +35,12 @@ A synced client also needs to maintain the local manifest during day to day oper
 * Both store a Server ID, and a revision number. The Local Manifest also has a date of last revision. Obviously the Client Local Manifest can have a revision number equal to or less than the Server. The ID is to ensure you are talking to the right server.
 * The Local Manifest, stored next to the config file, records the ID of locally existing previously synced notes and (in a separate block) the ID of previously synced notes that have now been locally deleted. Its updated at each sync and whenever a previously synced note is deleted in the client. The list of deleted notes is flushed after each sync. The synced note entries also includes the latest revision number (but I am unsure why).
 * The Server or Remote manifest lists all the notes it has in it's 'database'. Along with the most recent revision number. Here the revision number is important, in file sync at least (where revision number corresponds to a directory), it tells us where to look for a file. 
+
+### The "rejoining a Sync" Problem
+The above model has a problem when you re-join a sync. By definition, if you are joining a sync, your revision number is zero. But you do have notes in your local directory with same ID as ones in the remote repo. The server will give you a list of every note it it has. You cannot check your notes against last updated revision number from local manifest, it does not exist. 
+
+I suspect thats why, when re-joining a Tomboy sync, you end up with a duplicate notes. Perhaps, Tomboy does not do a final check of last change dates when the downloaded notes arrive, it just assumes we have a clash. In fact, the solution is to bring down all the notes, have a look at the two last change dates and, if they match, drop the new one on the floor but use its revision number in the local manifest.
+
+_A better model might be to have the server provide a last change date along with revision number when it first sends you the diff file. However, that does involve the server parsing the notes either at run time or when the note is uploaded. I'd much rather we provided last change date as a field when uploading a note, that why the server need have no knowledge of a notes inside. For example, we could encrypt the note thus avoiding a risk of hosts poking their sticky notes into our business. Indeed, if we encrypted the notes, do we need to have authentication systems in place ......_ 
 
 **Warning - totally ignoring initialization, authorization, locking and race conditions.**
