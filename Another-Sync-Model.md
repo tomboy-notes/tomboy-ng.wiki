@@ -45,6 +45,10 @@ _A better model might be to have the server provide a last change date along wit
 
 ***
 
+### Implementation
+
+At this stage, we identify 5 object layers.
+
 1. (most of) Application, eg tomboy-ng
 1. The upper part of my sync, the bits that work with 1.), its syncgui in tomboy-ng.
 1. Part of my filesync, the bits that claim to know how to sync. Much of the logic, no file handling.
@@ -61,6 +65,9 @@ Layer 3, in tomboy-ng does not change when changing between netsync an file sync
 * function TLevel4.DownloadNotes(const DownLoads : TStringList) : boolean; // Request that all the notes mentioned in the simple list be downloaded and, if necessary, an existing note be moved to Backup.
 * function TLevel4.DeleteNote(const ID : string) : boolean; // Advise server that a note has been deleted (does this trigger a rev ??). Can it be a list of notes ?  Does this trigger a new revision.
 * function TLevel4.UploadNotes(const Uploads : TStringList) : boolean; // Push a note, or ideally, a set of notes up to server (triggering a new release).
+
+**Layer 4 interaction with Layer 5**
+Layer 4 will initiate communications, over the network, with the remote server in the case of network Sync. With file sync, it may well write directly to disk ....
  
 
 ***
