@@ -41,6 +41,29 @@ The above model has a problem when you re-join a sync. By definition, if you are
 
 I suspect thats why, when re-joining a Tomboy sync, you end up with a duplicate notes. Perhaps, Tomboy does not do a final check of last change dates when the downloaded notes arrive, it just assumes we have a clash. In fact, the solution is to bring down all the notes, have a look at the two last change dates and, if they match, drop the new one on the floor but use its revision number in the local manifest.
 
-_A better model might be to have the server provide a last change date along with revision number when it first sends you the diff file. However, that does involve the server parsing the notes either at run time or when the note is uploaded. I'd much rather we provided last change date as a field when uploading a note, that why the server need have no knowledge of a notes inside. For example, we could encrypt the note thus avoiding a risk of hosts poking their sticky notes into our business. Indeed, if we encrypted the notes, do we need to have authentication systems in place ......_ 
+_A better model might be to have the server provide a last change date along with revision number when it first sends you the diff file. However, that does involve the server parsing the notes either at run time or when the note is uploaded. I'd much rather we provided last change date as a field when uploading a note, that why the server need have no knowledge of a notes inside. For example, we could encrypt the note thus avoiding a risk of hosts poking their sticky notes into our business. Indeed, if we encrypted the notes, do we need to have authentication systems in place ...... ?_
+
+***
+
+1. (most of) Application, eg tomboy-ng
+1. The upper part of my sync, the bits that work with 1.), its syncgui in tomboy-ng.
+1. Part of my filesync, the bits that claim to know how to sync. Much of the logic, no file handling.
+1. Part of my filesync, the bit that touch the network. Does local file handling.
+1. eg the part of my filesync but this time that writes to the remote repo, in a network sync, this is the remote server.
+
+So, 4.) and 5.) communicate over the network. When the user switches between file sync and network sync, they from layer 4.) and 5.).
+
+Layer 3, in tomboy-ng does not change when changing between netsync an file sync, Layer 4 does is quite different. In a Network Sync Layer 4 communicates over the network to layer 5, the remote server.  In a filesync model, we'll keep the layers clear but obviously all are part of the same binary and source tree. But different pascal Units.
+
+**Layer 4 functions made available to (eg) Layer 3.**
+
+* function TLevel4.GetNewNotes(NoteMeta : TNoteMetaList) : boolean; // Request a list of new notes since nominated revision with, ideally, last-change-date for each. Parameter is a List of Records,[ID, RevNo, _LastChangeDate_]
+* function TLevel4.DownloadNotes(const DownLoads : TStringList) : boolean; // Request that all the notes mentioned in the simple list be downloaded and, if necessary, an existing note be moved to Backup.
+* function TLevel4.DeleteNote(const ID : string) : boolean; // Advise server that a note has been deleted (does this trigger a rev ??). Can it be a list of notes ?  Does this trigger a new revision.
+* function TLevel4.UploadNotes(const Uploads : TStringList) : boolean; // Push a note, or ideally, a set of notes up to server (triggering a new release).
+ 
+
+***
+ 
 
 **Warning - totally ignoring initialization, authorization, locking and race conditions.**
