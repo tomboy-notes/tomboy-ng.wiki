@@ -61,7 +61,7 @@ Layer 3, in tomboy-ng does not change when changing between netsync an file sync
 
 **Layer 4 functions made available to (eg) Layer 3.**
 
-* function TLevel4.GetNewNotes(NoteMeta : TNoteMetaList) : boolean; // Request a list of new notes since nominated revision with, ideally, last-change-date for each. Parameter is a List of Records,[ID, RevNo, _LastChangeDate_]
+* function TLevel4.GetNewNotes(NoteMeta : TNoteMetaList; LocRev : integer) : boolean; // Request a list of new notes since nominated revision with, ideally, last-change-date for each. Parameter is a List of Records,[ID, RevNo, _LastChangeDate_]
 * function TLevel4.DownloadNotes(const DownLoads : TStringList) : boolean; // Request that all the notes mentioned in the simple list be downloaded and, if necessary, an existing note be moved to Backup.
 * function TLevel4.DeleteNote(const ID : string) : boolean; // Advise server that a note has been deleted (does this trigger a rev ??). Can it be a list of notes ?  Does this trigger a new revision.
 * function TLevel4.UploadNotes(const Uploads : TStringList) : boolean; // Push a note, or ideally, a set of notes up to server (triggering a new release).
