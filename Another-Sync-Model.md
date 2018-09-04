@@ -4,7 +4,7 @@ Found a [presentation](https://www.slideshare.net/mohangk/tomboy-web-sync-explai
 
 * There is a running version number for the notes on the server
 * Local copy of notes are like working directory
-* When sync starts Tomboy requests changes since the latest version in its local repo
+* When sync starts Tomboy requests changes since the latest version in its local repo (sadly, further analysis says that this statement is misleading. Perhaps the slide author was simplifying ..)
 * Download changes - apply against local copy (svn up)
 * Upload local changes (svn commit).
 
