@@ -83,7 +83,11 @@ Layer 4 will initiate communications, over the network, with the remote server i
 
 ## Spec for implementation
 
-Work on an experimental sync is underway. Below are notes on its scope and responsibilities
+Work on an experimental sync is underway.
+
+https://github.com/tomboy-notes/tomboy-ng/tree/master/experimental
+
+Below are notes on its scope and responsibilities.
 
 ### Ruby script get_new_notes function
 
