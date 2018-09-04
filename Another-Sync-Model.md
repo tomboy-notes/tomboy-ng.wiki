@@ -1,4 +1,4 @@
-Still trying to reverse the Tomboy Sync Model
+Still trying to reverse engineer the Tomboy Sync Model
 
 Found a [presentation](https://www.slideshare.net/mohangk/tomboy-web-sync-explained), slide 22 that appeared to indicate that the Tomboy Sync worked in a different order than I thought. And different from how tomboy-ng's file sync is implemented. This might be a much better way of doing Network Sync and help us understand how the Servers like Rainy might behave. So, filling in the gaps, this looks pretty good. The slide says, and I quote, the sync is like subversion and -
 
