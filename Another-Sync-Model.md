@@ -19,6 +19,8 @@ _(See note below about the "rejoining a sync" problem.)_ **Once completed, the c
 
 **Issue** - How does a client know that another client has deleted a note it, the client, has locally ?  Only way I can see is that it compares its whole local note list with the server's whole local note list !   That means an extra function call to server : "give me a list of all valid notes" - I'm a bit worried about this, does it mean I still don't understand the "Tomboy Model" ??
 
+Is a better approach to get a list, from server, of all notes it has, a copy of remote manifest in other words, and make our own decisions about which ones to check ? The remote server need only fill in last-change-date for notes after nominated revision number so not a massive time penalty. 
+
 ### The server.
 The server needs to (apart from initialization and authorization stuff) -
 * Provide a list of notes changed since a nominated revision number.
