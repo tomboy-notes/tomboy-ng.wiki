@@ -12,21 +12,20 @@ So, I postulate that the client asks the server for a list of notes, new since t
 
 ![Flow Chart](https://github.com/tomboy-notes/tomboy-ng/blob/master/doc/sync-v2.png)
 
-_(See note below about the "rejoining a sync" problem.)_ **Once completed, the client needs to** 
-* Delete notes listed in current local manifest but not remote one.
-* Upload the notes that are not mentioned in its existing local manifest. 
+_(See note below about the "rejoining a sync" problem.)_ **Once completed above, the client needs to** 
+* Delete notes listed in current local manifest but not in remote one. These have been deleted by other clients. 
+* Upload the notes that are not mentioned in its existing local manifest. They have not been seen by the sync system before. Make reference to them in the new local manifest along with the new Rev Number.
 * Then update its local manifest. The local manifest should, at the end of the sync process, list all local notes present in the notes directory along with their actual revision numbers (why ?). It should list no deleted notes. 
 
-**Issue** - How does a client know that another client has deleted a note it, the client, has locally ?  Only way I can see is that it compares its whole local note list with the server's whole local note list !   That means an extra function call to server : "give me a list of all valid notes" - I'm a bit worried about this, does it mean I still don't understand the "Tomboy Model" ??
-
-Is a better approach to get a list, from server, of all notes it has, a copy of remote manifest in other words, and make our own decisions about which ones to check ? The remote server need only fill in last-change-date for notes after nominated revision number so not a massive time penalty. 
+**Issue** -  get a list, from server, of all notes it has, a copy of remote manifest in other words, and make our own decisions about which ones to check ? The remote server need only fill in last-change-date for notes after nominated revision number so not a massive time penalty. But we need all remote note IDs so we can check what notes have been deleted by other clients.
 
 ### The server.
 The server needs to (apart from initialization and authorization stuff) -
-* Provide a list of notes changed since a nominated revision number.
+* Provide a list of all notes in repo, ID and Revision Number and, in the case of notes with a later revision number than the Client's, its last-changed-date.
 * Deliver a requested note.
 * Accept a list of uploaded notes.This will increment revision number.
 * Accept advise that a note (or list of notes) has been deleted locally. This will increment revision number.
+* Maintain, in what ever way it chooses its current rev number.
 
 I do not know if it makes sense to combine all activities that inc rev no or better to let lots of number happen.
 
