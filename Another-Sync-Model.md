@@ -17,6 +17,8 @@ _(See note below about the "rejoining a sync" problem.)_ **Once completed, the c
 * Upload the notes that are not mentioned in its existing local manifest. 
 * Then update its local manifest. The local manifest should, at the end of the sync process, list all local notes present in the notes directory along with their actual revision numbers (why ?). It should list no deleted notes. 
 
+**Issue** - How does a client know that another client has deleted a note it, the client, has locally ?  Only way I can see is that it compares its whole local note list with the server's whole local note list !   That means an extra function call to server : "give me a list of all valid notes" - I'm a bit worried about this, does it mean I still don't understand the "Tomboy Model" ??
+
 ### The server.
 The server needs to (apart from initialization and authorization stuff) -
 * Provide a list of notes changed since a nominated revision number.
