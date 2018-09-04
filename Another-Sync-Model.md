@@ -43,11 +43,11 @@ A synced client also needs to maintain the local manifest during day to day oper
 * The Server or Remote manifest lists all the notes it has in it's 'database'. Along with the most recent revision number. Here the revision number is important, in file sync at least (where revision number corresponds to a directory), it tells us where to look for a file. 
 
 ### The "rejoining a Sync" Problem
-The above model has a problem when you re-join a sync. By definition, if you are joining a sync, your revision number is zero. But you do have notes in your local directory with same ID as ones in the remote repo. The server will give you a list of every note it it has. You cannot check your notes against last updated revision number from local manifest, it does not exist. 
+I (David) believe there is a problem in the Tomboy model that shows up when you re-join a sync. By definition, if you are joining a sync, your revision number is zero. But even if you do have notes in your local directory with same ID as ones in the remote repo, the server will indicate you should download every note it it has, based on revision numbers. This is how you end up with a lot of duplicate notes. 
 
-I suspect thats why, when re-joining a Tomboy sync, you end up with a duplicate notes. Perhaps, Tomboy does not do a final check of last change dates when the downloaded notes arrive, it just assumes we have a clash. In fact, the solution is to bring down all the notes, have a look at the two last change dates and, if they match, drop the new one on the floor but use its revision number in the local manifest.
+The Tomboy File sync does not store last-change-dates in the remote manifest. At present, we are considering adding a last-change-date into the remote manifest in the hope that Tomboy will ignore it and tomboy-ng will be able to do smarter and more flexible jumps between different repositories. 
 
-_A better model might be to have the server provide a last change date along with revision number when it first sends you the diff file. However, that does involve the server parsing the notes either at run time or when the note is uploaded. I'd much rather we provided last change date as a field when uploading a note, that why the server need have no knowledge of a notes inside. For example, we could encrypt the note thus avoiding a risk of hosts poking their sticky notes into our business. Indeed, if we encrypted the notes, do we need to have authentication systems in place ...... ?_
+In the case of the one network sync thats under development, its not intended to be Tomboy compatible so not an issue.
 
 ***
 
