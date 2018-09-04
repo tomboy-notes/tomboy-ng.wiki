@@ -12,7 +12,10 @@ So, I postulate that the client asks the server for a list of notes, new since t
 
 ![Flow Chart](https://github.com/tomboy-notes/tomboy-ng/blob/master/doc/sync-v2.png)
 
-_(See note below about the "rejoining a sync" problem.)_ Once completed, the client needs to only upload the notes that are not mentioned in its existing local manifest. Then update its local manifest.
+_(See note below about the "rejoining a sync" problem.)_ **Once completed, the client needs to** 
+* Delete notes listed in current local manifest but not remote one.
+* Upload the notes that are not mentioned in its existing local manifest. 
+* Then update its local manifest.
 
 ### The server.
 The server needs to (apart from initialization and authorization stuff) -
