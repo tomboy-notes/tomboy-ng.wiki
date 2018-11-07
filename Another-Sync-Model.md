@@ -1,5 +1,9 @@
 Still trying to reverse engineer the Tomboy Sync Model
 
+**Note : October, 2018. Sadly, even this model does not hold up as I require it to. Indeed, it does explain some of Tomboy's problems during sync but thats not its purpose. So, until I get around to rewriting it, please disregard it !  If you must know how tomboy-ng does its sync, please look in the source directory, sync.pas  Most of the tricky stuff is implemented there, there is no GUI, and there is a reasonably complete text description at the top of the file.**
+
+**Davo**
+
 Found a [presentation](https://www.slideshare.net/mohangk/tomboy-web-sync-explained), slide 22 that appeared to indicate that the Tomboy Sync worked in a different order than I thought. And different from how tomboy-ng's file sync is implemented. This might be a much better way of doing Network Sync and help us understand how the Servers like Rainy might behave. So, filling in the gaps, this looks pretty good. The slide says, and I quote, the sync is like subversion and -
 
 * There is a running version number for the notes on the server
