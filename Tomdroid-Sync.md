@@ -2,16 +2,8 @@
 
 Welcome to tomboy-ng's take on Tomdroid. Please be aware that its an experimental feature in tomboy-ng and its heavily dependant on what Tomdroid itself does. However, the author has been routinly using this model for a couple of weeks now on several different Android devices and so far it seems functional. He would greatly like to hear your experiences.
 
-
-```
-This is a a line of mono
-and another one
-
-```
-
-
 ### Background
-As a standalone app, `Tomdroid` works well enough but when synced to your notes  on a PC or Laptop, it really shines.  Tomdroid was built back in the Tomboy family's glory days. It worked fine doing a network sync with the Ubuntu One cloud service (although that may have been before we used that term). However, that service was withdrawn and Tomdroid  network users needed to provide their own Sync facilities. That means either running a Rainy server at home or setting up a grauphel  system. Not a trivial exercise.
+As a standalone app, Tomdroid works well enough but when synced to your notes  on a PC or Laptop, it really shines.  Tomdroid was built back in the Tomboy family's glory days. It worked fine doing a network sync with the Ubuntu One cloud service (although that may have been before we used that term). However, that service was withdrawn and Tomdroid  network users needed to provide their own Sync facilities. That means either running a Rainy server at home or setting up a grauphel  system. Not a trivial exercise.
 
 However, tomboy-ng  does not do network sync. Tomboy-ng does do a file based sync where a shared file service is visible to all parties.  Its quick and relativly simple but Tomdroid cannot be part of such a system. 
 
