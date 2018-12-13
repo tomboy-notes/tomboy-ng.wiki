@@ -9,3 +9,7 @@ There you will find quite a lot of information about both Tomboy and tomboy-ng. 
 On the other hand, here at github, you can logs bug reports and feature requests. You can download the source and maybe fix a few of those bugs or even implement one of those feature requests (pleeeease).
 
 ![Screen_1](https://github.com/tomboy-notes/tomboy-ng/blob/master/doc/gallery/Screen_1.png)
+
+![Screen_2](https://github.com/tomboy-notes/tomboy-ng/blob/master/doc/gallery/Screen_2.png)
+
+![Screen_3](https://github.com/tomboy-notes/tomboy-ng/blob/master/doc/gallery/Screen_3.png)
