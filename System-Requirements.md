@@ -1,3 +1,5 @@
+# tomboy-ng System Requirements
+
 tomboy-ng is tested on the following platforms at each release. If your experiences differ, please let us know ! The normal way to use  tomboy-ng  is the System Tray Icon, its how you interact with tomboy-ng running in the background. Those platforms that have problems, do so with the System Tray Icon !
 
 ### Linux
