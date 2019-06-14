@@ -1,12 +1,14 @@
-
 # Building tomboy-ng
 
 This page is about building tomboy-ng from source and contributing to its development. **Important** - **You do not need to do any of this** to just use tomboy-ng, a key feature is its absolute minimal requirements at install time.
+
+Don't edit this wiki page, its generated from a note in tomboy-ng's doc dir.
 
 Tomboy-ng is built on Linux, Windows or Mac using (see instructions below for installing) -
 * Free Pascal Compiler - https://freepascal.org/ - version 3.0.4 or later.
 * Lazarus - https://www.lazarus-ide.org/ - version 2.0 (or 1.8.4 if you really must, it will require some patches).
 * kcontrols - https://bitbucket.org/tomkrysl/kcontrols - apply the patch in tomboy-ng's patches directory. Failure to apply will mess with copying and pasting formated text.
+* At present, Linux users should apply the patch, use_AppInd_3, from patches dir to fix an upstream issue where LCL prefers to use libappindicator1 over libappindicator3 is both are available. This affect newer OSs that have been upgraded.
 
 ### Pascal ?
 Pascal as a computer language is quite old, in the early days of the PC it went toe to toe with C and lost. But it still has quite a following and current estimates place it in the top twenty languages (source ?). Today, Object Pascal is a very functional object orientated language that drives Delphi and its cross platform open source rival, Lazarus.
@@ -23,5 +25,11 @@ Lazarus will want to rebuild itself and restart, say yes, please do!  You can no
 
 Its also possible, and sometimes a good idea to build Lazarus from source. See the Lazarus wiki for more information.
 
+### Building Releases
+This intended for production releases, not DIY. The author has a Linux box that has FPC 3.0.4 setup to build 32 and 64bit Linux and Windows binaries. In the 'package' directory, there is a script that does so. That some script makes a 32bit and 64bit deb files and a directory containing windows binaries along with necessary files to make a Windows installer. Another script, that must be run as root (??) will make RPMs (using the debs as input) that are suitable for RedHat systems.
 
+Take the Windows Win_Pre{$ver} directory to a windows machine that has the Installer Maker (ISS) and double click the .iss file to make the Windows installers.
 
+The Mac kits are made on a Sierra Mac, again using a script.
+
+ 
