@@ -1,4 +1,3 @@
-# In Your Language
 
 <sub>This is a tomboy-ng doc for the Github Wiki. Its generated from a note in the tomboy-ng doc dir, don't edit the wiki directly.</sub>
 
@@ -14,7 +13,7 @@ At the time of writing, we have only Spanish (Application Translations and Help 
 Tomboy-ng should detect the local language settings of your computer and, if it can, will replace the English content with something more appropriate. If this does not happen, or you need to override its decision, you can manually tell tomboy-ng to display  in one of its supported languages using the two letter language code. For example, to display in Spanish, you would start tomboy-ng with this command :
 
 ```
-tomboy-ng --language=es <enter>
+tomboy-ng --lang=es <enter>
 
 ```
 
@@ -38,8 +37,6 @@ Tomboy-ng is quite a young application and its still evolving quite rapidly. Sad
 Similar approaches apply to the help notes, they appear with a .note extension in the /doc directory. Be aware that not all notes in that directory and Help Notes, little point in translating ones that don't appear when you click 'Help' in main menu. If there is an existing translation, it will be XX_notes.zip where XX is your language code.
 
 Post an issue message on the git site or the tomboy mailing list if you need any help.
-
-
 
 
 
