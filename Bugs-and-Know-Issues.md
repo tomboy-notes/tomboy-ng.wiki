@@ -20,20 +20,18 @@ Reports of your experiences are very welcome !
 We don't do multilevel bullets.
 Tabs do not work like real tabs should.
 
-## Here is a todo list (updated 2019/02/19)
+## Here is a todo list (updated 2019/10/12)
 
 Recent fixes show as strikeout.
 
-* ~~Dark Theme works on Linux and, as much as is currently possible, on Windows.~~
 * Embed images in a note. Technically something we can now do, indeed, some users have noted they can paste an image in there now but it does not last over a save / reload cycle. Images will break compatibility with old Tomboy and probably Tomdroid, so it will have to be optional. Will have to invent a means to save those images and, of course, work with the recover and archive models. Hmm....
 *  Stop house keeping from moving viewport.
 * Multilevel Bullets.
 * Restoring cursor position on note load.
-* Add ~~menus to search window~~ ?   Is this an alternative to splash screen  for RedHat users who have not installed Top Icons  and the approriate appindicator library ?
 * Network Sync
 * Links to other notes should be case insensitive. At present, the search is case insensitive, but the user's text is changed to whatever the other note's text actually is.
-* ~~Sort out keyboard shortcuts and maybe even document ?~~  See help notes.
 * When user chooses to download the help notes in their own language (if available) its dependant on some OS issues. Won't work on Windows 7 and won't work on a Mac that does not have wget installed.
+* Dark theme is less than perfect on Windows and unknown on Mac.
 
 
 ### Long term 'maybe' stuff
@@ -42,14 +40,3 @@ Recent fixes show as strikeout.
 * Import ability. Import a directory of Tomboy notes. Import other formats.
 * Revise controls, at present modeled on Tomboy, we can improve.
 * Install models - Flatpack, Snap etc ?.
-
-
-
-
-
-
-
-
-
-
-
