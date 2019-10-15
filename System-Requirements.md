@@ -5,7 +5,7 @@
 tomboy-ng is tested on **Linux, Mac and Windows**  platforms at each release. If your experiences differ, please let us know ! 
 
 ### Linux
- Should work on all Linux systems but some systems using Gnome as the desktop require additional steps to see the System Tray Icon. As a general rule, I suggest you download the appropriate file to a local disk, and then either double click it or tackel it at the command line. Downloading directly into a applications like "Software Installer" is risky as you don't see any error or warning messages, it may fail silently.
+ Should work on all Linux systems but some systems using Gnome as the desktop require additional steps to see the System Tray Icon. As a general rule, I suggest you download the appropriate file to a local disk, and then either double click it or tackle it at the command line. Downloading directly into a applications like "Software Installer" is risky as you don't see any error or warning messages, it may fail silently.
 
 **Ubuntu** - generally, all  work fine. Tested against 16.04 Ubuntu Gnome, 16.04 Ubuntu Mate, 18.04 Ubuntu, 18.04 Ubuntu Mate, 18.04 XUbuntu, 19.04 Ubuntu Gnome and 19.04 Ubuntu Mate. Just download the appropriate DEB file and install using gdebi (not, I emphasis, the Software Centre, you should install gdebi if you don't already have it!)
 
@@ -28,7 +28,7 @@ sudo rpm -Uv tomboy-ng_0.24-2.amd64.rpm
 ```
 
 
-**Mageia** - Mate, XFCE and KDE work fine. Mageia Gnome has problems displaying the System Tray Icon, see Linux Gnome Systems below. Mageia with Enlightenment TBD.  
+**Mageia** - Mate, XFCE and KDE work fine. Mageia Gnome has problems displaying the System Tray Icon, see Linux Gnome Systems below. Mageia with Enlightenment works but requires you to activate the System Tray, Settings->Modules and then scroll down until you find "System Tray" and enable it. Now, you need to assign the System Tray to a Shelf, open the appropriate Shelf, click Add, find the System Tray and choose it. Sadly, Enlightenment still has a problem, instead of tomboy-ng's painfully cheery bright green icon, you see a white triangular warning icon. But it works.  
 
 **Fedora** (28, 29, 30) works fine with Plasma, XFce, LXQt but the default Gnome has the "Gnome Issue", see Linux Gnome Systems below.
 
@@ -56,7 +56,12 @@ As mentioned above, some Gnome based Linux systems have issues with Tomboy user'
 
 Early Debian needed just LibAppIndicator3 installed but all the rest need both LibAppIndicator3 and TopIconsPlus (or similar). Neither are hard but its tedious.
 
-**LibAppIndicator3** can be installed using your distros normal package manager. Might be called libappindicator3 libappindicator3-1, libappindicator-gtk3 depending on your distribution. If you cannot look it up, it will do no harm to try each in turn until you hit it lucky .
+**LibAppIndicator3** can be installed using your distros normal package manager. Sadly, distro maintainers use different names for this library, here are the ones I know about -
+* libappindicator3 - Slackware, NetBSD)
+* libappindicator3-1 - openSUSE and Debian [-based]
+* libappindicator-gtk3 - Arch, ALT, CentOS and Fedora, RedHat
+* libappindicator3_1 - all Mandrake/Mandriva derivatives -- Mageia,  OpenMandriva, PCLinuxOS, Rosa
+
 
 **The TopIcon Gnome Extension.** To install any Gnome Extension, first you must must add a Extension to your browser, I use Firefox, I believe this also works with Chrome and I expect other major browsers. It all appears a bit clumsy but does work. You don't need an account on the Gnome Extensions page.
 
