@@ -9,7 +9,8 @@
 * Control-4 : huge font
 
 ### Windows / Linux
-* Control-Q : Quit tomboy-ng - Not yet implemented !
+* Control-Q : Quit tomboy-ng !
+* Control-N : New Note.
 * Control-X : Cut the selected text and copy it to the Clipboard.
 * Control-C : Copy the selected text to the Clipboard. 
 * Control-V : Paste the contents of the Clipboard into the current note.
@@ -30,6 +31,7 @@
 
 ### Mac
 _(Where Option key is also the Alt key)_
+* Command-Q : Quit out of tomboy-ng !
 * Command-X : Cut the selected text and copy it to the Clipboard.
 * Command-C : Copy the selected text to the Clipboard. 
 * Command-V : Paste the contents of the Clipboard into the current note.
