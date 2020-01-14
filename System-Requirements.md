@@ -5,7 +5,9 @@
 tomboy-ng is tested on **Linux, Mac and Windows**  platforms at each release. If your experiences differ, please let us know ! 
 
 ### Linux
- Should work on all Linux systems but Linux systems  vary.  And we now have tomboy-ng for Linux built with two different widget sets, GTK2 or Qt5.  Generally, always better to download the appropriate file and install using the text based command, rpm or apt. RPM based systems, should be installed with the rpm command, not yum or dnf. Deb systems should use apt (or gdebi), but not apt-get. Many systems want you to use their GUI installer, typically called "Software", we have had issues with these apps not resolving dependencies. At the bottom of this page, there is a note for people who cannot use debs or rpm installs.
+ Should work on all Linux systems but Linux systems  vary.  And we now have tomboy-ng for Linux built with two different widget sets, GTK2 or Qt5.  Generally, always better to download the appropriate file and install using the text based command, rpm or apt. RPM based systems, should be installed with the rpm command, not yum or dnf. Deb systems should use apt (or gdebi), but not apt-get. Many systems want you to use their GUI installer, typically called "Software", we have had issues with these apps not resolving dependencies.  
+
+Please read further down for notes relating to your specific Linux distribution/desktop.
 
 
 **The Gnome 3 Workaround**
@@ -27,7 +29,7 @@ sudo rpm -i ./tomboy-ng-0.25-2.amd64.rpm [enter]       -- note Qt5 version has a
 ```
 
 
-**Ubuntu** - generally, all  work fine. Tested against 16.04 Ubuntu Gnome, 16.04 Ubuntu Mate, 18.04 Ubuntu Mate, 18.04 XUbuntu, 19.10 Ubuntu Gnome, Plasma,  Cinnamon and XFCe.  Budgie appears to have a problem with the Qt5 variety, no idea why so use the default GTK one if you use Budgie.  Otherwise, new installs on (eg) Ubuntu 19.10 save some usefull diskspace by using the Qt5 variety. If you use 18.04, then stick with the GTK2 variety, its Qt5 is too old.
+**Ubuntu** - generally, all  work fine. Tested against 16.04 Ubuntu Gnome, 16.04 Ubuntu Mate, 18.04 Ubuntu Mate, 18.04 XUbuntu, 19.10 Ubuntu Gnome, Plasma,  Cinnamon and XFCe.  Budgie appears to have a problem with the Qt5 variety, no idea why so use the default GTK one if you use Budgie.  Otherwise, new installs on (eg) Ubuntu 19.10 save some useful diskspace by using the Qt5 variety. If you use 18.04, then stick with the GTK2 variety, its Qt5 is too old.
 
 Again, I recommend downloading the file and using the apt command (note the './' in front of the filename, you must explicitly state the location of the file, else apt will look in its own repositories).
 
@@ -42,7 +44,7 @@ sudo apt install ./tomboy-ng-0.25-2.amd64Qt.rpm [enter]
 
 **Linux Mint** 19.2 Cinnamon.
 
-**Mageia** - Mate, XFCE and KDE (ie Plasma) work fine. Mageia Gnome needs Gnome 3 Workaround as mentioned above.  Mageia with Enlightenment works better with Qt5 (requires you to activate the System Tray, Settings->Modules and then scroll down until you find "System Tray" and enable it. Now, you need to assign the System Tray to a Shelf, open the appropriate Shelf, click Add, find the System Tray and choose it.)  Sadly, Enlightenment  in the GTK variety still has a problem, instead of tomboy-ng's painfully cheery bright green icon, you see a white triangular warning icon. But it works. 
+**Mageia** - Mate, XFCE and KDE (ie Plasma) work fine. Mageia Gnome needs Gnome 3 Workaround as mentioned above.  Mageia with Enlightenment works better with Qt5 (requires you to activate the System Tray, Settings->Modules and then scroll down until you find "System Tray" and enable it. Now, you need to assign the System Tray to a Shelf, open the appropriate Shelf, click Add, find the System Tray and choose it.)  Sadly, Enlightenment  in the GTK variety still has a problem, instead of tomboy-ng's icon, you see a white triangular warning icon. But it works. 
  
 
 ```
@@ -51,6 +53,13 @@ su -c "rpm -Uv tomboy-ng_0.25-2.amd64.rpm"
 
 ```
 
+
+**openSuse**
+Leap is best used with the default GTK version, its QT5 libraries apparently have issues. Tumbleweed on the other hand is probably better using the QT5 version. 
+
+**Linux non package install**
+MXLinux may fit into this category.
+Linux users who cannot use either the rpm or deb packages can use just a .tgz file. They contain just the binary and a few ancillary files.  You can (and must) put the binary (tomboy-ng) somewhere suitable where you can find it to start manually. There is a very early developmental and limited script that will do a basic install but it may not work for your system. It does **not** need root access. If you need help setting up icons and desktop files, please ask on github or the tomboy-ng mailing list.
 
 ### Windows.
 As of v0.22 of tomboy-ng, there is one installer that installs either the 64 or 32bit version. It has been tested on a 32bit Vista and a 64bit Windows 10 Pro and should work on anything between. Note the green tomboy-ng System Tray Icon is sometimes hidden along with some others (to avoid clutter ?). Click the ^ icon to see them all.
@@ -74,5 +83,4 @@ Windows, sigh. Windows does not share well so I have provided a bundled hunspell
 ### Other Operating Systems
 tomboy-ng is built using FPC, Lazarus and KControls. As all three are known to work well on a number of other platforms, its  likely tomboy-ng could be made to as well. Please express your interest. Possible targets might include Rasperian, FreeBSD, Sparc .....
 
-### Linux non package install
-Linux users who cannot use either the rpm or deb packages can use just a .gz file. They contain just the binary, you can (and must) put it somewhere suitable where you can find it to start manually. Or tuck it out of the way and set up your startup system to start it automatically, typically Control Panel - > Startup Applications. If you use the .gz files, you will need to restore the executable bit before using it, eg chmod u+x tomboy-ng.   If you need help setting up icons and desktop files, please ask on github ot the tomboy-ng mailing list.
+
