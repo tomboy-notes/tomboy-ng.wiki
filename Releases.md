@@ -43,9 +43,9 @@ generally, all work fine but earlier distributions should use GTK2 and recent th
 * 19.10 Ubuntu Gnome, Plasma, Cinnamon and XFCe works best with the Qt5 version [64bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.26/tomboy-ng_0.26-0_amd64Qt.deb) but there is no 32bit version available.
 * 19.10 Budgie appears to have a problem with the Qt5 variety, no idea why so use the default GTK version if you use Budgie [32bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.26/tomboy-ng_0.26-0_amd32.deb) or [64bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.26/tomboy-ng_0.26-0_amd64.deb). 
 
-Again, I recommend downloading the file and using the apt command (note the './' in front of the filename, you must explicitly state the location of the file, else apt will look in its own repositories).
+I recommend downloading the file and using the apt command (note the './' in front of the filename, you must explicitly state the location of the file, else apt will look in its own repositories). On U16.04 however you should use gdebi rather than apt to install.
 
-`sudo apt install ./tomboy-ng-0.25-2.amd64Qt.rpm [enter]`
+`sudo apt install ./tomboy-ng_0.26-0_amd64.deb [enter]`
 
 ### Fedora
 
