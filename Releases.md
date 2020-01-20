@@ -33,15 +33,15 @@ Tested on a Mac Sierra Powerbook. Use the 64bit (Cocoa) file unless you are runn
 or this one if you have slow hardware and an older OS - https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.26/tomboy-ng64_0.26.dmg
 
 ### Linux
-Linux users need to be a bit careful about which version they download. With quite a range of Distributions,  Desktops, 32bit and 64bit and KDE2 v. Qt5 to cater for, its not easy !
+Linux users need to be a bit careful about which version they download. With quite a range of Distributions,  Desktops, 32bit and 64bit and GTK2 v. Qt5 to cater for, its not easy !
 Here I try to advise you which to use but you may well have a good reason to do otherwise with, for example, the GTK2 and Qt5 decision.
 
 ### Ubuntu
 generally, all work fine but earlier distributions should use GTK2 and recent the Qt5 based version. 
-* 16.04 Use GTK2 version but the deb install depends on something that was not thought of back then, so try and struggle through with the use the tgz file for now [32bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.26/tomboy-ng32-0.26.tgz) or [64bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.26/tomboy-ng64-0.26.tgz)
-* 18.04 Ubuntu Mate, 18.04 [32bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.26/tomboy-ng_0.26-0_amd32.deb) or [64bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.26/tomboy-ng_0.26-0_amd64.deb), 
-* 19.10 Ubuntu Gnome, Plasma, Cinnamon and XFCe. [64bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.26/tomboy-ng_0.26-0_amd64Qt.deb).
-* 19.10 Budgie appears to have a problem with the Qt5 variety, no idea why so use the default GTK one if you use Budgie [32bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.26/tomboy-ng_0.26-0_amd32.deb) or [64bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.26/tomboy-ng_0.26-0_amd64.deb). 
+* 16.04 Use GTK2 version but the deb install depends on something that was not thought of back then, so try and struggle through with the use the tgz file for now [32bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.26/tomboy-ng32-0.26.tgz) or [64bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.26/tomboy-ng64-0.26.tgz) We may have a better solution soon.
+* 18.04 Ubuntu Mate, 18.04 Gnome - please use the GTK2 version [32bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.26/tomboy-ng_0.26-0_amd32.deb) or [64bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.26/tomboy-ng_0.26-0_amd64.deb), 
+* 19.10 Ubuntu Gnome, Plasma, Cinnamon and XFCe works best with the Qt5 version [64bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.26/tomboy-ng_0.26-0_amd64Qt.deb) but there is no 32bit version available.
+* 19.10 Budgie appears to have a problem with the Qt5 variety, no idea why so use the default GTK version if you use Budgie [32bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.26/tomboy-ng_0.26-0_amd32.deb) or [64bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.26/tomboy-ng_0.26-0_amd64.deb). 
 
 Again, I recommend downloading the file and using the apt command (note the './' in front of the filename, you must explicitly state the location of the file, else apt will look in its own repositories).
 
