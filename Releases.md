@@ -38,6 +38,7 @@ Here I try to advise you which to use but you may well have a good reason to do 
 
 ### Ubuntu
 generally, all work fine but earlier distributions should use GTK2 and recent the Qt5 based version. 
+* 16.04 Use GTK2 version but the deb install depends on something that was not thought of back then, so try and struggle through with the use the tgz file for now.[32bit](https://github.com/tomboy-notes/tomboy-ng/releases/latest/tomboy-ng32-0.26.tgz) or [64bit](https://github.com/tomboy-notes/tomboy-ng/releases/latest/tomboy-ng64-0.26.tgz)
 * 18.04 Ubuntu Mate, 18.04 [32bit](https://github.com/tomboy-notes/tomboy-ng/releases/latest/tomboy-ng_0.26-0_amd32.deb) or [64bit](https://github.com/tomboy-notes/tomboy-ng/releases/latest/tomboy-ng_0.26-0_amd64.deb), 
 * 19.10 Ubuntu Gnome, Plasma, Cinnamon and XFCe. [64bit](https://github.com/tomboy-notes/tomboy-ng/releases/latest/tomboy-ng_0.26-0_amd64Qt.deb).
 * 19.10 Budgie appears to have a problem with the Qt5 variety, no idea why so use the default GTK one if you use Budgie [32bit](https://github.com/tomboy-notes/tomboy-ng/releases/latest/tomboy-ng_0.26-0_amd32.deb) or [64bit](https://github.com/tomboy-notes/tomboy-ng/releases/latest/tomboy-ng_0.26-0_amd64.deb). 
