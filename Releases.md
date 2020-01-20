@@ -32,7 +32,7 @@ Tested on a Mac Sierra Powerbook. Use the 64bit (Cocoa) file unless you are runn
 
 or this one if you have slow hardware and an older OS - https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.26/tomboy-ng64_0.26.dmg
 
-### Linux
+## Linux
 Linux users need to be a bit careful about which version they download. With quite a range of Distributions,  Desktops, 32bit and 64bit and GTK2 v. Qt5 to cater for, its not easy !
 Here I try to advise you which to use but you may well have a good reason to do otherwise with, for example, the GTK2 and Qt5 decision.
 
