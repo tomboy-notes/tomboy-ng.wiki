@@ -49,4 +49,19 @@ I recommend downloading the file and using the apt command (note the './' in fro
 
 ### Fedora
 
+stuff....
+
+### OpenSuse
+ 
+stuff ....
+
+### Mageia 
+
+more stuff ...
+
+### Linux Mint
+
+....
+
+
 
