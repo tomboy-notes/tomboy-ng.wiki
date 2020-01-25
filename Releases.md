@@ -1,5 +1,7 @@
 # Release page
 
+**tomboy-ng notes v0.26, Jan 2020**
+
 <sub>Dont edit this file, its generated from Releases.note in doc dir, converted to md and processed by releasepage tool.</sub>
 
 Downloads and information for specific platforms further down the page.
