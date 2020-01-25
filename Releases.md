@@ -1,6 +1,4 @@
-# Release page - tomboy-ng notes.
-
-This is an experimental releases page, please take no notice of it. The tomboy-ng releases are at https://github.com/tomboy-notes/tomboy-ng/releases/latest
+# Release page
 
 <sub>Dont edit this file, its generated from Releases.note in doc dir, converted to md and processed by releasepage tool.</sub>
 
@@ -26,7 +24,9 @@ tomboy-ng is available for Linux, Mac and Windows.
 ### Windows
 Tested on 32bit Windows 7 and 64bit Windows 10.  Windows users should download the Windows Installer, **the .exe file**, it works for both 32 and 64bit installs.  Windows Defender will (quite rightly) tell you it stopped an unrecognised app, warning its risky. Click "More Info" and you will see a "Run Anyway". Now you will be asked if you want to allow an unknown publisher (me!) to change your device. If you do, click yes.
 
-**Download this**  https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.26/tomboy-ng-setup-0.26a.exe
+**Download this**  https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.26/tomboy-ng-setup-0.26b.exe
+
+Note the above file is version 0.26b - the 'b' being yet another post release release. It contains code to better detect and report on a bug that prevents Windows tomboy-ng from saving.  If you see an error message, please report it.
 
 **MacOSX**
 Tested on a Mac Sierra Powerbook. Use the 64bit (Cocoa) file unless you are running relatively old (and slow) hardware. The 32bit Carbon based one will not work on the newest MasOS but is somewhat faster. Install by double clicking the .dmg file and drag the tomboy-ng icon into the nearby Applications Folder. First time users will need to control click the tomboy-ng icon in Applications and select "Open". Have had a report of difficulties with that first start, even with the Control Click, please report !
@@ -62,11 +62,11 @@ Again, please download the appropriate file and install using the apt command, a
 ### Debian
 For old stable and distros based on it (e.g, MX Linux 18.x), you will need to use the [tgz 32bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.26/tomboy-ng32-0.26.tgz) or [tgz 64bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.26/tomboy-ng-0.26.tgz) because the deb packages depend on something that did not exist back then. 
 
-Debian Gnome - Recent Gnome versions block the System Tray icon so you need to use tomboy-ng in a slightly different way. The first time you start tomboy-ng, click "Activities", top left and look for the yellow tomboy-ng icon on your dock. Right click it and choose add to favourites. You can now 'Hide' the tomboy-ng splash screen and activate tomboy-ng at any time directly from the dock.  To really close tomboy-ng, click the tomboy-ng icon in the dock, tomboy-ng's search box opens, click 'Menu' and 'close'.  If you prefer, you can install the Gnome extension TopIcons and libappindicator3 but its not worth the effort. Do not use the Qt5 version as its incompatible with Wayland but the [GTK2 32bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.26/tomboy-ng_0.26-0_i386.deb) or [GTK2 64bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.26/tomboy-ng_0.26-0_amd64.deb) will work fine 
+**Debian Gnome** - Recent Gnome versions block the System Tray icon so you need to use tomboy-ng in a slightly different way. The first time you start tomboy-ng, click "Activities", top left and look for the yellow tomboy-ng icon on your dock. Right click it and choose add to favourites. You can now 'Hide' the tomboy-ng splash screen and activate tomboy-ng at any time directly from the dock.  To really close tomboy-ng, click the tomboy-ng icon in the dock, tomboy-ng's search box opens, click 'Menu' and 'close'.  If you prefer, you can install the Gnome extension TopIcons and libappindicator3 but its not worth the effort. Do not use the Qt5 version as its incompatible with Wayland but the [GTK2 32bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.26/tomboy-ng_0.26-0_i386.deb) or [GTK2 64bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.26/tomboy-ng_0.26-0_amd64.deb) will work fine 
 
-Debian XFCE - may also fail to show the System Tray Icon, at this stage, my best advice is create a desktop launcher and use it to activate tomboy-ng as mentioned above. You may use either the [Qt5 64bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.26/tomboy-ng_0.26-0_amd64Qt.deb) or [GTK2 32bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.26/tomboy-ng_0.26-0_i386.deb) or [GTK2 64bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.26/tomboy-ng_0.26-0_amd64.deb).
+**Debian XFCE** - may also fail to show the System Tray Icon, at this stage, my best advice is create a desktop launcher and use it to activate tomboy-ng as mentioned above. You may use either the [Qt5 64bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.26/tomboy-ng_0.26-0_amd64Qt.deb) or [GTK2 32bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.26/tomboy-ng_0.26-0_i386.deb) or [GTK2 64bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.26/tomboy-ng_0.26-0_amd64.deb).
 
-Debian Plasma - works fine. Being Qt based, the  [Qt5 64bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.26/tomboy-ng_0.26-0_amd64Qt.deb) makes sense.
+**Debian Plasma** - works fine. Being Qt based, the  [Qt5 64bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.26/tomboy-ng_0.26-0_amd64Qt.deb) makes sense.
 
 I recommend downloading the file and using the apt command (note the './' in front of the filename, you must explicitly state the location of the file, else apt will look in its own repositories). On U16.04 however you should use gdebi rather than apt to install.
 
@@ -122,7 +122,6 @@ su -c "rpm -e tomboy-ng"
 su -c "rpm -Uv tomboy-ng_0.25-2.amd64.rpm"
 
 ```
-
 
 
 
