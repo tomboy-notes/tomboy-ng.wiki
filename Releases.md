@@ -28,7 +28,7 @@ Tested on 32bit Windows 7 and 64bit Windows 10.  Windows users should download t
 
 **Download this**  https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.26/tomboy-ng-setup-0.26c.exe
 
-Note the above file is version 0.26b - the 'b' being yet another post release release. It contains code to better detect and report on a bug that prevents Windows tomboy-ng from saving.  If you see an error message, please report it.
+Note the above file is version 0.26c - the 'c' being yet another post release release. It contains code to better detect and report on a bug that prevents Windows tomboy-ng from saving.  If you see an error message, please report it.
 
 **MacOSX**
 Tested on a Mac Sierra Powerbook. Use the 64bit (Cocoa) file unless you are running relatively old (and slow) hardware. The 32bit Carbon based one will not work on the newest MasOS but is somewhat faster. Install by double clicking the .dmg file and drag the tomboy-ng icon into the nearby Applications Folder. First time users will need to control click the tomboy-ng icon in Applications and select "Open". Have had a report of difficulties with that first start, even with the Control Click, please report !
