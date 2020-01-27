@@ -26,7 +26,7 @@ tomboy-ng is available for Linux, Mac and Windows.
 ### Windows
 Tested on 32bit Windows 7 and 64bit Windows 10.  Windows users should download the Windows Installer, **the .exe file**, it works for both 32 and 64bit installs.  Windows Defender will (quite rightly) tell you it stopped an unrecognised app, warning its risky. Click "More Info" and you will see a "Run Anyway". Now you will be asked if you want to allow an unknown publisher (me!) to change your device. If you do, click yes.
 
-**Download this**  https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.26/tomboy-ng-setup-0.26b.exe
+**Download this**  https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.26/tomboy-ng-setup-0.26c.exe
 
 Note the above file is version 0.26b - the 'b' being yet another post release release. It contains code to better detect and report on a bug that prevents Windows tomboy-ng from saving.  If you see an error message, please report it.
 
