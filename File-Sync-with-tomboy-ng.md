@@ -1,7 +1,7 @@
 
 _This about file syncing between Linux, Windows and Mac computers. See a separate document that talks about syncing to Tomdroid._
  
-Synchronising your tomboy-ng (and/or Tomboy) notes can be a very useful thing. Do it properly and all your notes on all your computers are the same. And you have a backup strategy for your note too !  Remember that the value of syncing is closely related to how often you do it !
+Synchronising your tomboy-ng (and/or Tomboy) notes can be a very useful thing. Do it properly and all your notes on all your computers are the same. And you have a backup strategy for your notes too !  Remember that the value of syncing is closely related to how often you do it !
  
 At present, tomboy-ng supports only **file sync**. That is, it syncs to a shared file system. It works identically between the three supported platforms, Linux, Windows and Mac. Note that tomboy-ng does not, yet, use a network sync protocol (as Tomboy does).
 
@@ -23,7 +23,9 @@ If, even after seeing the differences between the two versions, you still cannot
 Note, when resolving clashes, there are also several "do all" buttons that will be applied to the remainder of this sync run. Remote, Local, newest, oldest, if you feel brave, click one.
 
 ### Automatic Syncing
-Tomboy does automatic, behind the scenes syncing. As yet, tomboy-ng does not. This is in part because I am still insufficiently sure of the sync engines trustworthiness ! You tell me ....
+New on v0.27, tomboy-ng does automatic, behind the scenes syncing. Obviously only if you have setup sync and the necessary shared file system is available. Settings->Sync and tick the box. It will sync about 15 seconds after startup and then hourly. If it encounters a note clash, the usual window will still popup showing the differences between the two notes allowing you to decide. If it cannot sync, because, perhaps, you have disconnected the shared drive, again a popup windows will advise you, you can either fix the problem and press Retry or, if you press Cancel, syncing will not be attempted again until you either restart tomboy-ng or 'bounce' the Auto Sync setting.
+
+If you are like me and need constant reassurance that things are working, you can see details of most recent sync in the Search Window's status bar.
 
 ### Rejoining a Repository
 Tomboy would struggle when you had occasion to re-joing a repo you have used in the past. It would spot a whole lot of notes with the same ID but not have the repository data to know how to handle them, they would all be labled as clashes. To solve this, tomboy-ng looks at the last change date, accurate to the micro second and decides that two notes with the same ID and the same last change date should be assumed to be identical. Its a pretty good bet. Now, this process can be a bit slow so we keep additional data in the remote manifest. However, if you use Tomboy in the same repo, it will drop that extra data and re-joining a repo will be slow. Not usually a problem ...
