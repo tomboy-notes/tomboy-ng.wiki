@@ -4,6 +4,13 @@ tomboy-ng is tested on **Linux, Mac and Windows**  platforms at each release. If
 
 **Notes about each specific platform can be found on the https://github.com/tomboy-notes/tomboy-ng/wiki/Releases page.**
 
+### Hardware
+tomboy-ng is relatively light in hardware demands. Its tested on a range of system including 
+* An 2011 Atom powered Netbook (running linux).
+* VMs running Ubuntu 16.04 through to current, Fedora, oSuse Leap and Mageia running currently supported releases.
+* Windows Vista and Windows 10
+* An aging PowerBook running MacOS Sierra.
+
 ### Spelling
 Spelling was a new feature in v0.14. A major design goal of tomboy-ng is to keep things small so the spelling capabilities are, as much as possible provided by libraries and dictionaries already likely to be on your computer. But you might need to help tomboy-ng a little in finding them. "Out of the box" spelling is not configured and won't work. You need to go the the config page, select the "spell" tab and, firstly, see if tomboy can find what it needs. If so, save and all is good. If not, you need to be come involved ! Keep reading....
 
