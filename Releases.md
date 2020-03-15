@@ -38,7 +38,7 @@ Generally, all work fine but earlier distributions should use GTK2 and recent on
 * 18.04 Ubuntu Mate, 18.04 Gnome - please use the GTK2 version [32bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.27/tomboy-ng_0.27-0_i386.deb) or [64bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.27/tomboy-ng_0.27-0_amd64.deb) 
 * 19.10 Ubuntu Gnome, Plasma, Cinnamon and XFCe works best with the Qt5 version [64bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.27/tomboy-ng_0.27-0_amd64Qt.deb) but as there is no 32bit version available, [GTK2 32bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.27/tomboy-ng_0.27-0_i386.deb) will work but Ubuntu apparently forgot to include a necessary part of their GTK2 package. So, if you use the GTK2 version with U19.10, you must also install appmenu-gtk2-module "sudo apt install appmenu-gtk2-module [enter]".
 * 19.10 Budgie appears to have a problem with the Qt5 variety, no idea why so use the default GTK version if you use Budgie [32bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.27/tomboy-ng_0.27-0_i386.deb) or [64bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.27/tomboy-ng_0.27-0_amd64.deb). If tomboy-ng is slow to start, also manually install appmenu-gtk2-module.
-* 20.04 tested on a beta release and noted an issue with the GTK version, while its probably going to go away with the formal release of U20.04, I suggest  the Qt5 version is a safer choice. [64bitGTK](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.27/tomboy-ng_0.27-0_amd64Qt.deb)
+* 20.04 tested on a beta release and noted an issue with the GTK version, while its probably going to go away with the formal release of U20.04, I suggest  the Qt5 version is a safer choice. [64bit QT](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.27/tomboy-ng_0.27-0_amd64Qt.deb)
 
 Click on the appropriate link and you can allow the "Software Installer" application to run the install except on U16.04. For U16.04 (and others, your choice) download the file and use GDebi (U16.04) or  the following apt command (note the './' in front of the filename, you must explicitly state the location of the file, else apt will look in its own repositories). Adjust the deb name for your specific downloaded file -
 
@@ -73,7 +73,7 @@ sudo apt install ./tomboy-ng_0.26-0_amd64.deb [enter]    -- note Qt5 version has
 
 ### Fedora
 
-Generally,  on Fedora the [GTK2 32bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.27/tomboy-ng-0.27-2.i386.rpm) or [GTK2 64bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.27/tomboy-ng-0.27-2.amd64.rpm) version is recommended. To install, please click on appropriate link and allow the suggested application "Software Install", to handle the install. Or, if you prefer, download and save the file, then use the yum command, eg -
+Generally,  on Fedora the [GTK2 32bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.27/tomboy-ng-0.27-2.x86.rpm) or [GTK2 64bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.27/tomboy-ng-0.27-2.x86_64.rpm) version is recommended. To install, please click on appropriate link and allow the suggested application "Software Install", to handle the install. Or, if you prefer, download and save the file, then use the yum command, eg -
 
 
 ```
@@ -92,10 +92,10 @@ Fedora seems to now try and run Qt5 apps under Xorg even when wayland is the def
 
  
 ### OpenSuse
-* **Leap** is best used with the default  [GTK2 32bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.27/tomboy-ng-0.27-2.i386.rpm) or [GTK2 64bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.27/tomboy-ng-0.27-2.amd64.rpm) version, its QT5 libraries apparently have issues. 
-* **Tumbleweed** on the other hand is probably better using the  [Qt5 64bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.27/tomboy-ngQt-0.27-2.amd64.rpm)  version. If you need 32bit, then the [GTK2 32bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.27/tomboy-ng-0.27-2.i386.rpm) will work fine but may require a larger download at install time.  
+* **Leap** is best used with the default  [GTK2 32bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.27/tomboy-ng-0.27-2.x86.rpm) or [GTK2 64bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.27/tomboy-ng-0.27-2.x86_64.rpm) version, its QT5 libraries apparently have issues. 
+* **Tumbleweed** on the other hand is probably better using the  [Qt5 64bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.27/tomboy-ngQt-0.27-2.x86_64.rpm)  version. If you need 32bit, then the [GTK2 32bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.27/tomboy-ng-0.27-2.x86.rpm) will work fine but may require a larger download at install time.  
 
-Suse is quite pushy about signing rpm packages, more work for me and it means you need to import the **PGP signature** I have used. So, please download [tomboy-ng-GPG-KEY](https://raw.githubusercontent.com/tomboy-notes/tomboy-ng/master/package/tomboy-ng-GPG-KEY) and run this command in the directory you downloaded to, note this is only necessary once -
+Suse is quite pushy about signing rpm packages, more work for me and it means you need to import the **PGP signature** I have used. So, please download [tomboy-ng-GPG-KEY](https://raw.githubusercontent.com/tomboy-notes/tomboy-ng/master/package/tomboy-ng-GPG-KEY) (you may need to right click and choose "Save Link as") and run this command in the directory you downloaded to, note this is only necessary once -
 
 
 ```
@@ -107,7 +107,7 @@ sudo rpm --import tomboy-ng-GPG-KEY [enter]
 Next, to install tomboy-ng, please click on appropriate link, and allow the suggested application (Software Install) to handle the install.  If you receive an error message, its almost certainly because you have not yet installed the signature file mentioned above. You may prefer to use the rpm command but remember it does not resolve dependencies, manually installing at least libgtk-2.0 and, perhaps wmctrl may help you there.
 
 ### Mageia 
-Mageia warns you if you try to install a package who's signature it does not recognise. You can tell it not to worry and install anyway or, to put its mind at rest, download [tomboy-ng-GPGKEY](ERROR, failed match-KEY) and run this command in the directory you downloaded to, note this is only necessary once -
+Mageia warns you if you try to install a package who's signature it does not recognise. You can tell it not to worry and install anyway or, to put its mind at rest, download [tomboy-ng-GPGKEY](ERROR, failed match-KEY)  (you may need to right click and choose "Save Link as") and run this command in the directory you downloaded to, note this is only necessary once -
 
 
 ```
@@ -116,7 +116,7 @@ sudo rpm --import tomboy-ng-GPG-KEY [enter]
 ```
 
 
-Then, you can just click on the appropriate tomboy rpm link  [GTK2 32bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.27/tomboy-ng-0.27-2.i386.rpm) or [GTK2 64bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.27/tomboy-ng-0.27-2.amd64.rpm) and allow Software Installer to install it for you but I found it occasionally generated an error that you don't get to see ! Try it by all means but if you don't find your tomboy-ng installed or upgraded, then revert to old fashioned way, download the file, save it, and use a command a bit like this -
+Then, you can just click on the appropriate tomboy rpm link  [GTK2 32bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.27/tomboy-ng-0.27-2.x86.rpm) or [GTK2 64bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.27/tomboy-ng-0.27-2.x86_64.rpm) and allow Software Installer to install it for you but I found it occasionally generated an error that you don't get to see ! Try it by all means but if you don't find your tomboy-ng installed or upgraded, then revert to old fashioned way, download the file, save it, and use a command a bit like this -
 
 
 ```
@@ -127,7 +127,7 @@ sudo -c "yum localinstall ./tomboy-ng-0.27-2.x86_64.rpm" [enter]
 
 * **Mate, XFCE and KDE (ie Plasma)** work fine. 
 * **Mageia with Enlightenment** requires you to activate the System Tray, Settings->Modules and then scroll down until you find "System Tray" and enable it. Now, you need to assign the System Tray to a Shelf, open the appropriate Shelf, click Add, find the System Tray and choose it. Sadly, Enlightenment in the GTK variety still has a problem, instead of tomboy-ng's icon, you see a white triangular warning icon. But it works.
-* **Mageia Gnome,** some recent Gnome versions block the System Tray icon so you need to use tomboy-ng in a  slightly different way. After starting tomboy-ng (the first time), click "Activities", top left and look for the yellow tomboy-ng icon on your dock. Right click it and choose add to favourites. You can now 'Hide' the tomboy-ng splash screen and activate tomboy-ng at any time directly from the dock.  To really close tomboy-ng, click the tomboy-ng icon in the dock, tomboy-ng's search box opens, click 'Menu' and 'close'.  If you prefer, you can install the Gnome extension TopIcons and libappindicator3 and get a real System Tray Icon. Do not use the Qt5 version as its incompatible with Wayland but the [GTK2 32bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.27/tomboy-ng-0.27-2.i386.rpm) or [GTK2 64bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.27/tomboy-ng-0.27-2.amd64.rpm) will work fine 
+* **Mageia Gnome,** some recent Gnome versions block the System Tray icon so you need to use tomboy-ng in a  slightly different way. After starting tomboy-ng (the first time), click "Activities", top left and look for the yellow tomboy-ng icon on your dock. Right click it and choose add to favourites. You can now 'Hide' the tomboy-ng splash screen and activate tomboy-ng at any time directly from the dock.  To really close tomboy-ng, click the tomboy-ng icon in the dock, tomboy-ng's search box opens, click 'Menu' and 'close'.  If you prefer, you can install the Gnome extension TopIcons and libappindicator3 and get a real System Tray Icon. Do not use the Qt5 version as its incompatible with Wayland but the [GTK2 32bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.27/tomboy-ng-0.27-2.x86.rpm) or [GTK2 64bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.27/tomboy-ng-0.27-2.x86_64.rpm) will work fine 
 
 To install, please download and save the file, then use the rpm command, note that rpm seems to require you to uninstall a previous version, doing so will not remove notes or config.
  
