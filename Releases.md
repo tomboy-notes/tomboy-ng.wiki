@@ -42,7 +42,7 @@ Click on the appropriate link and you can allow the "Software Installer" applica
 
 
 ```
-sudo apt install ./tomboy-ng_0.27-0_amd64.deb [enter]
+sudo apt install ./tomboy-ng_0.28a-0_amd64.deb [enter]
 
 ```
 
@@ -64,7 +64,7 @@ I recommend downloading the file and using the apt command (note the './' in fro
 
 
 ```
-sudo apt install ./tomboy-ng_0.26-0_amd64.deb [enter]    -- note Qt5 version has a slightly different name.
+sudo apt install ./tomboy-ng_0.28a-0_amd64.deb [enter]    -- note Qt5 version has a slightly different name.
 
 ```
 
@@ -75,7 +75,7 @@ Generally,  on Fedora the [GTK2 32bit](https://github.com/tomboy-notes/tomboy-ng
 
 
 ```
-sudo yum localinstall ./tomboy-ng-0.27-2.x86_64.rpm [enter]   
+sudo yum localinstall ./tomboy-ng-0.28a-2.x86_64.rpm [enter]   
 
 ```
 
