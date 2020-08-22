@@ -6,7 +6,7 @@
 
  
 
-Synchronising your tomboy-ng (and/or Tomboy) notes can be a very useful thing. Do it properly and all your notes on all your computers are the same. And you have a backup strategy for your note too !  Remember that the value of syncing is closely related to how often you do it !
+Synchronising your tomboy-ng (and/or Tomboy) notes can be a very useful thing. Do it properly and all your notes on all your computers are the same. And you have a backup strategy for your notes too !  Remember that the value of syncing is closely related to how often you do it !
 
  
 
@@ -24,7 +24,7 @@ OK, before we start, are you keeping snapshots ?  If not, why not ???
 
 ### A shared Filesystem
 
-In practise, tomboy-ng will sync to any (?) file system that your file manager can browse. You could use Google Drive, Drop Box or any such system. Don't forget a copy of  your notes will live on their server so if you are unhappy at them being read there, maybe that not a great idea! You may want to setup a NFS or SMB share. Windows and NFS is not a great mix but SMB works well for all three platforms. The author's home network router has a USB slot at the back, a USB Disk Key plugged in there is distributed via SMB. Been working flawlessly for a couple of years. Or you could even just use a USB Disk Key and plug it into which ever machine you are syncing at the time. As long as tomboy-ng can read and write there, good.
+In practice, tomboy-ng will sync to any (?) file system that your file manager can browse. You could use Google Drive, Drop Box or any such system. Don't forget a copy of  your notes will live on their server so if you are unhappy at them being read there, maybe that not a great idea! You may want to setup a NFS or SMB share. Windows and NFS is not a great mix but SMB works well for all three platforms. The author's home network router has a USB slot at the back, a USB Disk Key plugged in there is distributed via SMB. Been working flawlessly for a couple of years. Or you could even just use a USB Disk Key and plug it into which ever machine you are syncing at the time. As long as tomboy-ng can read and write there, good.
 
 
 
@@ -36,7 +36,10 @@ One thing to note, if you plan to sync both Tomboy and tomboy-ng with the same r
 
 Easy, might be a good idea to create a directory there such as Tomboy-Sync or whatever,  tomboy-ng (or Tomboy) just needs be told where the filesystem is and it will do the rest. In tomboy-ng, click Settings, Sync Tab, click "Change File Sync Repo". Browse to the directory you created.  tomboy-ng will have a look at the directory and you existing notes (if any) and will generate a report about what it will do. If that looks OK, click "Save and Sync". Done.
 
+### An SMB shared drive
+Probably the most common shared drive at home, Windows, Linux and Mac can all connect to this sort of share. Its sometimes called Samba, CIFS or Windows Share. Linux users may find that the Dialog that pops up to allow you to point to your intended share does not show network shares, if thats the case, a couple of things will help. Firstly, and easiest is to use your OS File Manager to make a bookmark to the share, that book mark may, then show up in tomboy-ng's Select Directory dialog.  Failing that, the share is almost certainly managed by gvfs, so, try browsing (in the Select Directory Dialog) for something like -
 
+`/run/user/1000/gvfs/smb-share\:server.....`
 
 ### sshfs to do network sync
 
