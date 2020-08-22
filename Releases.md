@@ -1,4 +1,4 @@
-# tomboy-ng v0.29 Release Page
+# tomboy-ng v0.30 Release Page
 
 <sub>Don't edit this file, its generated from Releases.note in doc dir, converted to md and processed by releasepage tool.</sub>
 
