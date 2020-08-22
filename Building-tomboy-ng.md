@@ -10,13 +10,13 @@ This page is about building tomboy-ng from source and contributing to its develo
 
 
 
-Tomboy-ng is built on Linux, Windows or Mac using (see instructions below for installing) -
+Tomboy-ng is built on Linux, Windows or Mac using  -
 
 * Free Pascal Compiler - https://freepascal.org/ - version 3.2.0 or later.
 
-* Lazarus - https://www.lazarus-ide.org/ - version 2.0.8  (earlier versions may have some specific bugs, can be patched but easier to use 2.0.8). If you use Lazarus Fixes or trunk no patches are required.
+* Lazarus - https://www.lazarus-ide.org/ - version 2.0.8  (earlier versions may have some specific bugs, can be patched but easier to use 2.0.8 or later. Lazarus Fixes or trunk don't need patches either.) 
 
-* kcontrols - https://bitbucket.org/tomkrysl/kcontrols - apply the kmemo_paste_text patch in tomboy-ng's patches directory. Failure to apply will mess with copying and pasting formatted text.
+* kcontrols - https://bitbucket.org/tomkrysl/kcontrols - current version requires no patches.
 
 
 
@@ -26,7 +26,7 @@ Pascal as a computer language is quite old, in the early days of the PC it went 
 
 
 
-Pascal is still widely used as a teaching language, its strong typing promotes good programming habits and allows the compiler to pick up many common errors. Lazarus provides an easy to use **cross platform IDE** where a programmer can drag components onto a form and then attach code to the component's events. Its very quick and easy.
+Pascal is still widely used as a teaching language, its strong typing promotes good programming habits and allows the compiler to pick up many common errors. Lazarus provides the easy to use **cross platform IDE** where a programmer can drag components onto a form and then attach code to the component's events. Its very quick and easy.
 
 
 
@@ -34,27 +34,15 @@ Pascal is still widely used as a teaching language, its strong typing promotes g
 
 ## Build tomboy-ng using the IDE
 
-You are strongly encouraged to try building tomboy-ng for yourself. While Linux users may be able to get appropriate packages through their distribution, all users are advised to use Lazarus Fixes  (users of earlier releases such as 2.0.6 need to look in patched directory). Downloading packages from https://sourceforge.net/projects/Lazarus/files/ , choose your OS and then Lazarus 2.0.6, you will see debs, rpms, dmg files and windows kits for the compiler (FPC) and  the FPC-src, and finally the IDE, Lazarus. To learn more see Free Pascal and Lazarus websites. Both have very active forums and extensive wiki's.
+You are strongly encouraged to try building tomboy-ng for yourself. While Linux users may be able to get appropriate packages through their distribution, all users are advised to use Lazarus 2.0.10 (or Fixes, users of earlier releases such as 2.0.6 need to look in patches directory). Please see https://wiki.freepascal.org/Installing_Lazarus 
 
 
 
-Jan 2020, my advice is to use Lazarus Trunk, that means installing FPC, FPC-Src and Subversion using your OS package manager and then looking at -
+Start Lazarus up, it runs through a check list of the things it needs, start the IDE. Lazarus opens a default, minimal project. Click Package-&gt;OnLinePackageManager, select kcontrols and Install ("from repositary"). Lazarus will want to rebuild itself and restart, say yes, please do!  
 
 
 
-https://wiki.freepascal.org/Installing_Lazarus_on_Linux#Build_Lazarus_from_Source
-
-
-
-Start Lazarus up, see that it runs through a check list of the things it needs, start the IDE. Lazarus opens a default, minimal project. Click Package-&gt;OnLinePackageManager, select kcontrols and Install ("from repositary").
-
-
-
-Close Lazarus and install the kmemo-paste-text patch.
-
-
-
-Lazarus will want to rebuild itself and restart, say yes, please do!  You can now load the tomboy-ng project.  Close any existing project, click open project and browse for the tomboy-ng project file, it has an extension of .lpi
+You can now load the tomboy-ng project.  Close any existing project, click open project and browse for the tomboy-ng project file, it has an extension of .lpi
 
 
 
@@ -62,17 +50,29 @@ Its also possible, and sometimes a good idea to build Lazarus from source. See t
 
 
 
-### An Alternative Build
-
-Linux users (and, maybe Mac users) who just want a newer build and want it now may like to try the experimental buildit.bash script in the tomboy-ng package directory. It requires the Free Pascal Compiler 3.0.4 be installed (easy, most distro's repos have 3.0.4) or, better 3.2.0. Grab the script from github and put it into an otherwise empty directory. Look in the script's header for advice on how to download Lazarus and KControls source before running the script. 
+**Building Deb SRC Packages** 
 
 
+
+Linux Deb Packages come in two varieties, Binary only and Source.  A Source package is a bundle that can be used to build a binary package, possibly on other systems.  A Source package is required by Ubuntu in its PPA model or to submit to the Debian repositories.
+
+
+
+The tomboy-ng 'kit' includes tools to make a debian source package, and the same tools may be useful for someone who just needs to build a Linux binary.  As of v0.30, this model is used to populate the Ubuntu tomboy-ng PPA, useful for U18.04 and U20.04 systems.
+
+
+
+tomboy-ng will build using FPC3.0.4 and Lazarus 2.0.6 (the latter with some compromises).  Ubuntu 18.04 and Debian Buster both provide FPC 3.0.4 and that is adaquate. However, the versions of Lazarus provided are problematic.  I have established a Ubuntu PPA providing FPC320 and Lazarus 2.0.10 and that is recommended. It is also possible to build Lazarus 2.0.10 on (eg) U18.04 using its own FPC3.0.4.
+
+
+
+See the Deb_SRC.readme file in the tomboy-ng kit for details.
 
 
 
 ### Building Releases
 
-This section intended for production releases, not DIY. The author has a VB Linux box that has FPC 3.2.0 setup to build 32 and 64bit Linux and Windows binaries. In the 'package' directory, there is a script that does so. That  script makes a 32bit and 64bit deb files and a directory containing windows binaries along with necessary files to make a Windows installer. Another script, that must be run as root (??) will make RPMs (using the debs as input) that are suitable for RedHat systems.
+This section intended for production releases, not DIY. The author has a VB Linux box that has FPC 3.2.0 cross compilers to build 32 and 64bit Linux and Windows binaries. In the 'package' directory, there is a script that does so. That  script makes a 32bit and 64bit deb files and a directory containing windows binaries along with necessary files to make a Windows installer. Another script, that must be run as root (??) will make RPMs (using the debs as input) that are suitable for RedHat systems.
 
 
 

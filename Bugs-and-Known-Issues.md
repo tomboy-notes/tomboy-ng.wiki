@@ -36,13 +36,9 @@ Recent fixes show as strikeout.
 
 * Network Sync - most users happy with file sync. With sshfs, you can sync to any server you can ssh to.
 
-* When user chooses to download the help notes in their own language (if available) its dependant on some OS issues. Won't work on Windows 7 and won't work on a Mac that does not have wget installed. A possible fix exists in the next release of FPC.
-
 * Dark theme is less than perfect on Windows and unknown on Mac.
 
-* We don't have any Undo - Redo capability..
-
-* Due to major changes in Main Menus in 0.27, Mac on Cocoa has lost its Mac Main Menu (but the system Tray still works fine). 
+* We don't have any Undo - Redo capability.
 
 
 
@@ -143,6 +139,8 @@ Windows and Mac do not, for this purpose, have a console. But they too  can be t
 
 
 In all cases, you may need to zip that file up to post it on Github. If  you  do intend to post such a log file to (eg) the Tomboy help system, do please check through it first to ensure there is nothing there you don't want the world to see. It may include things like note Titles for example.
+
+
 
 
 

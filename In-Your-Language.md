@@ -32,11 +32,7 @@ Tomboy-ng should detect the local language settings of your computer and, if it 
 
 ### Help Notes Translations
 
-Tomboy-ng comes with a small set of notes on various help topics.  Translating these notes is quite separate from the application text so its not selected automatically, you can, if you choose, download a set in another language. To do so, go to Settings, Notes and click "Help Notes Language" - double click the required language and click "Revert" if you later decide to return to the English version.
-
-
-
-The download process is dependant on your operating system. Linux users will need a current version of OpenSSL, most likely you will be fine. Windows users will have openssl libraries installed along with tomboy-ng. Mac user will have to install the wget package, typically using Brew, the command to do so is "brew install wget".  Brew will normally put a symlink to its wget in /usr/local/bin, if you install wget some other way, make sure there is a `/usr/local/bin/wget` present.
+Tomboy-ng comes with a small set of notes on various help topics.  Translating these notes is quite separate from the application text so its not selected automatically, you select another language yourself. To do so, go to Settings, Notes and see "Help Notes Language".
 
 
 
@@ -46,7 +42,7 @@ You are very welcome to contribute either (or both) an Application Translation o
 
 
 
-To do either, download the English version from the Git site, for the Application Translation, download the file /po/tomboy-ng.po and rename it tomboy-ng.XX.po (XX being your language code).  Most people tend to use the freely available poedit program to do the Application Translation, it shows you the original English and invites you to put in your translation.
+To do either, download the English version from the Git site, for the Application Translation, download the file /po/tomboy-ng.pot and rename it tomboy-ng.XX.po (XX being your language code).  Most people tend to use the freely available poedit program to do the Application Translation, it shows you the original English and invites you to put in your translation.
 
 
 
@@ -62,7 +58,7 @@ Tomboy-ng is quite a young application and its still evolving quite rapidly. Sad
 
 ### Help Notes
 
-Similar approaches apply to the help notes, they appear with a .note extension in the /doc directory. Be aware that not all notes in that directory are Help Notes, little point in translating ones that don't appear when you click 'Help' in main menu. If there is an existing translation, it will be XX_notes.zip where XX is your language code.
+Similar approaches apply to the help notes, they appear with a .note extension in the /doc/HELP/ directory. Other notes in the /doc directory are not part of the help notes kit and do not need translation.
 
 
 
