@@ -1,4 +1,4 @@
-# Feature Requests
+# Contributions-and-Feature Requests
 
 You are very welcome to submit requests for new or improved features in tomboy-ng.  If you have a github account (its free) create or add to an issue here, else, please send me an email to the address listed in the tomboy-ng install kits.
 
