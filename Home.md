@@ -4,7 +4,7 @@ tomboy-ng is a note taking app that works and syncronises between Linux, Windows
 
 Importantly, tomboy-ng has little, or in most cases, no unusual dependencies and so is an easy and lightweight install. Most people use the binary install kits but you are welcome to build from source.
 
-Get your download here folks ! https://github.com/tomboy-notes/tomboy-ng/wiki/Releases
+Get your download here folks ! https://github.com/tomboy-notes/tomboy-ng/wiki/Download_Release
 
 For information about the original Tomboy see [https://wiki.gnome.org/Apps/Tomboy/tomboy-ng](https://wiki.gnome.org/Apps/Tomboy/tomboy-ng).
 
