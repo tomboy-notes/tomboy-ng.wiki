@@ -49,9 +49,9 @@ A synced client also needs to maintain the local manifest during day to day oper
 ### The "rejoining a Sync" Problem
 I (David) believe there is a problem in the Tomboy model that shows up when you re-join a sync. By definition, if you are joining a sync, your revision number is zero. But even if you do have notes in your local directory with same ID as ones in the remote repo, the server will indicate you should download every note it it has, based on revision numbers. This is how you end up with a lot of duplicate notes. 
 
-The Tomboy File sync does not store last-change-dates in the remote manifest. At present, we are considering adding a last-change-date into the remote manifest in the hope that Tomboy will ignore it and tomboy-ng will be able to do smarter and more flexible jumps between different repositories. 
+The Tomboy File sync does not store last-change-dates in the remote manifest, tomboy-ng does. If tomboy-ng encounters a remote manifest without last-change-dates, it can cope, it reads the notes mentioned but having that data in the manifest reduces traffic and is a huge speed improvement. 
 
-In the case of the one network sync thats under development, its not intended to be Tomboy compatible so not an issue.
+Further, when joining a repository, or, more specifically, re-joining, if a note with the same ID and Title is found at both ends, tomboy-ng considers the last-change-date stamp. The chance that the notes were edited similtanously (or within 10uSec) is sufficently low and if the last-change-dates match, they are considered identical. 
 
 ***
 
