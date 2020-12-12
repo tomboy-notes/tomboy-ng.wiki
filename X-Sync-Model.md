@@ -1,6 +1,6 @@
 Still trying to reverse engineer the Tomboy Sync Model
 
-**Note : October, 2018. Sadly, even this model does not hold up as I require it to. Indeed, it does explain some of Tomboy's problems during sync but thats not its purpose. So, until I get around to rewriting it, please disregard it !  If you must know how tomboy-ng does its sync, please look in the source directory, sync.pas  Most of the tricky stuff is implemented there, there is no GUI, and there is a reasonably complete text description at the top of the file.**
+**Note :  Sadly, the Tomboy sync policy was not well documented. This document is based on what can be concluded by observing the process and does, to a limited extent document the changes made by tomboy-ng. It does explain some of Tomboy's problems during sync but thats not its purpose. If you must know how tomboy-ng does its sync, please look in the source directory, sync.pas  Most of the tricky stuff is implemented there, there is no GUI, and there is a reasonably complete text description at the top of the file.**
 
 **Davo**
 
