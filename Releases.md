@@ -1,1 +1,1 @@
-This page has move to Download-Releases
+This page has move to https://github.com/tomboy-notes/tomboy-ng/wiki/Download_Release
