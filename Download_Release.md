@@ -1,8 +1,10 @@
-# tomboy-ng v0.31 Release Page
+# tomboy-ng v0.31a Release Page
 
 <sub>Don't edit this file, its generated from Releases.note in doc dir, converted to md and processed by releasepage tool.</sub>
 
 Downloads and information for specific platforms further down the page.
+
+Note : v0.31 has quietly been replaced with v0.31a because of a bug that produced very ugly colours if you were using a Dark Theme and manually selected some colours. Sorry.
 
 ## Release Notes
 * tomboy-ng has only  a few changes this release, small bug fixes,  minor new features. 
@@ -43,7 +45,7 @@ For distributions that use .deb packages (but cannot use the PPA), do yourself a
   
 Firstly, consider using the PPA (above). Otherwise, generally, all versions work fine but earlier distributions should use GTK2 and recent ones may use Qt5 based version. 
 * 16.04 Use GTK2 version[32bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.31/tomboy-ng_0.31a-0_i386.deb) or [64bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.31/tomboy-ng_0.31a-0_amd64.deb). Will not work with QT5.
-* 18.04 Ubuntu Mate, 18.04 Gnome - please use the GTK2 version [32bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.31a/tomboy-ng_0.31-0_i386.deb) or [64bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.31/tomboy-ng_0.31a-0_amd64.deb).  Difficult to make work with Qt5.
+* 18.04 Ubuntu Mate, 18.04 Gnome - please use the GTK2 version [32bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.31/tomboy-ng_0.31a-0_i386.deb) or [64bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.31/tomboy-ng_0.31a-0_amd64.deb).  Difficult to make work with Qt5.
 * 20.04 Your choice between  [64bit QT](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.31/tomboy-ng_0.31a-0_amd64Qt.deb)  which needs the Qt5 libaries or the [64bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.31/tomboy-ng_0.31a-0_amd64.deb) which needs only a couple of extra things. 
 
 On Ubuntu, you can install the appropriate package in one of several way (and I am sorry this keeps changing) -
