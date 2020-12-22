@@ -27,4 +27,12 @@ It would be nice to be able to manage the Help Notes via the .po system. This wo
 * Add an export to man page, html.....
 * But must have some means of merging existing translated content with new content, ie what happens to *.es.po when *.po is overwritten ?  That is starting to sound like an implementation of POEdit. Can we find a way to use POEdit to do that syncing ?
 
-  
+It appears msgmerge, part of gettext, might do it all. So, I propose a workflow to make / manage help notes like this -
+* I add a dumb .po import/export capability.
+* create a (disposable) tomboy note, either from scratch or by importing the appropriate (English) .po file.
+* edit as required.
+* Export that content from tomboy-ng to a .po or .pot file containing a limited sub set of common mark. This file becomes part of git distro.
+* Use msgmerge to generate new *.XX.po files for each supported language. Normally, little will have changed, most of existing translations will be valid. New content will be, of course, by default in English.
+* Translators will, at some stage, pull down their .po file, edit some or all and return it.
+* At package time, I 'import' (cli desirable) each *.XX.po file generating a regular Tomboy format help note to distribute in the package.
+* Man pages, pdf, html can be generated in the same way, to broaden appeal. Maybe ?? 
