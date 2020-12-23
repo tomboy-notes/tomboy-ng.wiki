@@ -87,6 +87,12 @@ Its just possible that by time you read this, tomboy-ng (Qt5, v0.31a) will be in
 
 For earlier versions and distros based on them, (e.g, MX Linux 18.x), you will need to use the [32bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.31/tomboy-ng_0.31a-0_i386.deb) or [64bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.31/tomboy-ng_0.31a-0_amd64.deb) GTK2 version. Stretch does not have the Qt5 Pascal libraries in its repository.  By time you get to Debian 10.4, Qt is, perhaps, a better bet if you are using 64bit. [64bit QT](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.31/tomboy-ng_0.31a-0_amd64Qt.deb).  If you wish to sync to a SMB: network share, you probably will need to install gvfs and gvfs-fuse. Tell tomboy-ng that the share (when open) is in something like /run/user/1000/gvfs/smb-share\:server\=greybox\,share\=store2 (where greybox is the server and store2 the share).
 
+Note that Bullseye, at least at time of writing, does not seem to set its Qt5 Dark Theme colours. So, install qt5ct and set what colours you like. You will need to set an environment variable that tells Qt apps (including qt5ct itself) that you are using qt5ct colours like this -
+
+```
+QT_QPA_PLATFORMTHEME=qt5ct
+```
+
 **Debian XFCe** - the default desktop for Debian.  Works fine with either GTK2 or Qt but the GTK2 version issues some irrelevant messages so use the  [64bit QT](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.31/tomboy-ng_0.31a-0_amd64Qt.deb) if you can.
 
 **Debian Gnome** - Recent Gnome versions block the System Tray icon, please see the Fedora Gnome section above for how to deal with this problem. The [GTK2 32bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.31/tomboy-ng_0.31a-0_i386.deb) or [GTK2 64bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.31/tomboy-ng_0.31a-0_amd64.deb) will work fine otherwise.
