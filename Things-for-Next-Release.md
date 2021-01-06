@@ -13,7 +13,7 @@ Any, all or even none of these may make it into v0.32.
 Better to use the CommonMark markdown exporter I wrote for the NextCloud experiments, nice to be able to export a Notebook full of notes too.
 
 ### Nextcloud Notes
-I am still unconvienced that their API is suitable. So, this one is likely to be on hold.
+I am still unconvienced that their API is suitable. So, this one is likely to be on hold. https://github.com/nextcloud/notes/issues/627
 
 ### Tomdroid / Plain Directory Sync
 A bit blue sky, but looks possible and maybe useful. If we can sync, in one-to-one mode, to a directory it may open up workflows facilatated by, eg, syncthing.  The existing Android sync unit is a pretty good template, a new, and quite simple trans unit required. 
