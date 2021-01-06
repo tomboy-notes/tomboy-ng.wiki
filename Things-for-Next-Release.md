@@ -9,13 +9,20 @@ Any, all or even none of these may make it into v0.32.
 * Pre load local search when landing in a note after doing a main search. At present we jump to the first found search term but if user actually wants a further one, they must initiate a full local search.
 * Search backwards is unreliable.
 
+### Exporting (and importing ?)
+Better to use the CommonMark markdown exporter I wrote for the NextCloud experiments, nice to be able to export a Notebook full of notes too.
+
 ### Nextcloud Notes
 I am still unconvienced that their API is suitable. So, this one is likely to be on hold.
 
-### Plain Directory Sync
+### Tomdroid / Plain Directory Sync
 A bit blue sky, but looks possible and maybe useful. If we can sync, in one-to-one mode, to a directory it may open up workflows facilatated by, eg, syncthing.  The existing Android sync unit is a pretty good template, a new, and quite simple trans unit required. 
 
-### Test to see if the MTP mounted filesystem from Tomdroid can be made work if the number of notes is kept quite small.
+Test to see if the MTP mounted filesystem from Tomdroid can be made work if the number of notes is kept quite small.
+
+**Progress Report :** I now have a reasonable looking Tomdroid Sync, can do a one to one sync over a USB cable (needs no ssh, passwords and no profiles needed). Seems quite fast too. If you would like a alpha release to play with, please let me know. 
+
+A 'merge with any directory' is also possible with the same code, I would just need to provide some buttons....
 
 ### Selective Sync
 Useful if we could associate (each separate) sync with a Notebook. That way, a user can declare a sync only involves certain notes. Need to model this a bit to ensure its safe.
@@ -36,3 +43,5 @@ It appears msgmerge, part of gettext, might do it all. So, I propose a workflow 
 * Translators will, at some stage, pull down their .po file, edit some or all and return it.
 * At package time, I 'import' (cli desirable) each *.XX.po file generating a regular Tomboy format help note to distribute in the package.
 * Man pages, pdf, html can be generated in the same way, to broaden appeal. Maybe ?? 
+
+**Progress Report :** I have added (to TomboyTools) the ability to export a note in a sort of .pot file. It still has the xml markup in there so is quite hard to read IMHO. aguador is looking at some other tools that might be more suited to flowing, marked up text than poedit.
