@@ -6,8 +6,8 @@ Any, all or even none of these may make it into v0.32.
 
 ### Better in note search capability.
 * Search and Replace.
-* Pre load local search when landing in a note after doing a main search. At present we jump to the first found search term but if user actually wants a further one, they must initiate a full local search.
-* Search backwards is unreliable.
+* Pre load local search when landing in a note after doing a main search. At present we jump to the first found search term but if user actually wants a further one, they must initiate a full local search. - OK and Alt-F will now do an Find Next without opening search dialog.
+* Search backwards is unreliable. -OK
 
 ### Exporting (and importing ?)
 Better to use the CommonMark markdown exporter I wrote for the NextCloud experiments, nice to be able to export a Notebook full of notes too.
