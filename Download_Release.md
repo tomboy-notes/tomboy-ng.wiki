@@ -19,7 +19,7 @@ Note : v0.31 has quietly been replaced with v0.31a because of a bug that produce
 
 ## Installation
 
-tomboy-ng is available for Linux, Mac and Windows. Please see your operating system below -
+tomboy-ng is available for Linux, Mac and Windows. For Debian Bullseye and its derivatives, tomboy-ng is available from the normal repositories. Others, please see your operating system below -
 
 ### Windows
 Tested on 32bit Windows Vista and 64bit Windows 10.  Windows users should download the Windows Installer, https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.31/tomboy-ng-setup-0.31.exe, it works for both 32 and 64bit installs.  Windows Defender will (quite rightly) tell you it stopped an unrecognised app, warning its risky. Click "More Info" and you will see a "Run Anyway". Now you will be asked if you want to allow an unknown publisher (me!) to change your device. If you do, click yes. Depending on your build of Win10, you may need to go through a process of clicking the More Info link and Run Anyway, possibly through several stages. 
@@ -42,7 +42,8 @@ After that, your OS will update tomboy-ng on each release without you doing anyt
 For distributions that use .deb packages (but cannot use the PPA), do yourself a favour, install Gdebi before you start. You will not regret it.
 
 ### Ubuntu
-  
+Ubuntu 21.04 (Hirsute) will have tomboy-ng in its distribution repository.
+
 Firstly, consider using the PPA (above). Otherwise, generally, all versions work fine but earlier distributions should use GTK2 and recent ones may use Qt5 based version. 
 * 16.04 Use GTK2 version[32bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.31/tomboy-ng_0.31a-0_i386.deb) or [64bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.31/tomboy-ng_0.31a-0_amd64.deb). Will not work with QT5.
 * 18.04 Ubuntu Mate, 18.04 Gnome - please use the GTK2 version [32bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.31/tomboy-ng_0.31a-0_i386.deb) or [64bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.31/tomboy-ng_0.31a-0_amd64.deb).  Difficult to make work with Qt5.
@@ -83,7 +84,7 @@ I suggest approaches based around Gnome extensions and libappindicator3 are real
 Other flavours of Fedora (eg ** Plasma, Cinnamon, XFce**) all seem happy to display the System Tray Icon.
 
 ### Debian
-Its just possible that by time you read this, tomboy-ng (Qt5, v0.31a) will be in the Debian unstable/testing repository. So, try apt install tomboy-ng. When it happens, you will be offered a 32 or 64bit Qt5 version.
+tomboy-ng Qt5, v0.31a is available in the Debian Bullseye repository. Install as you would for other repository applications.
 
 For earlier versions and distros based on them, (e.g, MX Linux 18.x), you will need to use the [32bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.31/tomboy-ng_0.31a-0_i386.deb) or [64bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.31/tomboy-ng_0.31a-0_amd64.deb) GTK2 version. Stretch does not have the Qt5 Pascal libraries in its repository.  By time you get to Debian 10.4, Qt is, perhaps, a better bet if you are using 64bit. [64bit QT](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.31/tomboy-ng_0.31a-0_amd64Qt.deb).  If you wish to sync to a SMB: network share, you probably will need to install gvfs and gvfs-fuse. Tell tomboy-ng that the share (when open) is in something like /run/user/1000/gvfs/smb-share\:server\=greybox\,share\=store2 (where greybox is the server and store2 the share).
 
