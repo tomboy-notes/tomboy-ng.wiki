@@ -71,12 +71,13 @@ Click on the appropriate link from your browser and allow the suggested installe
 
 Tested on Fedora 33. Generally,  on Fedora the [GTK2 32bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.31/tomboy-ng-0.31a-2.x86.rpm) or [GTK2 64bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.31/tomboy-ng-0.31a-2.x86_64.rpm) version is recommended. To install, please click on appropriate link, download and save, then use the yum command, eg -
 
+`sudo yum localinstall ./tomboy-ng-0.31a-2.x86_64.rpm [enter]`   
 
-```
-sudo yum localinstall ./tomboy-ng-0.31-2.x86_64.rpm [enter]   
+If you prefer to use the Qt5 version, then you need to launch tomboy-ng using the Wayland xwayland backend. Use a command like this to start tomboy-ng -
 
-```
+`QT_QPA_PLATFORM=xcb  tomboy-ng <enter>`
 
+ 
 **Fedora's default install is based on Gnome** and  recent Gnome versions block the System Tray Icon. You have two choices, either install the tint2 dock panel (my recommendation, _**sudo yum install tint2**_ <enter>) or you need to use tomboy-ng in a  slightly different way. After starting tomboy-ng (the first time), click "Activities", top left and look for the yellow tomboy-ng icon on your dock. Right click it and choose **add to favourites**. You can now 'Hide' the tomboy-ng splash screen and activate tomboy-ng at any time directly from the dock.  To really close tomboy-ng, click the tomboy-ng icon in the dock, tomboy-ng's search box opens, click 'Menu' and 'close'.  Many users hide the small splash screen at tomboy-ng start, if you set it like this, Fedora Gnome will appear to do nothing as you start it (because you cannot see the System Tray Icon) so, perhaps, its a good idea to setup tomboy-ng to show the Search Screen at startup.
 
 I suggest approaches based around Gnome extensions and libappindicator3 are really just too hard. But you could consider disabling wayland and using xorg instead, that may allow you to use the Qt5 version too.
