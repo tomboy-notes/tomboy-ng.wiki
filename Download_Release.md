@@ -4,7 +4,7 @@
 
 Downloads and information for specific platforms further down the page.
 
-_**Note ** : the direct release page, https://github.com/tomboy-notes/tomboy-ng/releases/tag/v0.31 now has some pre-release Windows and Linux binary packages. They are identified with the version number 0.32f in the file name. You are welcome to grab one and see if you can break it !_
+_**Note ** : the direct release page, https://github.com/tomboy-notes/tomboy-ng/releases/tag/v0.31 now has some pre-release Windows and Linux binary packages. They are identified with the version number 0.31f in the file name. You are welcome to grab one and see if you can break it !_
 
 ## Release Notes for v0.31
 * tomboy-ng has only  a few changes this release, small bug fixes,  minor new features. 
