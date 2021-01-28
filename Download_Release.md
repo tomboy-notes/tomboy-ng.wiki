@@ -4,9 +4,9 @@
 
 Downloads and information for specific platforms further down the page.
 
-Note : v0.31 has quietly been replaced with v0.31a because of a bug that produced very ugly colours if you were using a Dark Theme and manually selected some colours. Sorry.
+_**Note ** : the direct release page, https://github.com/tomboy-notes/tomboy-ng/releases/tag/v0.31 now has some pre-release Windows and Linux binary packages. They are identified with the version number 0.32f in the file name. You are welcome to grab one and see if you can break it !_
 
-## Release Notes
+## Release Notes for v0.31
 * tomboy-ng has only  a few changes this release, small bug fixes,  minor new features. 
 * A French Translation - thanks François !
 * Can keep a note "on top".
