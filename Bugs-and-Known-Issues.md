@@ -10,6 +10,7 @@ There is some advice about DIY debugging further down this document.
 ## Known Issues and todo list (updated 2020/12/08)
 Recent fixes show as strikeout.
 
+* On GTK2 versions, the 'Compose' feature, to allow inserting of Unicode characters is faulty, it also inserts a extra, low value character ahead of the desired Unicode one. The Qt5 version (nor Windows or MacOS) is not affected. See https://github.com/tomboy-notes/tomboy-ng/issues/228
 * Do not set you notes directory to be on a network share.  Please keep your notes on a local disk and use the sync facility to share them with other machines (or even the same multiboot machine). 
 * We don't do multilevel bullets. Lines starting with an '*' should be auto converted to a Bullet.
 * Tabs do not work like real tabs should.
