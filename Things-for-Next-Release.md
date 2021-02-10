@@ -1,13 +1,10 @@
 ## Release Plan
-With v0.31 out now, I expect tomboy-ng release cycles to be a little longer. Given that basic functionality is almost all there now, we can afford the luxury of a beta release cycle before formal release, the extra testing period will ensue a quality release and avoid bugs that sometimes creep in that require an unexpected (to me) combination to demonstrate.
+With v0.32 out now, I expect tomboy-ng release cycles to be a little longer. Given that basic functionality is almost all there now, we can afford the luxury of a beta release cycle before formal release, the extra testing period will ensue a quality release and avoid bugs that sometimes creep in that require an unexpected (to me) combination to demonstrate.
+
+So, watch the github release page, you may see some beta or pre-release packages.
 
 ## New Features
-Any, all or even none of these may make it into v0.32.  
-
-### Better in note search capability.
-* Search and Replace.
-* Pre load local search when landing in a note after doing a main search. At present we jump to the first found search term but if user actually wants a further one, they must initiate a full local search. - OK and Alt-F will now do an Find Next without opening search dialog.
-* Search backwards is unreliable. -OK
+Any, all or even none of these may make it into v0.33.  
 
 ### Exporting (and importing ?)
 Better to use the CommonMark markdown exporter I wrote for the NextCloud experiments, nice to be able to export a Notebook full of notes too.
@@ -15,20 +12,14 @@ Better to use the CommonMark markdown exporter I wrote for the NextCloud experim
 ### Nextcloud Notes
 I am still unconvienced that their API is suitable. So, this one is likely to be on hold. https://github.com/nextcloud/notes/issues/627
 
-### Tomdroid / Plain Directory Sync
-A bit blue sky, but looks possible and maybe useful. If we can sync, in one-to-one mode, to a directory it may open up workflows facilatated by, eg, syncthing.  The existing Android sync unit is a pretty good template, a new, and quite simple trans unit required. 
-
-Test to see if the MTP mounted filesystem from Tomdroid can be made work if the number of notes is kept quite small.
-
-**Progress Report :** I now have a reasonable looking Tomdroid Sync, can do a one to one sync over a USB cable (needs no ssh, passwords and no profiles needed). Seems quite fast too. If you would like a alpha release to play with, please let me know. 
-
-A 'merge with any directory' is also possible with the same code, I would just need to provide some buttons....
+### Tomdroid sync 
+While working nicely for Linux user (who don't have too many notes), would be good to extend to Windows.
 
 ### Selective Sync
-Useful if we could associate (each separate) sync with a Notebook. That way, a user can declare a sync only involves certain notes. Need to model this a bit to ensure its safe.
+Useful if we could associate (each separate) sync with a Notebook. Especially so now that we have a function (for Linux) users Tomdroid sync. That way, a user can declare a sync only involves certain notes. Need to model this a bit to ensure its safe.
 
 ### PO tools
-It would be nice to be able to manage the Help Notes via the .po system. This would make maintaining them a lot simpler for translators. But there are some issues.
+It would be nice to be able to manage the Help Notes via the .po system. This would make maintaining them a lot simpler for translators. But there are some issues. While a start has been made, did not make it it to 0.32.
 * Add an export in .po format.
 * Add an import from .po format.
 * Add an export to man page, html.....
