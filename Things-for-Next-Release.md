@@ -4,7 +4,10 @@ With v0.32 out now, I expect tomboy-ng release cycles to be a little longer. Giv
 So, watch the github release page, you may see some beta or pre-release packages.
 
 ## New Features
-Any, all or even none of these may make it into v0.33.  
+Any, all or even none of these may make it into v0.33. 
+
+### Sorting of Notebook List 
+Hmm, just alphabetical I guess ?
 
 ### Exporting (and importing ?)
 Better to use the CommonMark markdown exporter I wrote for the NextCloud experiments, nice to be able to export a Notebook full of notes too.
