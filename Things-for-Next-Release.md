@@ -9,6 +9,14 @@ Any, all or even none of these may make it into v0.33.
 ### Exporting (and importing ?)
 Better to use the CommonMark markdown exporter I wrote for the NextCloud experiments, nice to be able to export a Notebook full of notes too.
 
+A "mass" import/export would be good. A command line options, such as 
+* --import-text=/some/dir/full/of/text/files
+* --import-md=/some/dir/full/of/markdown/files
+* --export-text=/some/notebook
+* --export-md="some notebook"
+* --export-dir=/some/writeable/dir
+ 
+Should not be too hard.
 ### Nextcloud Notes
 I am still unconvienced that their API is suitable. So, this one is likely to be on hold. https://github.com/nextcloud/notes/issues/627
 
