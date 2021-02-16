@@ -10,15 +10,15 @@ Any, all or even none of these may make it into v0.33.
 Will avoid a few seconds of non responsiveness, particularly at startup.
  
 ### Ctrl N
-When focus is on the Search Window, seems that a Ctrl-N can go to a number of controls with being acted on, that is, a new note please. Done in v0.32b
+~~When focus is on the Search Window, seems that a Ctrl-N can go to a number of controls with being acted on, that is, a new note please.~~ Done in v0.32b
 
 ### Sorting of Notebook List 
-Hmm, just alphabetical I guess ?
+~~Hmm, just alphabetical I guess ?~~ Done in v0.32b
 
 ### Exporting (and importing ?)
 Better to use the CommonMark markdown exporter I wrote for the NextCloud experiments (done in v.32b), nice to be able to export a Notebook full of notes too.
 
-Makes sense to tidy up Tomboy Tools for this purpose, much of whats needed is already there. While it has a clunky interface, that can be improved over time too. Still need to escape the new titles while importing.
+~~Makes sense to tidy up Tomboy Tools for this purpose, much of whats needed is already there. While it has a clunky interface, that can be improved over time too.~~ Still need to escape the new titles while importing.
  
 Should not be too hard.
 
