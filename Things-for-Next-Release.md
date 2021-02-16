@@ -6,8 +6,11 @@ So, watch the github release page, you may see some beta or pre-release packages
 ## New Features
 Any, all or even none of these may make it into v0.33. 
 
+### Run auto sync and snapshot in separate thread
+Will avoid a few seconds of non responsiveness, particularly at startup.
+ 
 ### Ctrl N
-When focus is on the Search Window, seems that a Ctrl-N can go to a number of controls with being acted on, that is, a new note please.
+When focus is on the Search Window, seems that a Ctrl-N can go to a number of controls with being acted on, that is, a new note please. Done in v0.32b
 
 ### Sorting of Notebook List 
 Hmm, just alphabetical I guess ?
