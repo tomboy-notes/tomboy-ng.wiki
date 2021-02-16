@@ -27,7 +27,9 @@ At present, tomboy-ng will implicitly import a text or (limited) RTF file if pro
 * in every case, note will be imported and app exits.
 * do we want another switch that opens the note after importing ?
 * the use of a filename on the commandline without switches will be limited to note format only ?  
-* We must check to see if another instance of -ng is running, if so, it will have to be told to re-index. 
+* We must check to see if another instance of -ng is running, if so, it will have to be told to re-index.
+* This pretty easy, I will use the import_notes module I made for NextCloud sync.
+  
 This is intend as a one note at a time model. TT is still the answer for bulk imports/exports.
 
 ### Nextcloud Notes
