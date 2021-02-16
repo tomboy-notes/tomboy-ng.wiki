@@ -20,7 +20,15 @@ Better to use the CommonMark markdown exporter I wrote for the NextCloud experim
 
 ~~Makes sense to tidy up Tomboy Tools for this purpose, much of whats needed is already there. While it has a clunky interface, that can be improved over time too.~~ Still need to escape the new titles while importing.
  
-Should not be too hard.
+At present, tomboy-ng will implicitly import a text or (limited) RTF file if provided on command line, the note is left, as a single note, in the directory it was imported from, a change is required to trigger a save. The --save-exit will cause the new note to be moved to the -ng repo and app to exit.  Pretty clunky.  New plan -
+* Command line switches, --txt-note=, --md-note= will convert nominated file to a note, default leaving it in same place.
+* adding --to-repo will send it to tomboy-ng repo.
+* adding --title-line will force use of first line as title instead of file name.
+* in every case, note will be imported and app exits.
+* do we want another switch that opens the note after importing ?
+* the use of a filename on the commandline without switches will be limited to note format only ?  
+* We must check to see if another instance of -ng is running, if so, it will have to be told to re-index. 
+This is intend as a one note at a time model. TT is still the answer for bulk imports/exports.
 
 ### Nextcloud Notes
 I am still unconvienced that their API is suitable. So, this one is likely to be on hold. https://github.com/nextcloud/notes/issues/627
