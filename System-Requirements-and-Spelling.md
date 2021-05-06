@@ -2,7 +2,7 @@
 
 tomboy-ng is tested on **Linux, Mac and Windows**  platforms at each release. If your experiences differ, please let us know ! 
 
-**Notes about each specific platform can be found on the https://github.com/tomboy-notes/tomboy-ng/wiki/Download_Releases page.**
+**Notes about each specific platform can be found on the https://github.com/tomboy-notes/tomboy-ng/wiki/Download_Release page.**
 
 ### Hardware
 tomboy-ng is relatively light in hardware demands. Its tested on a range of system including 
