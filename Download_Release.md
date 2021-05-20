@@ -4,7 +4,7 @@
 
 Downloads and information for specific platforms further down the page.
 
-**Note :** the main release directory, https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.32/ currently holds some pre release candidates with a version number of 0.32g - only superficially tested !
+**Note :** the main release directory, https://github.com/tomboy-notes/tomboy-ng/releases/tag/v0.32 currently holds some pre release candidates with a version number of 0.32g - only superficially tested !
 
 ## Release Notes
 * In-Note Searching : When jumping into a note from a search, the note's own Find engine is primed, you can find the next matching item (in this note) with Alt-F, Shift-Alt-F will search backwards. 
