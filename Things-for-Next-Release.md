@@ -36,9 +36,9 @@ Seems people really want undo/redo.
 
 ~~Makes sense to tidy up Tomboy Tools for this purpose, much of whats needed is already there. While it has a clunky interface, that can be improved over time too.~~ Still need to escape the new titles while importing.  TT now moved to its own repo, https://github.com/davidbannon/TomboyTools
  
-At present, tomboy-ng will implicitly **import** a text or (limited) RTF file if provided on command line, the note is left, as a single note, in the directory it was imported from, a change is required to trigger a save. The --save-exit will cause the new note to be moved to the -ng repo and app to exit.  Pretty clunky.  New plan -
-* Command line switches, --txt-note=, --md-note= will convert nominated file to a note, default leaving it in same place.
-* adding --to-repo will send it to tomboy-ng repo.
+At present, tomboy-ng will implicitly **import** a text or (limited) RTF file if provided on command line, the note is left, as a single note, in the directory it was imported from, a change is required to trigger a save. The --save-exit will cause the new note to be moved to the -ng repo and app to exit.  Pretty clunky.  **New plan (target v0.34) -**
+* Command line switches, --txt-note=, --md-note= will convert nominated file to a note, default adding it to repo.
+* adding --to-dir= will send it to a nominated directory.
 * adding --title-line will force use of first line as title instead of file name.
 * in every case, note will be imported and app exits.
 * do we want another switch that opens the note after importing ?
@@ -46,7 +46,8 @@ At present, tomboy-ng will implicitly **import** a text or (limited) RTF file if
 * We must check to see if another instance of -ng is running, if so, it will have to be told to re-index.
 * This is pretty easy, I will use the import_notes module I made for NextCloud sync.
   
-This is intend as a one note at a time model (and is probably only appealing to Linux users, how to cater to Windows and Mac ?). TT is still the answer for bulk imports/exports.
+This is intend as a one note at a time model and is probably only appealing to Linux users, how to cater to Windows and Mac ? , Linux user will also be able to do a shell for loop and process a directory. Might be workable under PowerShell. Technically workable under bash on MacOS but who knows what Apple has put in our way ? TT is still the answer for bulk imports/exports. 
+
 Aim for a 'release' of TomboyTools about same time as v0.33 of tomboy-ng.
 
 ### Nextcloud Notes
