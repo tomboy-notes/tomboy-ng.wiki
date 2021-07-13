@@ -8,8 +8,9 @@ Here I mention Fedora and Debian, same comments apply to derivative distribution
 
 
 
-Firstly, both Fedora Gnome and Debian Gnome **can** display the SysTray Icon, they just need the appropriate libappindicator library and the Gnome plugin, gnome-shell-extension-appindicator, installed and enabled. 
+Firstly, both Fedora Gnome and Debian Gnome **can** display the SysTray Icon, they just need the  the Gnome plugin, gnome-shell-extension-appindicator, installed and enabled and in the case of GTK2 version, the appropriate libappindicator library.  Either libappindicator3-1 or libayatana-appindicator3-1 will work but versions of tomboy-ng earlier than 0.32g won't know to look for the libayatana one.
 
+Occasionally, we see desktops other than Gnome have SysTray problems, almost always resolved by adding in something typically called "Notification Area" to one of your panels.
 
 
 **Debian**
@@ -18,7 +19,7 @@ Debian Bullseye is currently in testing and will shortly become the release vers
 
 
 
-Secondly, versions of tomboy-ng earlier than 0.32g cannot find a necessary library, sadly, early in 2021 Debian replaced libappindicator3-1 with libayatana-appindicator3-1. So please consider upgrading tomboy-ng. https://github.com/tomboy-notes/tomboy-ng
+Secondly, GTK2 versions of tomboy-ng earlier than 0.32g cannot find a necessary library, sadly, early in 2021 Debian replaced libappindicator3-1 with libayatana-appindicator3-1. So please consider upgrading tomboy-ng. https://github.com/tomboy-notes/tomboy-ng
 
 
 
@@ -29,7 +30,6 @@ Debian Bullseye with other desktops (Mate, XFCe etc) all work well but you might
 **Fedora Gnome**
 --------
 Install gnome-shell-extension-appindicator (that will also install libappindicator-gtk3), log out and back in, start tomboy-ng and answer 'yes' when asked about enabling the plugin. 
-
 
 
 **OpenSuse**
