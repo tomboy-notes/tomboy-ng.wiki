@@ -1,5 +1,7 @@
 The normal way that  a user interacts with tomboy-ng is via a small yellow icon that appears on the System Tray, sometimes called the notification area. However, not all Linux Desktop Environments are able to display System Tray Icons, and some that can may not do so by default. 
 
+![TrayIcon](https://github.com/tomboy-notes/tomboy-ng/blob/master/doc/gallery/TrayIcon.png)
+
 
 If you can see a **small, yellow icon**, possibly upper right of your screen, you don't have a problem, well done in choosing a user focused Desktop. If you cannot see it, you are probably using a Desktop that may not display the System Tray, possibly a Gnome Desktop.  Firstly, see if your particular Desktop just needs to configured to display a SysTray, failing that,  read on. 
 
