@@ -7,20 +7,19 @@ If you can see a **small, yellow icon**, possibly upper right of your screen, yo
 ## Index
 
 * [Gnome Desktops](https://github.com/tomboy-notes/tomboy-ng/wiki/System-Tray-on-Linux#Gnome-Desktops)
-   - [Debian](https://github.com/tomboy-notes/tomboy-ng/wiki/System-Tray-on-Linux#Debian)
-   - [Fedora](https://github.com/tomboy-notes/tomboy-ng/wiki/System-Tray-on-Linux#Fedora)
-   - [Ubuntu](https://github.com/tomboy-notes/tomboy-ng/wiki/System-Tray-on-Linux#Ubuntu)
-   - [Open SUSE](https://github.com/tomboy-notes/tomboy-ng/wiki/System-Tray-on-Linux#Open-SUSE)
+   - [Debian](https://github.com/tomboy-notes/tomboy-ng/wiki/System-Tray-on-Linux#Debian-Gnome)
+   - [Fedora](https://github.com/tomboy-notes/tomboy-ng/wiki/System-Tray-on-Linux#Fedora-Gnome)
+   - [Ubuntu](https://github.com/tomboy-notes/tomboy-ng/wiki/System-Tray-on-Linux#Ubuntu-Gnome)
+   - [Open SUSE](https://github.com/tomboy-notes/tomboy-ng/wiki/System-Tray-on-Linux#Open-SUSE-Gnome)
 * [All the other Desktops](https://github.com/tomboy-notes/tomboy-ng/wiki/System-Tray-on-Linux#Other-Desktops)
 
 ## Gnome Desktops
 
-Here I mention Fedora and Debian, same comments apply to derivative distributions. Ubuntu is not a problem.
+Firstly, Gnome Desktops using Wayland **can** display the SysTray Icon, they just need the Gnome plugin, gnome-shell-extension-appindicator, installed and enabled and in the case of GTK2 version, the appropriate libappindicator library (either libappindicator3-1 or libayatana-appindicator3-1 will work but versions of tomboy-ng earlier than 0.32g won't know to look for the libayatana one).
 
-Firstly, both Fedora Gnome and Debian Gnome **can** display the SysTray Icon, they just need the Gnome plugin, gnome-shell-extension-appindicator, installed and enabled and in the case of GTK2 version, the appropriate libappindicator library (either libappindicator3-1 or libayatana-appindicator3-1 will work but versions of tomboy-ng earlier than 0.32g won't know to look for the libayatana one).
+As to why the Gnome Developers make System Tray so hard, I don't know!  I cannot declare that tomboy-ng depends on these additional packages because they are quite unnecessary in non-gnome desktops and there they pull in a lot of other dependencies. So, if you use a Gnome Desktop (other than Ubuntu and its derivatives) you need to do some manual installs.
 
-
-### Debian
+### Debian Gnome
 
 Debian Bullseye is currently in testing and will shortly become the release version. Bullseye with **Gnome** has a  problem, firstly, you need to manually install gnome-shell-extension-appindicator, log out and back in again.   When you next startup tomboy-ng, it will ask if you want the plugin enabled, answer yes.  Note, you can enable and disable the plugin with the gnome-extensions command.
 
@@ -30,8 +29,10 @@ Secondly, GTK2 versions of tomboy-ng earlier than 0.32g cannot find a necessary 
 ### Fedora Gnome
 Install gnome-shell-extension-appindicator (that will also install libappindicator-gtk3), log out and back in, start tomboy-ng and answer 'yes' when asked about enabling the plugin. 
 
+### Ubuntu Gnome
+Just works as it should, "out of the box". Ubuntu Gnome has the gnome-shell-extension-appindicator installed and enabled and it uses libappindicator1 library.
 
-### OpenSuse
+### Open Suse Gnome
 TBD
 
 ## Other Desktops
