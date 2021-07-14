@@ -33,7 +33,11 @@ Install gnome-shell-extension-appindicator (that will also install libappindicat
 Just works as it should, "out of the box". Ubuntu Gnome has the gnome-shell-extension-appindicator installed and enabled and it uses libappindicator1 library.
 
 ### Open Suse Gnome
-TBD
+Its just a bit harder in SUSE. Firstly, the QT5 version is the one to use, the GTK2 tomboy-ng has (Wayland) problems. Next, you need to install the same Gnome plugin mentioned above but it does not exist (as far as I can determine) in the SUSE repository. So, you need to install it from the [Gnome Extensions Web Site](https://extensions.gnome.org/). When you land, the first time, on that page, you see it tells you you need to things, firstly, a plugin into your Browser (just a couple of clicks) and, fortunately, the other other component, is already installed.
+
+Once the Extensions page is working, you need to find "AppIndicator and KStatusNotifierItem Support", usually appears on the first page. There is a nice On/Off switch top right.
+
+
 
 ## Other Desktops
 Occasionally, we see desktops other than Gnome have SysTray problems, almost always resolved by adding in something typically called "Notification Area" to one of your panels.
