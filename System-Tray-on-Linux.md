@@ -41,7 +41,7 @@ Occasionally, we see desktops other than Gnome have SysTray problems, almost alw
 Debian Bullseye other than Gnome desktops (Mate, XFCe etc) all work well but you might need to add a plugin to the Desktop panel such as "Notification Area", right click the panel and choose "Add to Panel". Most distributions install that plugin by default but recent Bullseye release candidates seem to miss it.
 
 ### tomboy-ng without a System Tray
-If you use a system that does not allow you to have a System Tray, or you prefer to to follow the suggestions above, its possible to use tomboy-ng with a System Tray.
+If you use a system that does not allow you to have a System Tray, or you prefer not to follow the suggestions above, its possible to use tomboy-ng with a System Tray.
 
 The app is designed to ensure only one instance is running so, if you start a second instance, it will tell the first instance to popup the Search Window, even if the instance is hidden or in another workspace. So, people who use a dock for example, can add tomboy-ng to that dock and use that icon in the dock to call up the possibly hidden instance of tomboy-ng. To add a app to the dock you typically start the app, when its running (and visible) you will see its icon in the dock, right click it and choose "add to favorites" or "add to dock" or, something similar.
 
