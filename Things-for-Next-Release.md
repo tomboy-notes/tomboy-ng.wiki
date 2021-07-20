@@ -6,6 +6,13 @@ So, please see the github release page, v0.32i is there as a pre-release package
 ## New Features
 Any, all or even none of these may make it into v0.33. 
 
+### Calc separator
+In the calculator, many countries use the comma instead of a period as a decimal separator.
+
+### Reindex when note added externally.
+When adding a file as a note in the repo, from the command line, we should be able to notify the existing instance that it should reindex ?
+
+
 ### Run autosave in a separate thread (target for 0.34).
 This will deliver two advantages :
 1. Will be less obtrusive to a user busily typing away, may help with some existing issues.
