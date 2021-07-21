@@ -115,6 +115,8 @@ On Ubuntu, you can install the appropriate package in one of several way  -
 
 
 
+Like this -
+
     sudo apt install ./tomboy-ng_0.32-0_amd64.deb [enter]
 
 
@@ -141,7 +143,7 @@ Tested on Fedora 33 and 34. Generally, on Fedora the [GTK2 32bit](https://github
 
 
 
- The [QT5 version](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.33/tomboy-ngQt-0.33-2.x86_64.rpm) has a problem with [Dark Theme](https://github.com/tomboy-notes/tomboy-ng/wiki/Bugs-and-Known-Issues#QT5-versions-and-Dark-Theme) and generates some harmless [warnings messages](https://github.com/tomboy-notes/tomboy-ng/wiki/Bugs-and-Known-Issues#QT5-versions-and-Gnome-Desktops) .
+ The [QT5 version](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.33/tomboy-ngQt-0.33-2.x86_64.rpm) has a problem with [Dark Theme](https://github.com/tomboy-notes/tomboy-ng/wiki/Bugs-and-Known-Issues#QT5-versions-and-Dark-Theme) and generates some harmless warnings messages.
 
 
 
