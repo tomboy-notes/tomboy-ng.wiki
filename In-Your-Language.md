@@ -1,4 +1,5 @@
-# In Your Language
+In Your Language
+===========
 
 
 
@@ -22,23 +23,22 @@ At the time of writing, we have only Spanish (Application Translations and Help 
 
 
 
-### Application Translations
-
+**Application Translations**
+--------
 Tomboy-ng should detect the local language settings of your computer and, if it can, will replace the English content with something more appropriate. If this does not happen, or you need to override its decision, you can manually tell tomboy-ng to display  in one of its supported languages using the two letter language code. For example, to display in Spanish, you would start tomboy-ng with this command :
 
-`tomboy-ng --lang=es &lt;enter&gt;`
+    tomboy-ng --lang=es <enter>
 
 
-
-### Help Notes Translations
-
+**Help Notes Translations**
+--------
 Tomboy-ng comes with a small set of notes on various help topics.  Translating these notes is quite separate from the application text so its not selected automatically, you select another language yourself. To do so, go to Settings, Notes and see "Help Notes Language".
 
 
 
-### New Translations
-
-You are very welcome to contribute either (or both) an Application Translation or translate the set of Help Notes. Very welcome ! 
+**New Translations**
+--------
+You are very welcome to contribute either (or both) an Application Translation or translate the set of Help Notes. Very welcome !
 
 
 
@@ -50,20 +50,19 @@ You can either return the edited file via a Git pull request or, perhaps easier,
 
 
 
-### Updates to Translations
+**Updates to Translations**
+--------
+Tomboy-ng is quite a young application and its still evolving quite rapidly. Sadly that means an existing translation needs updating sometimes. If you see something that needs attention, download the existing po file in your language, make your updates and send it back.
 
-Tomboy-ng is quite a young application and its still evolving quite rapidly. Sadly that means an existing translation needs updating sometimes. If you see something that needs attention, download the existing po file in your language, make your updates and send it back. 
 
 
-
-### Help Notes
-
+**Help Notes**
+--------
 Similar approaches apply to the help notes, they appear with a .note extension in the /doc/HELP/ directory. Other notes in the /doc directory are not part of the help notes kit and do not need translation.
 
 
 
 Post an issue message on the git site or the tomboy mailing list if you need any help.
-
 
 
 

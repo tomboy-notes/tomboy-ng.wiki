@@ -1,4 +1,5 @@
-# Building tomboy-ng
+Building tomboy-ng
+===========
 
 
 
@@ -14,14 +15,14 @@ Tomboy-ng is built on Linux, Windows or Mac using  -
 
 * Free Pascal Compiler - https://freepascal.org/ - version 3.2.0 or later.
 
-* Lazarus - https://www.lazarus-ide.org/ - version 2.0.10  (earlier versions may have some specific bugs, can be patched but easier to use 2.0.10 or later. Lazarus Fixes or trunk don't need patches either.) 
+* Lazarus - https://www.lazarus-ide.org/ - version 2.0.10  (earlier versions may have some specific bugs, can be patched but easier to use 2.0.10 or later. Lazarus Fixes or trunk don't need patches either.)
 
 * kcontrols - https://bitbucket.org/tomkrysl/kcontrols - current version requires no patches.
 
 
 
-### Pascal ?
-
+**Pascal ?**
+--------
 Pascal as a computer language is quite old, in the early days of the PC it went toe to toe with C and lost. But it still has quite a following and current estimates place it in the top twenty languages. Today, Object Pascal is a very functional object orientated language that drives Delphi and its cross platform open source rival, Lazarus.
 
 
@@ -32,13 +33,13 @@ Pascal is still widely used as a teaching language, its strong typing promotes g
 
 
 
-## Build tomboy-ng using the IDE
+**Build tomboy-ng using the IDE**
+========
+You are strongly encouraged to try building tomboy-ng for yourself. While Linux users may be able to get appropriate packages through their distribution, all users are advised to use Lazarus 2.0.10 (or later or Fixes, earlier releases such as 2.0.8 not recommended). Please see https://wiki.freepascal.org/Installing_Lazarus
 
-You are strongly encouraged to try building tomboy-ng for yourself. While Linux users may be able to get appropriate packages through their distribution, all users are advised to use Lazarus 2.0.10 (or later or Fixes, earlier releases such as 2.0.8 not recommended). Please see https://wiki.freepascal.org/Installing_Lazarus 
 
 
-
-Start Lazarus up, it runs through a check list of the things it needs, start the IDE. Lazarus opens a default, minimal project. Click Package-&gt;OnLinePackageManager, select kcontrols and Install ("from repositary"). Lazarus will want to rebuild itself and restart, say yes, please do!  
+Start Lazarus up, it runs through a check list of the things it needs, start the IDE. Lazarus opens a default, minimal project. Click Package->OnLinePackageManager, select kcontrols and Install ("from repositary"). Lazarus will want to rebuild itself and restart, say yes, please do!
 
 
 
@@ -50,8 +51,8 @@ Its also possible, and sometimes a good idea to build Lazarus from source. See t
 
 
 
-**Building Deb SRC Packages** 
-
+**Building Deb SRC Packages**
+--------
 
 
 Linux Deb Packages come in two varieties, Binary only and Source.  A Source package is a bundle that can be used to build a binary package, possibly on other systems.  A Source package is required by Ubuntu in its PPA model or to submit to the Debian repositories.
@@ -70,8 +71,8 @@ See the Deb_SRC.readme file in the tomboy-ng kit for details.
 
 
 
-### Building Releases
-
+**Building Releases**
+--------
 This section intended for production releases, not DIY. The author has a Linux VB that has FPC 3.2.0 cross compilers to build 32 and 64bit Linux and Windows binaries. In the 'package' directory, there is a script that does so. That  script makes a 32bit and 64bit deb files and a directory containing windows binaries along with necessary files to make a Windows installer. Another script, that must be run as fakeroot will make RPMs (using the debs as input) that are suitable for RedHat systems.
 
 
@@ -92,19 +93,15 @@ Use the prepare.bash script, start in a clean directory, pull down the prepare.b
 
 
 
-`bash ./prepare.bash -l /home/dbannon/bin/Lazarus/trunk/lazbuild`
-
-`cd tomboy-ng_{$ver}`
-
-`bash ./buildit`
-
+    bash ./prepare.bash -l /home/dbannon/bin/Lazarus/trunk/lazbuild
+    cd tomboy-ng_{$ver}
+    bash ./buildit
 
 
 The binary is in the source directory
 
 
 
- 
 
 
 

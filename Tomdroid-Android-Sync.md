@@ -1,4 +1,5 @@
-# Tomdroid Sync
+Tomdroid Sync
+===========
 
 
 
@@ -6,27 +7,27 @@ Welcome to tomboy-ng's take on Tomdroid. Please be aware that its an experimenta
 
 
 
-### Background
-
+**Background**
+--------
 As a standalone app, `Tomdroid` works well enough but when synced to your notes  on a PC or Laptop, it really shines.  Tomdroid was built back in the Tomboy family's glory days. It worked fine doing a network sync with the Ubuntu One cloud service (although that may have been before we used that term). However, that service was withdrawn and Tomdroid  network users needed to provide their own Sync facilities. That means either running a Rainy server at home or setting up a grauphel  system. Neither is a trivial exercise.
 
 
 
-However, tomboy-ng  does not do network sync. Tomboy-ng does do a file based sync where a shared file service is visible to all parties.  Its quick and relatively simple but Tomdroid cannot be part of such a system. 
+However, tomboy-ng  does not do network sync. Tomboy-ng does do a file based sync where a shared file service is visible to all parties.  Its quick and relatively simple but Tomdroid cannot be part of such a system.
 
 
 
-### This Solution
-
+**This Solution**
+--------
 tomboy-ng, as of release V0.32 can do a *one to one* file sync between Tomdroid and a Linux Box using a USB Cable. The Linux box may, or may not be part of a File Sync group. You can establish as many of these one to one connections as you have Tomdroid capable devices.
 
 
 
 
 
-### Whats needed
-
-* A Linux pc, laptop or what ever running tomboy-ng.  
+**Whats needed**
+--------
+* A Linux pc, laptop or what ever running tomboy-ng.
 
 * One or more Android devices (phone, tablets etc) with Tomdroid installed, probably from the PlayStore.
 
@@ -34,8 +35,8 @@ tomboy-ng, as of release V0.32 can do a *one to one* file sync between Tomdroid 
 
 
 
-### First Time SetUp
-
+**First Time SetUp**
+--------
 Assuming you already have notes in your tomboy-ng and a fresh install of Tomdroid, you should -
 
 
@@ -68,17 +69,17 @@ Restart Tomdroid, touch the Sync symbol and all your notes should start appearin
 
 
 
-### Routine Sync
-
+**Routine Sync**
+--------
 Important that this process be followed at each sync.
 
-* From within Tomdroid, touch the sync button, then close Tomdroid. Really close it !  
+* From within Tomdroid, touch the sync button, then close Tomdroid. Really close it !
 
 * Connect the Device to the PC with a USB cable.
 
-* From within tomboy-ng, click Tomdroid Sync, it should identify your device as previously synced and suggest you hit the Sync button. 
+* From within tomboy-ng, click Tomdroid Sync, it should identify your device as previously synced and suggest you hit the Sync button.
 
-* Close the connection, unplug the USB cable, restart Tomdroid and touch the Sync symbol to complete the sync. 
+* Close the connection, unplug the USB cable, restart Tomdroid and touch the Sync symbol to complete the sync.
 
 
 
@@ -90,21 +91,21 @@ If you also sync your tomboy-ng to other laptops or computers, it makes sense to
 
 Tomdroid options and their effects.
 
-* ***Clear Notes - Clear all notes from local database.***  If you use this option and then touch (Tomdroid's) sync, you'll get a fresh set of notes based on whats currently in the sync dir. 
+* ***Clear Notes - Clear all notes from local database.***  If you use this option and then touch (Tomdroid's) sync, you'll get a fresh set of notes based on whats currently in the sync dir.
 
 * ***Delete Remote Notes - Delete all notes from remote service.*** Careful with this one ! If you do this and then run a sync from tomboy-ng, all previously synced notes will be deleted (but, backed up first) from your tomboy-ng install.  Almost certainly not what you want, so, please be careful. If you find your self in this position, run a Join rather than a Sync, a Join does not delete files so is always safe. Remember that tomboy-ng has some tools to help recover from misuse of above tools.
 
-* If you have had notes in your Tomdroid but wish to clear them all out before a sync, so your Tomdroid contains only the notes from your tomboy-ng collection, then do use both of the above, then touch Tomdroid's sync button. Then (after firmly closing Tomdroid, as usual) run a tomboy-ng Tomdroid Join creating a new sync connection.   
+* If you have had notes in your Tomdroid but wish to clear them all out before a sync, so your Tomdroid contains only the notes from your tomboy-ng collection, then do use both of the above, then touch Tomdroid's sync button. Then (after firmly closing Tomdroid, as usual) run a tomboy-ng Tomdroid Join creating a new sync connection.
 
 
 
 Other Matters.
-
+--------
 * **Joining v Syncing** - These processes are similar except that we cannot use a local manifest during a Join. The local manifest contains data about deleted notes so running a Join instead of a Sync will  resurrect notes deleted at one end or the other.
 
 * **Multiple Profiles** - While you can have as many profiles as you like, you can only use one per device. Remove old, unused profiles as tomboy-ng has to record any note deletions in all present profiles and a huge number may slow things down.
 
-* **Notebooks** - Tomdroid does not understand notebooks. But a note edited in Tomdroid and synced back to tomboy-ng remembers what notebooks it was a member of. 
+* **Notebooks** - Tomdroid does not understand notebooks. But a note edited in Tomdroid and synced back to tomboy-ng remembers what notebooks it was a member of.
 
 * **Tomdroid bugs and feature requests** - No one is maintaining Tomdroid right now. All the source is there, want to try your hand ?
 
@@ -116,9 +117,9 @@ Other Matters.
 
 
 
-### How it all works.
-
-The sync model here is another manifestation of the file sync used by tomboy-ng. 
+**How it all works.**
+--------
+The sync model here is another manifestation of the file sync used by tomboy-ng.
 
 
 
@@ -134,7 +135,7 @@ As well as keeping track of revision numbers and last sync dates, the local mani
 
 
 
-Note that (I believe) tomboy-ng behaves differently from the original Tomboy in that Tomboy relied on  comparing sync revision numbers whereas tomboy-ng also considers the last-change-date.  
+Note that (I believe) tomboy-ng behaves differently from the original Tomboy in that Tomboy relied on  comparing sync revision numbers whereas tomboy-ng also considers the last-change-date.
 
 
 
@@ -150,7 +151,7 @@ First, we stamp a unique ID in sshdroid's home directory. Next, we record any no
 
 First, we check the unique ID, if they don't match, do not proceed, suggest user either find correct profile or Join again.
 
-Next, we read the local manifest and then do pretty much as above but use the local manifest data to determine what needs to be deleted. 
+Next, we read the local manifest and then do pretty much as above but use the local manifest data to determine what needs to be deleted.
 
 
 
@@ -159,7 +160,6 @@ In both cases, once we have a full view of  what needs to happen, we do it. Firs
 
 
 The Tomdroid interface is still quite fragile and not good at telling us where it hurts. V0.27 is a touch better.
-
 
 
 
