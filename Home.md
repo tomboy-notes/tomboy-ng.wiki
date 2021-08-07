@@ -6,6 +6,8 @@ Importantly, tomboy-ng has little, or in most cases, no unusual dependencies and
 
 Get your download here folks ! https://github.com/tomboy-notes/tomboy-ng/wiki/Download_Release
 
+Also available is [TomboyTools](https://github.com/davidbannon/TomboyTools) it provides a means to import or export notes individually, as members of a Notebook or in a directory. A range of formats include Markdown, plain text, HTML (following tomboy style links) and Man Page.
+
 For information about the original Tomboy see [https://wiki.gnome.org/Apps/Tomboy/tomboy-ng](https://wiki.gnome.org/Apps/Tomboy/tomboy-ng).
 
 ![Screen_1](https://github.com/tomboy-notes/tomboy-ng/blob/master/doc/gallery/Screen_1.png)
