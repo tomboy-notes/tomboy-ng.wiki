@@ -38,6 +38,9 @@ Seems people really want undo/redo.
 ~~Hmm, just alphabetical I guess ?~~ Done in v0.32b (target 0.33)
 
 ### Exporting (and importing ?) 
+
+Also available is [TomboyTools](https://github.com/davidbannon/TomboyTools) it provides a means to import or export notes individually, as members of a Notebook or in a directory. A range of formats include Markdown, plain text, HTML (following tomboy style links) and Man Page. Some units from TT may make it into -ng ??
+
 ~~Better to use the CommonMark markdown exporter I wrote for the NextCloud experiments~~ (done in v.32b), nice to be able to export a Notebook full of notes too.
 0.32i uses same commonmark unit as TT, additionally, it now converts lines (paragraphs) that are all monospaced to the MD block mode, sequential lines are all, now, part of same block.
 
