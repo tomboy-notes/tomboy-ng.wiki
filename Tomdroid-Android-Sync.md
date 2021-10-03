@@ -5,7 +5,7 @@ Tomdroid Sync
 
 Welcome to tomboy-ng's take on Tomdroid. Please be aware that its an experimental feature in tomboy-ng and its heavily dependent on what Tomdroid itself does. However, the author has been routinely using this model for a couple of weeks now on several different Android devices and so far it seems functional. He would greatly like to hear your experiences.
 
-
+**WARNING I have heard of exactly zero other users using this capability, I believe it is just a bit too clunky for most people and I am considering removing it from tomboy-ng in the not too distant future. DRB October 2021**
 
 **Background**
 --------
