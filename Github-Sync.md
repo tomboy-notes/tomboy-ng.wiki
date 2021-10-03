@@ -9,17 +9,17 @@
 
 **Overview**
 --------
-You can use Github Sync in the same way as File Sync or Tomboy's Network Sync, sync to it with one to many instances of tomboy-ng on Linux, Windows or MacOS. Keeps all your notes the available and, incidentally provides a useful backup.
+You can use Github Sync in the same way as File Sync or Tomboy's Network Sync, sync to it with one to many instances of tomboy-ng on Linux, Windows or MacOS. Keeps all your notes available and, incidentally provides a useful backup.
 
 
 
-In addition, syncing to Github allows you to access your notes through Github's pretty reasonable Markdown editor. So, view and edit using your phone, tablet or a friends computer. Need nothing but a browser.
+In addition, syncing to Github allows you to access your notes through Github's pretty reasonable Markdown editor. So, view and edit using your phone, tablet or a friend's computer. Need nothing but a browser.
 
 
 
 **Security and Privacy**
 --------
-Everyone has a different view of these issues. When you move your notes into the cloud, any cloud, service you do need to consider your need for security and privacy. Github allows you to set a repository as private denying assess to anyone you have not authorised. But how securely ? And does Github staff have access, maybe they are required by civil authorities to disclose your content ?
+Everyone has a different view of these issues. When you move your notes into a cloud service, any cloudservice, you need to consider your need for security and privacy. Github allows you to set a repository as private, denying assess to anyone you have not authorised. But how securely ? And does Github staff have access, maybe they are required by civil authorities to disclose your content ?
 
 
 
@@ -27,7 +27,7 @@ Github Sync in tomboy-ng allows "selective sync" - only notes in a particular No
 
 
 
-You also need to consider if using Github Sync exposes other content you may have on Github. Please see the section on Access Tokens below.
+You also need to consider if using Github Sync exposes other content you may have on Github.
 
 
 
