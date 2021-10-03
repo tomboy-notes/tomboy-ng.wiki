@@ -3,7 +3,7 @@
 
 
 
-***Draft - applies to beta release of tomboy-ng v0.33d.***
+***Draft - applies to beta release of tomboy-ng v0.33d.*** Available from the [github release page](https://github.com/tomboy-notes/tomboy-ng/releases/tag/v0.33a). If you use this, please report your experiences, good or bad.
 
 
 
