@@ -21,7 +21,7 @@ Downloads and information for specific platforms further down the page.
 
 * [Linux Downloads](https://github.com/tomboy-notes/tomboy-ng/wiki/Download_Release#Linux)
 
-
+**Note** - there is a very raw and untested beta of the next release in the [main release](https://github.com/tomboy-notes/tomboy-ng/releases) repository. Its labeled v0.33d and adds multilevel bullets and the ability to sync with Github. The latter also allows you to read and edit notes on, for example, your smart phone, all that is needed is a browser. Be aware this is very new code, things might go wrong.
 
 **Release Notes**
 ========
