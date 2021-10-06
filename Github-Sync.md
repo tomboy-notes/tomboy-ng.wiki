@@ -3,7 +3,9 @@
 
 
 
-***Draft - applies to beta release of tomboy-ng v0.33d.*** Available from the [github release page](https://github.com/tomboy-notes/tomboy-ng/releases/tag/v0.33a). If you use this, please report your experiences, good or bad.
+**Draft - applies to beta release of tomboy-ng v0.33d.*** Available from the [github release page](https://github.com/tomboy-notes/tomboy-ng/releases/tag/v0.33a). If you use this, please report your experiences, good or bad.
+
+**Update** - first draft of this document stated, incorrectly, that you should not give the Token any permissions, in fact, you must give it "Repo" permission (or scope) as Github likes to say.
 
 
 
@@ -47,7 +49,7 @@ Pretty simple, tomboy-ng 0.34 (or 0.33d for the risk takers) and a github accoun
 
    * Next, if you don't already have a Github account (or want a separate one for this purpose) go to https://github.com and create that account.
 
-   * Finally, back in tomboy-ng (0.33d or later), click the menu, Settings, Sync tab.  Set the Sync Type to Github (this will not affect your File Sync if you have one).  Now, you need two things, the github username, and a Github Token (see below), enter them and click Setup. If you have a lot of notes, its likely be a bit slow from here on.
+   * Finally, back in tomboy-ng (0.33d or later), click the menu, Settings, Sync tab.  Set the Sync Type to Github (this will not affect your File Sync if you have one).  Now, you need two things, the github username, and a Github Token (see below, "Repo" scope only), enter them and click Setup. If you have a lot of notes, its likely be a bit slow from here on.
 
 
 
@@ -57,11 +59,11 @@ Have you read the last paragraph of the Security and Privacy section ?  Please r
 
 
 
-Github's  preferred access model involves a security Token, its a 40 character "word" you generate on their website when logged in. For tomboy-ng's purposes, the default token is fine, don't give it any more permissions. *This token could potentially allow someone with access to your computer to mess with your Github repositories.*
+Github's  preferred access model involves a security Token, its a 40 character "word" you generate on their website when logged in. For tomboy-ng's purposes, you should tick only the "Repo" box. *This token could potentially allow someone with access to your computer to mess with your Github repositories.*
 
 
 
-Go to https://github.com/settings/tokens/new enter some arbitrary note in the field, don't enable any of the boxes, choose what you think is a reasonable expire time and hit the green "generate Token" button. Copy the text of the token into your clipboard and paste it into tomboy-ng's Token field.
+Go to https://github.com/settings/tokens/new enter some arbitrary note in the field (maybe something like tomboy Oct21 ?) enable only the "Repo" scope, choose what you think is a reasonable expire time and hit the green "generate Token" button. Copy the text of the token into your clipboard and paste it into tomboy-ng's Token field.  Github will send you email reminders when the token is about to expire.
 
 
 
@@ -77,15 +79,15 @@ You may want to do this to stop using Github, you want to change your decision a
 
 
 
-* First, if you intend to make a new Repo, go to all your tomboy-ng clients and sync them, having them all on the same sync level makes reestablishing sync a lot easier.
+   * First, if you intend to make a new Repo, go to all your tomboy-ng clients and sync them, having them all on the same sync level makes reestablishing sync a lot easier.
 
-* Logon to Github's web page, browse to the tb_notes repository and click the "gear icon, Settings" near to top row. That takes you to settings for this repo, scroll down to the very bottom, last entry under *Danger Zone* is *delete this repository*, click the button, type (or copy and paste) the exact repository name, it MUST be your_user_name/**tb_notes**. Done, Github indicate that content is now permanently gone.
+   * Logon to Github's web page, browse to the tb_notes repository and click the "gear icon, Settings" near to top row. That takes you to settings for this repo, scroll down to the very bottom, last entry under *Danger Zone* is *delete this repository*, click the button, type (or copy and paste) the exact repository name, it MUST be your_user_name/**tb_notes**. Done, Github indicate that content is now permanently gone.
 
-* If you want to now recreate the repo and, perhaps change your Selective policy, now is the time to play with SyncGithub notebooks.
+   * If you want to now recreate the repo and, perhaps change your Selective policy, now is the time to play with SyncGithub notebooks.
 
-* Back in tomboy_ng, Settings, Sync Tab, Github, your user name and token (if current) should still be displayed, click Setup. You will be asked if you wish to create a new repo, you do. It does a test run, you click Save and Sync, it might be a bit slow.
+   * Back in tomboy_ng, Settings, Sync Tab, Github, your user name and token (if current) should still be displayed, click Setup. You will be asked if you wish to create a new repo, you do. It does a test run, you click Save and Sync, it might be a bit slow.
 
-* When thats finished (and not before), go to each one of your other tomboy-ng instances in turn, same thing, click SetUp, no questions about creating a repo this time, but depending on your previous sync state, you may get some clashes. If you did run a full sync before this all started as recommended, you can safely tell tomboy-ng to use all the remote notes and let it run.
+   * When thats finished (and not before), go to each one of your other tomboy-ng instances in turn, same thing, click SetUp, no questions about creating a repo this time, but depending on your previous sync state, you may get some clashes. If you did run a full sync before this all started as recommended, you can safely tell tomboy-ng to use all the remote notes and let it run.
 
 
 
@@ -116,4 +118,3 @@ OK, the answer (and background reasons) is almost the same as changing to Select
 Easily ? No !
 
 Willing to play a bit, maybe. Github keeps every revision of your notes it has seen. In their web interface, you can go back to a previous version of a note, download  to your computer (no, not in tomboy-ng) as a markdown file. I make another app called TomboyTools, https://github.com/davidbannon/TomboyTools that will allow you to import that markdown note into your tomboy-ng repository converting it to Tomboy XML.  I have not tested this ...
-
