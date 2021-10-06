@@ -7,6 +7,8 @@
 
 **Update** - first draft of this document stated, incorrectly, that you should not give the Token any permissions, in fact, you must give it "Repo" permission (or scope) as Github likes to say.
 
+And please be careful pasting the token into the Settings field, as you cannot see it all, I have found it easy to leave a character or two from previous token in that field. Next version will  fix ....
+
 
 
 **Overview**
