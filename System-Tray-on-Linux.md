@@ -21,7 +21,7 @@ As to why the Gnome Developers make System Tray so hard, I don't know!  I cannot
 
 ### Debian Gnome
 
-Debian 11 or Bullseye with **Gnome** has two issues, firstly, GTK2 versions of tomboy-ng earlier than 0.32g cannot find a necessary library (sadly, early in 2021 Debian replaced libappindicator3-1 with libayatana-appindicator3-1). So please consider upgrading tomboy-ng. https://github.com/tomboy-notes/tomboy-ng
+Debian 11 or Bullseye with **Gnome** has two issues, firstly, GTK2 versions of tomboy-ng earlier than 0.32g cannot find a necessary library (sadly, early in 2021 Debian renamed their appindicator library). So please consider upgrading tomboy-ng. https://github.com/tomboy-notes/tomboy-ng
 
 Secondly, you need to manually install gnome-shell-extension-appindicator, log out and back in again.   When you next start tomboy-ng, it will ask if you want the plugin enabled, answer yes.  Note, you can enable and disable the plugin with the gnome-extensions command.
 
