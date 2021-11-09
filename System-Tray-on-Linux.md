@@ -23,16 +23,17 @@ As to why the Gnome Developers make System Tray so hard, I don't know!  I cannot
 
 Debian 11 or Bullseye with **Gnome** has two issues, firstly, the version of tomboy-ng in the Bullseye Repository cannot find a necessary library (sadly, early in 2021 Debian renamed their appindicator library !). So please consider upgrading tomboy-ng. https://github.com/tomboy-notes/tomboy-ng
 
-Secondly, you need to manually install gnome-shell-extension-appindicator, log out and back in again.   When you next start tomboy-ng, it will ask if you want the plugin enabled, answer yes.  Note, you can enable and disable the plugin with the gnome-extensions command.
+Secondly, you need to manually install gnome-shell-extension-appindicator.    
 
 `su -c "apt install gnome-shell-extension-appindicator" [enter]`
 
+Log out and back in again. When you next start tomboy-ng, it will ask if you want the plugin enabled, answer yes.  Note, you can enable and disable the plugin with the gnome-extensions command.
 
 ### Fedora Gnome
 Install gnome-shell-extension-appindicator (that will also install libappindicator-gtk3), log out and back in, start tomboy-ng and answer 'yes' when asked about enabling the plugin. 
 
 ### Ubuntu Gnome
-Just works as it should, "out of the box". Ubuntu Gnome has the gnome-shell-extension-appindicator installed and enabled and it uses libappindicator1 (or libayana in 21.10) library. Make sure you have a current version.
+Just works as it should, "out of the box". Ubuntu Gnome has the gnome-shell-extension-appindicator installed and enabled and it uses libappindicator1 (or libayana in 21.10) library. Make sure you have a current version if using U21.10.
 
 ### Open Suse Gnome
 Its just a bit harder in SUSE. Firstly, the QT5 version is the one to use, the GTK2 tomboy-ng has (Wayland) problems. Next, you need to install the same Gnome plugin mentioned above but it does not exist (as far as I can determine) in the SUSE repository. So, you need to install it via your browser from the [Gnome Extensions Web Site](https://extensions.gnome.org/). When you land, the first time, on that page, you see it tells you you need to install things, firstly, a plugin into your Browser (just a couple of clicks) and, fortunately, the other other component, is already installed.
