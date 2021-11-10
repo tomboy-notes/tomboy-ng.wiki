@@ -33,7 +33,17 @@ Log out and back in again. When you next start tomboy-ng, it will ask if you wan
 Install gnome-shell-extension-appindicator (that will also install libappindicator-gtk3), log out and back in, start tomboy-ng and answer 'yes' when asked about enabling the plugin. 
 
 ### Ubuntu Gnome
-Just works as it should, "out of the box". Ubuntu Gnome has the gnome-shell-extension-appindicator installed and enabled and it uses libappindicator1 (or libayana in 21.10) library. Make sure you have a current version if using U21.10.
+Just works as it should, "out of the box" except Ubuntu 21.10.  Ubuntu Gnome has the gnome-shell-extension-appindicator installed and enabled and it uses libappindicator1 (or libayana in 21.10) library. 
+
+**Ubuntu 21.10 Gnome** however does 'something' different, your menu from the TrayIcon pops up in apparently random places.  Getting the newest tomboy-ng from here will help, especially once tomboy-ng v0.34 is released. But the version in the Ubuntu repo can be made work if you run the following commands -
+
+  `echo  "LAZUSEAPPIND=YES" >>  ~/.profile`
+
+  `sudo ln -s /usr/lib/x86_64-linux-gnu/libayatana-appindicator3.so.1.0.0 /usr/lib/x86_64-linux-gnu/libappindicator3.so.1`
+
+The first line adds an env var your profile so that tomboy-ng knows to use the appindicator model, the second line, **run as root**, adds a symlink from the libayatana library to the name this library used to be called. Be careful with both commands, a mistake can be messy.
+
+Make sure you have a current version if using U21.10.
 
 ### Open Suse Gnome
 Its just a bit harder in SUSE. Firstly, the QT5 version is the one to use, the GTK2 tomboy-ng has (Wayland) problems. Next, you need to install the same Gnome plugin mentioned above but it does not exist (as far as I can determine) in the SUSE repository. So, you need to install it via your browser from the [Gnome Extensions Web Site](https://extensions.gnome.org/). When you land, the first time, on that page, you see it tells you you need to install things, firstly, a plugin into your Browser (just a couple of clicks) and, fortunately, the other other component, is already installed.
