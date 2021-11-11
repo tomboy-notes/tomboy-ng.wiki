@@ -3,12 +3,9 @@
 
 
 
-**Draft - applies to beta release of tomboy-ng v0.33d.*** Available from the [github release page](https://github.com/tomboy-notes/tomboy-ng/releases/tag/v0.33a). If you use this, please report your experiences, good or bad.
+**A work in progress - applies to beta release of tomboy-ng v0.33d.*** Available from the [github release page](https://github.com/tomboy-notes/tomboy-ng/releases/tag/v0.33a). If you use this, please report your experiences, good or bad.
 
 **Update** - first draft of this document stated, incorrectly, that you should not give the Token any permissions, in fact, you must give it "Repo" permission (or scope) as Github likes to say.
-
-And please be careful pasting the token into the Settings field, as you cannot see it all, I have found it easy to leave a character or two from previous token in that field. Next version will  fix ....
-
 
 
 **Overview**
@@ -17,7 +14,7 @@ You can use Github Sync in the same way as File Sync or Tomboy's Network Sync, s
 
 
 
-In addition, syncing to Github allows you to access your notes through Github's pretty reasonable Markdown editor. So, view and edit using your phone, tablet or a friend's computer. Need nothing but a browser.
+In addition, syncing to Github allows you to access your notes through Github's pretty reasonable Markdown editor. So, view and edit using your phone, tablet or a friend's computer. Need nothing but a browser needed.
 
 
 
@@ -27,11 +24,11 @@ Everyone has a different view of these issues. When you move your notes into a c
 
 
 
-Github Sync in tomboy-ng allows "selective sync" - only notes in a particular Notebook, SyncGithub are moved to Github. Clearly, this is no longer a general purpose sync service if you take that approach, its your choice. You can use both File Sync and Github Sync on the same notes repository, in this model, Github is just there to allow mobile access to those notes you select.
+Github Sync in tomboy-ng allows an optional "selective sync" - only notes in a particular Notebook, **SyncGithub** are moved to Github. Clearly, this is no longer a general purpose sync service if you take that approach, its your choice. You can use both File Sync and Github Sync on the same notes repository, in this model, Github is just there to allow mobile access to those notes you select.
 
 
 
-You also need to consider if using Github Sync exposes other content you may have on Github.
+You also need to consider the risk to other content you may have on Github if your Access Token is compromised.
 
 
 
@@ -47,7 +44,7 @@ Pretty simple, tomboy-ng 0.34 (or 0.33d for the risk takers) and a github accoun
 
 **SetUp**
 --------
-   * Firstly, decide now if you will use a "selective sync" or sync your full repository. You can change later (easy to remove and recreate the repo) but better to get it right the first time. If its selective, create a tomboy-ng notebook called SyncGithub (yes, cases sensitive, no space) and maybe add some notes to it.
+   * Firstly, decide now if you will use a "selective sync" or sync your full repository. You can change later (easy to remove and recreate the repo) but better to get it right the first time. If its selective, create a tomboy-ng notebook called SyncGithub (yes, cases sensitive, no space) and maybe add some notes to it. To create a notebook, from tomboy-ng's Search window, right click the notebook list, left hand side.
 
    * Next, if you don't already have a Github account (or want a separate one for this purpose) go to https://github.com and create that account.
 
@@ -65,11 +62,11 @@ Github's  preferred access model involves a security Token, its a 40 character "
 
 
 
-Go to https://github.com/settings/tokens/new enter some arbitrary note in the field (maybe something like tomboy Oct21 ?) enable only the "Repo" scope, choose what you think is a reasonable expire time and hit the green "generate Token" button. Copy the text of the token into your clipboard and paste it into tomboy-ng's Token field.  Github will send you email reminders when the token is about to expire.
+Go to https://github.com/settings/tokens/new enter some arbitrary note in the field (maybe something like tomboy Oct21 ?) enable only the "Repo" scope, choose what you think is a reasonable expire time and hit the green "generate Token" button. Copy the text of the token into your clipboard and paste it into tomboy-ng's Token field and click the ChangeSyncRepo button.  Github will send you email reminders when the token is about to expire.
 
 
 
-If you are replacing an expired token, paste it over the existing one (ensuring none of the existing one is left) and click the Sync Enabled tick box, off and then again to turn it back on.
+If you are replacing an expired token, paste it in, click the Sync Enabled tick box, off and then again to turn it back on.
 
 
 
@@ -83,9 +80,9 @@ You may want to do this to stop using Github, you want to change your decision a
 
    * First, if you intend to make a new Repo, go to all your tomboy-ng clients and sync them, having them all on the same sync level makes reestablishing sync a lot easier.
 
-   * Logon to Github's web page, browse to the tb_notes repository and click the "gear icon, Settings" near to top row. That takes you to settings for this repo, scroll down to the very bottom, last entry under *Danger Zone* is *delete this repository*, click the button, type (or copy and paste) the exact repository name, it MUST be your_user_name/**tb_notes**. Done, Github indicate that content is now permanently gone.
+   * Logon to Github's web page, browse to your **tb_notes** repository and click the "gear icon, Settings" near to top row. That takes you to settings for this repo, scroll down to the very bottom, last entry under *Danger Zone* is *delete this repository*, click the button, type (or copy and paste) the exact repository name, it MUST be your_user_name/**tb_notes**. Done, Github indicate that content is now permanently gone. Your notes are still safe on your computer.
 
-   * If you want to now recreate the repo and, perhaps change your Selective policy, now is the time to play with SyncGithub notebooks.
+   * If you want to now recreate the repo and, perhaps change your Selective policy, now is the time to add or remove your SyncGithub notebook.
 
    * Back in tomboy_ng, Settings, Sync Tab, Github, your user name and token (if current) should still be displayed, click Setup. You will be asked if you wish to create a new repo, you do. It does a test run, you click Save and Sync, it might be a bit slow.
 
@@ -101,7 +98,7 @@ OK, easy. In tomboy-ng, Settings, Sync Tab, Github. Click the Sync Enabled check
 
 **I want to use Selective Sync**
 --------
-If you are already using Github Sync but not Selective, your best approach (by far) is to remove the Github sync repo (see above), make a new notebook called *SyncGithub* (exactly like that) and add least one note to and then create a new repo. Then, bring your other instances of tomboy-ng back into the new sync with the Setup button. You need only add that Notebook in the tomboy-ng instance that you use to make the new repo, when you rejoin the others, they will download the new notebook.
+If you are already using Github Sync but not Selective, your best approach (by far) is to remove the Github sync repo (see above), make a new notebook called *SyncGithub* (exactly like that) and add at least one note to and then (assuming your github userbame and Token is still current) click ChangeSyncRepo button. Then, bring your other instances of tomboy-ng back into the new sync with the Setup button. You need only add that Notebook in the tomboy-ng instance that you use to make the new repo, when you rejoin the others, they will download the new notebook.
 
 
 
@@ -112,6 +109,12 @@ Warning, trying to convert an existing Github repo to a Selective one does not w
 **I don't want to use Selective Sync**
 --------
 OK, the answer (and background reasons) is almost the same as changing to Selective Sync (above) except that after you remove the existing Github repo and before you re-create it, you MUST remove the SyncGithub notebook from EVERY instance of tomboy-ng you use. You do not need to take notes out of the notebook before you remove the notebook, the notes will be safe.
+
+
+
+**Can I use File Sync and Github Sync ?**
+--------
+Sure can. Probably you want to keep all your tomboy-ng instances in sync with File Sync and then use Github Sync to make some or all notes available online. I suggest you have only one computer pushing notes to Github under that model. Having more than one computer using both File Sync and Github Sync at the same time might be risky and is not tested.
 
 
 
