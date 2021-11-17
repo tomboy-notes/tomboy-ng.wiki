@@ -1,4 +1,4 @@
-Contributions and Feature Requests
+<underline>Contributions and Feature Requests</underline>
 ===========
 
 
@@ -21,6 +21,8 @@ If you would like to make a direct contribution to tomboy-ng via a pull request,
 
 
 
+
+
 **Feature Requests**
 --------
 You are very welcome to submit requests for new or improved features in tomboy-ng.  If you have a github account (its free) create or add to an issue here, else, please send me an email to the address listed in the tomboy-ng install kits.
@@ -39,7 +41,7 @@ If you sync your notes to some site outside your control, or even just have nose
 
 **Multi Level Bullets**
 --------
-Sadely, this is quite hard, I have, in the past had one request for it, is there a need ?
+Done in version 0.34 of tomboy-ng.
 
 
 
@@ -61,7 +63,7 @@ By netsync, I mean to dedicated servers like Snowy, Rainy or, more practicable t
 
 
 
-A recent project to make tomboy-ng sync with NextCloud Notes uncovered a NextCloud API 'inconsistency' and we are waiting to see that fixed.
+And perhaps v0.34's ability to display (and edit) your notes online on any device with a browser solves this problem ?
 
 
 

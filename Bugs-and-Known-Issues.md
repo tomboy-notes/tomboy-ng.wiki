@@ -1,4 +1,4 @@
-tomboy-ng Bugs and Known Issues
+<underline>tomboy-ng Bugs and Known Issues</underline>
 ===========
 
 
@@ -87,7 +87,7 @@ These are things I have no immediate plans to fix, but they might be addressed s
 
 * Restoring cursor position on note load.
 
-* Network Sync - most users happy with file sync. With sshfs, you can sync to any server you can ssh to. Version 0.34 will allow sync with Github, full network access, views and edit notes online and Github maintains the security for us. 
+* Network Sync - most users happy with file sync. With sshfs, you can sync to any server you can ssh to.
 
 * Dark theme is less than perfect on Windows and unknown on Mac.  Windows will not let us set a dark background to buttons, must look at owner draw modes.
 

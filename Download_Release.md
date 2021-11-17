@@ -1,9 +1,13 @@
-tomboy-ng v0.33 Release Page
+<underline>tomboy-ng v0.34 Release Page</underline>
 ===========
 
 
 
 <sub>Don't edit this file, its generated from Releases.note in doc dir, converted to md and processed by releasepage tool.</sub>
+
+
+
+**WARNING:** if you use already File Sync, in v0.34, you must go into Settings->Sync>FileSync and tick the Enable box. Its a new setting and I cannot tell if you have it unticked because its new or because you want it unticked !
 
 
 
@@ -21,31 +25,27 @@ Downloads and information for specific platforms further down the page.
 
 * [Linux Downloads](https://github.com/tomboy-notes/tomboy-ng/wiki/Download_Release#Linux)
 
-**Note** - there is a very raw and untested beta of the next release in the [main release](https://github.com/tomboy-notes/tomboy-ng/releases) repository. Its labeled v0.33d and adds multilevel bullets and the ability to sync with Github. The latter also allows you to read and edit notes on, for example, your smart phone, all that is needed is a browser. Be aware this is very new code, things might go wrong.
+
 
 **Release Notes**
 ========
-* Undo (Ctr-Z) and Redo (Ctrl-Y) is now implemented. Each keypress is an event, the code to detect that a key is part of a sequence is too obtrusive. A setting allows disabling Undo if desired, I have not established clearly just what effect it has on performance.
+* Multilevel bullets
 
-* SysTray support for Linux systems using the Gnome Desktop, even Fedora !  Install gnome-shell-extension-appindicator package, restart.
+* Github Sync - its now possible to sync your notes with the online Github. This provides two related capabilities -
 
-* Substantially faster indexing at startup, will help users with large (>10K) notes and good hardware.
+* Firstly, Github Sync is another general purpose sync target. One thats available whenever you have network access. While it works much like file sync, its a touch more complicated, requiring a github account and access token. But not hard !
 
-* Don't show missing SysTray warning without good reason, console messages.
+* Secondly, Github Sync offers you a means to access your notes online from any device with a browser. Read and even write if you like using Github's markdown editor.
 
-* The help note, "System Tray on Linux" now points to a solution for System Tray issues on Debian Bulleseye using Gnome Desktop.
+* Github Sync does require some setup and has some security and privacy implications, be sure to read  [Github Sync Docs](https://github.com/tomboy-notes/tomboy-ng/wiki/Github-Sync)
 
-* Improvements to in-note Find. It now responds to F3 or Ctrl-G for forward Finding, shift will go backwards. The Ctrl-Enter and Alt-Enter still works but I personally regret introducing it, sorry !  The new key bindings are far more widely used in other applications (Firefox, Thunderbird, MacOS ...).
+* Better Notebook tools - a right click on the Notebook listbox, left hand side of the Search Window, has a menu that allows management of Notebooks, create a new one, manage the notes in each notebook, delete a notebook.
 
-* Improved markdown export especially relating to blocks of fixed spacing font.
+* Configurable date stamp - you can now select the format that a date stamp uses, Settings, Notes tab.
 
-* You can disable notifications.
+* **Bug Fixes** - Better System Tray Icon for some Gnome based linux distributions, minor spelling bug, more robust markdown export, centre a new note.
 
-* A slight change to the Calc function to make its operation easier to understand.
 
-* Better Dark Theme support.
-
-* **Bug Fixes -** Restructed initial config; MacOS find messages; Ctrl-N not working if in Search panel; Notebook list in a note's Notebook edit screen; exporting MD from SingleNoteMode
 
 
 
@@ -59,13 +59,13 @@ tomboy-ng is available for Linux, Mac and Windows. For Debian Bullseye and Ubunt
 
 **Windows**
 --------
-Tested on 32bit Windows Vista and 64bit Windows 10.  Windows users should download the Windows Installer, https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.33a/tomboy-ng-setup-0.33a.exe, it works for both 32 and 64bit installs.  Windows Defender will (quite rightly) tell you it stopped an unrecognised app, warning its risky. Click "More Info" and you will see a "Run Anyway". Now you will be asked if you want to allow an unknown publisher (me!) to change your device. If you do, click yes. Depending on your build of Win10, you may need to go through a process of clicking the More Info link and Run Anyway, possibly through several stages.
+Tested on 32bit Windows Vista and 64bit Windows 10.  Windows users should download the Windows Installer, https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.34/tomboy-ng-setup-0.34.exe, it works for both 32 and 64bit installs.  Windows Defender will (quite rightly) tell you it stopped an unrecognised app, warning its risky. Click "More Info" and you will see a "Run Anyway". Now you will be asked if you want to allow an unknown publisher (me!) to change your device. If you do, click yes. Depending on your build of Win10, you may need to go through a process of clicking the More Info link and Run Anyway, possibly through several stages.
 
 
 
 **MacOS**
 --------
-Tested on a Mac Sierra Powerbook. Use (https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.33a/tomboy-ng64_0.33a.dmg). Install by double clicking the .dmg file and drag the tomboy-ng icon into the nearby Applications Folder. Because I don't pay a fee to Apple, first time users will need to control click (that is, hold the Control Key down and click) the tomboy-ng icon in Applications and select "Open".
+Tested on a Mac Sierra Powerbook. Use (https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.34/tomboy-ng64_0.34.dmg). Install by double clicking the .dmg file and drag the tomboy-ng icon into the nearby Applications Folder. Because I don't pay a fee to Apple, first time users will need to control click (that is, hold the Control Key down and click) the tomboy-ng icon in Applications and select "Open".
 
 
 
@@ -93,13 +93,13 @@ For distributions that use .deb packages (but cannot use the PPA), do yourself a
 --------
 Firstly, consider using the PPA (above). Otherwise, generally, all versions work fine but earlier distributions should use GTK2 and recent ones may use Qt5 based version.
 
-* 16.04 Use GTK2 version[32bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.33a/tomboy-ng_0.33a-0_i386.deb) or [64bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.33a/tomboy-ng_0.33a-0_amd64.deb). Will not work with QT5.
+* 16.04 Use GTK2 version[32bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.34/tomboy-ng_0.34-0_i386.deb) or [64bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.34/tomboy-ng_0.34-0_amd64.deb). Will not work with QT5.
 
-* 18.04 Ubuntu Mate, 18.04 Gnome - please use the GTK2 version [32bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.33a/tomboy-ng_0.33a-0_i386.deb) or [64bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.33a/tomboy-ng_0.33a-0_amd64.deb).  Difficult to make work with Qt5.
+* 18.04 Ubuntu Mate, 18.04 Gnome - please use the GTK2 version [32bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.34/tomboy-ng_0.34-0_i386.deb) or [64bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.34/tomboy-ng_0.34-0_amd64.deb).  Difficult to make work with Qt5.
 
-* 20.04 Your choice between  [64bit QT](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.33a/tomboy-ng_0.33a-0_amd64Qt.deb)  which needs the Qt5 libraries or the [64bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.33a/tomboy-ng_0.33a-0_amd64.deb) which needs only a couple of extra things.
+* 20.04 Your choice between  [64bit QT](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.34/tomboy-ng_0.34-0_amd64Qt.deb)  which needs the Qt5 libraries or the [64bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.34/tomboy-ng_0.34-0_amd64.deb) which needs only a couple of extra things.
 
-* 210.4 As above but the QT5 version has a problem with [Dark Theme](https://github.com/tomboy-notes/tomboy-ng/wiki/Bugs-and-Known-Issues#QT5-versions-and-Dark-Theme)
+* 21.04 As above but the QT5 version has a problem with [Dark Theme](https://github.com/tomboy-notes/tomboy-ng/wiki/Bugs-and-Known-Issues#QT5-versions-and-Dark-Theme)
 
 
 
@@ -117,12 +117,12 @@ On Ubuntu, you can install the appropriate package in one of several way  -
 
 Like this -
 
-    sudo apt install ./tomboy-ng_0.32-0_amd64.deb [enter]
+    sudo apt install ./tomboy-ng_0.34-0_amd64.deb [enter]
 
 
 **Linux Mint**
 --------
-Firstly, consider using the PPA (above).  Otherwise note I have only tested against 19.2 Cinnamon. This, and 19.3 Cinnamon are based on Ubuntu 18.04, so use the GTK versions only,  [32bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.33a/tomboy-ng_0.33a-0_i386.deb) or [64bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.33a/tomboy-ng_0.33a-0_amd64.deb) .
+Firstly, consider using the PPA (above).  Otherwise note I have only tested against 19.2 Cinnamon. This, and 19.3 Cinnamon are based on Ubuntu 18.04, so use the GTK versions only,  [32bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.34/tomboy-ng_0.34-0_i386.deb) or [64bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.34/tomboy-ng_0.34-0_amd64.deb) .
 
 Click on the appropriate link from your browser and allow the suggested installer, GDebi, to run the install for you. Linux Mint does report any install errors that happen during this process (unlike some distros!) so its a good approach.
 
@@ -132,7 +132,7 @@ Click on the appropriate link from your browser and allow the suggested installe
 
 **Fedora**
 --------
-Tested on Fedora 33 and 34. Generally, on Fedora the [GTK2 32bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.33a/tomboy-ng-0.33a-2.x86.rpm) or [GTK2 64bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.33a/tomboy-ng-0.33a-2.x86_64.rpm) version is recommended. To install, please click on appropriate link, download and save, then use the yum command, eg -
+Tested on Fedora 33 and 34. Generally, on Fedora the [GTK2 32bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.34/tomboy-ng-0.34-2.x86.rpm) or [GTK2 64bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.34/tomboy-ng-0.34-2.x86_64.rpm) version is recommended. To install, please click on appropriate link, download and save, then use the yum command, eg -
 
 
 
@@ -143,7 +143,7 @@ Tested on Fedora 33 and 34. Generally, on Fedora the [GTK2 32bit](https://github
 
 
 
- The [QT5 version](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.33a/tomboy-ngQt-0.33a-2.x86_64.rpm) has a problem with [Dark Theme](https://github.com/tomboy-notes/tomboy-ng/wiki/Bugs-and-Known-Issues#QT5-versions-and-Dark-Theme) and generates some harmless warnings messages.
+ The [QT5 version](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.34/tomboy-ngQt-0.34-2.x86_64.rpm) has a problem with [Dark Theme](https://github.com/tomboy-notes/tomboy-ng/wiki/Bugs-and-Known-Issues#QT5-versions-and-Dark-Theme) and generates some harmless warnings messages.
 
 
 
@@ -155,7 +155,11 @@ An older version of tomboy-ng, v0.32 is available in the Debian **Bullseye** rep
 
 
 
-For earlier versions of Debian and distros based on them, (e.g, MX Linux 18.x), you will need to use the [32bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.33a/tomboy-ng_0.33a-0_i386.deb) or [64bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.33a/tomboy-ng_0.33a-0_amd64.deb) GTK2 version. Stretch does not have the Qt5 Pascal libraries in its repository.  By time you get to Debian 10.4, Qt is, perhaps, a better bet if you are using 64bit. [64bit QT](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.33a/tomboy-ng_0.33a-0_amd64Qt.deb).
+This release version will be available in Testing (bookworm) shortly after release.
+
+
+
+For earlier versions of Debian and distros based on them, (e.g, MX Linux 18.x), you will need to use the [32bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.34/tomboy-ng_0.34-0_i386.deb) or [64bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.34/tomboy-ng_0.34-0_amd64.deb) GTK2 version. Stretch does not have the Qt5 Pascal libraries in its repository.  By time you get to Debian 10.4, Qt is, perhaps, a better bet if you are using 64bit. [64bit QT](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.34/tomboy-ng_0.34-0_amd64Qt.deb).
 
 
 
@@ -182,7 +186,7 @@ I recommend downloading the file and using the apt command (note the full path t
 
 **OpenSuse**
 --------
-If you are using the Gnome Desktop, then use the  [Qt5 64bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.33a/tomboy-ngQt-0.33a-2.x86_64.rpm) version and look at https://github.com/tomboy-notes/tomboy-ng/wiki/System-Tray-on-Linux . Other Desktops should be OK with [GTK2 32bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.33a/tomboy-ng-0.33a-2.x86.rpm) or [GTK2 64bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.33a/tomboy-ng-0.33a-2.x86_64.rpm). Almost all the necessary libraries seem to be pre installed in either case.
+If you are using the Gnome Desktop, then use the  [Qt5 64bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.34/tomboy-ngQt-0.34-2.x86_64.rpm) version and look at https://github.com/tomboy-notes/tomboy-ng/wiki/System-Tray-on-Linux . Other Desktops should be OK with [GTK2 32bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.34/tomboy-ng-0.34-2.x86.rpm) or [GTK2 64bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.34/tomboy-ng-0.34-2.x86_64.rpm). Almost all the necessary libraries seem to be pre installed in either case.
 
 
 
@@ -209,7 +213,7 @@ Mageia warns you if you try to install a package who's signature it does not rec
     sudo rpm --import tomboy-ng-GPG-KEY [enter]
 
 
-Then, you can just click on the appropriate tomboy rpm link  [GTK2 32bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.33a/tomboy-ng-0.33a-2.x86.rpm) or [GTK2 64bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.33a/tomboy-ng-0.33a-2.x86_64.rpm) and allow Software Installer to install it for you but I found it occasionally generated an error that you don't get to see ! Try it by all means but if you don't find your tomboy-ng installed or upgraded, then revert to old fashioned way, download the file, save it, and use a command a bit like this -
+Then, you can just click on the appropriate tomboy rpm link  [GTK2 32bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.34/tomboy-ng-0.34-2.x86.rpm) or [GTK2 64bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.34/tomboy-ng-0.34-2.x86_64.rpm) and allow Software Installer to install it for you but I found it occasionally generated an error that you don't get to see ! Try it by all means but if you don't find your tomboy-ng installed or upgraded, then revert to old fashioned way, download the file, save it, and use a command a bit like this -
 
 
 
@@ -230,7 +234,7 @@ To install, please download and save the file, then use the rpm command, note th
 
 **Raspberry PI**
 --------
-Users of the official Raspberry Pi OS (previously know as Raspbian) can now download a deb and install it using the apt commands mentioned above.  Note its 32bit, even if your Raspberry Pi is 64bit the OS is 32bit at present. I have not tested against things like Ubuntu's 64bit OS or the testing Raspberry Pi OS.   Download [GTK2 32bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.33a/tomboy-ng_0.33a-0_armhf.deb)
+Users of the official Raspberry Pi OS (previously know as Raspbian) can now download a deb and install it using the apt commands mentioned above.  Note its 32bit, even if your Raspberry Pi is 64bit the OS is 32bit at present. I have not tested against things like Ubuntu's 64bit OS or the testing Raspberry Pi OS.   Download [GTK2 32bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.34/tomboy-ng_0.34-0_armhf.deb)
 
 
 

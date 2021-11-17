@@ -1,11 +1,15 @@
-Tomdroid Sync
+<underline>Tomdroid Sync</underline>
 ===========
+
+
+
+**WARNING** - I am not aware of anyone using Tomdroid Sync, as I am not particularly proud of it, its clunky to use and perhaps the online note access provided by GitHub Sync makes it unnecessary. So, unless I receive an indication its needed by someone, **Tomdroid Sync may be removed in future versions of tomboy-ng.**
 
 
 
 Welcome to tomboy-ng's take on Tomdroid. Please be aware that its an experimental feature in tomboy-ng and its heavily dependent on what Tomdroid itself does. However, the author has been routinely using this model for a couple of weeks now on several different Android devices and so far it seems functional. He would greatly like to hear your experiences.
 
-**WARNING I have heard of exactly zero other users using this capability, I believe it is just a bit too clunky for most people and I am considering removing it from tomboy-ng in the not too distant future. DRB October 2021**
+
 
 **Background**
 --------
@@ -35,6 +39,8 @@ tomboy-ng, as of release V0.32 can do a *one to one* file sync between Tomdroid 
 
 
 
+
+
 **First Time SetUp**
 --------
 Assuming you already have notes in your tomboy-ng and a fresh install of Tomdroid, you should -
@@ -53,7 +59,7 @@ Now, use the cable to connect the PC to a Android Device. The device will ask yo
 
 
 
-On your Linux box, go to tomboy-ng's Settings, *Basic Tab*, and tick *Show* *Tomdroid Sync*. Note it is experimental. Now,  you should either run a normal (that is, not Tomdroid) sync or take a snapshot, or, better still, both ! Snapshots are easy, Settings, Recover Tab, click *Take a Manual Snapshot*. Too Easy !
+On your Linux box, go to tomboy-ng's Settings, *Basic Tab*, and tick *Show* <underline>*Tomdroid Sync*</underline>. Note it is experimental. Now,  you should either run a normal (that is, not Tomdroid) sync or take a snapshot, or, better still, both ! Snapshots are easy, Settings, Recover Tab, click *Take a Manual Snapshot*. Too Easy !
 
 
 
@@ -61,7 +67,7 @@ The Main Menu will now have a "Tomdroid" entry. Click it !
 
 
 
-The next screen will try and find your Android Device, in particular the directory containing the Tomdroid Sync Files. If all is well, it will suggest you click "Join", do so. It will take a minute or two, maybe much longer,  to transfer copies of your PC notes to the Device. When that is finished, use the PC's File Manger to close the connection to the Device. Unplug the USB cable.
+The next screen will try and find your Android Device, in particular the directory containing the <underline>Tomdroid Sync</underline> Files. If all is well, it will suggest you click "Join", do so. It will take a minute or two, maybe much longer,  to transfer copies of your PC notes to the Device. When that is finished, use the PC's File Manger to close the connection to the Device. Unplug the USB cable.
 
 
 
@@ -77,7 +83,7 @@ Important that this process be followed at each sync.
 
 * Connect the Device to the PC with a USB cable.
 
-* From within tomboy-ng, click Tomdroid Sync, it should identify your device as previously synced and suggest you hit the Sync button.
+* From within tomboy-ng, click <underline>Tomdroid Sync</underline>, it should identify your device as previously synced and suggest you hit the Sync button.
 
 * Close the connection, unplug the USB cable, restart Tomdroid and touch the Sync symbol to complete the sync.
 
@@ -88,14 +94,16 @@ If you also sync your tomboy-ng to other laptops or computers, it makes sense to
 
 
 **General Advice**
-
+--------
 Tomdroid options and their effects.
-
+--------
 * ***Clear Notes - Clear all notes from local database.***  If you use this option and then touch (Tomdroid's) sync, you'll get a fresh set of notes based on whats currently in the sync dir.
 
-* ***Delete Remote Notes - Delete all notes from remote service.*** Careful with this one ! If you do this and then run a sync from tomboy-ng, all previously synced notes will be deleted (but, backed up first) from your tomboy-ng install.  Almost certainly not what you want, so, please be careful. If you find your self in this position, run a Join rather than a Sync, a Join does not delete files so is always safe. Remember that tomboy-ng has some tools to help recover from misuse of above tools.
+* ***Delete Remote Notes - Delete all notes from remote service.*** <highlight>Careful with this one !</highlight> If you do this and then run a sync from tomboy-ng, all previously synced notes will be deleted (but, backed up first) from your tomboy-ng install.  Almost certainly not what you want, so, please be careful. If you find your self in this position, run a Join rather than a Sync, a Join does not delete files so is always safe. Remember that tomboy-ng has some tools to help recover from misuse of above tools.
 
-* If you have had notes in your Tomdroid but wish to clear them all out before a sync, so your Tomdroid contains only the notes from your tomboy-ng collection, then do use both of the above, then touch Tomdroid's sync button. Then (after firmly closing Tomdroid, as usual) run a tomboy-ng Tomdroid Join creating a new sync connection.
+* If you have had notes in your Tomdroid but wish to clear them all out before a sync, so your Tomdroid contains only the notes from your tomboy-ng collection, then do use both of the above, then touch Tomdroid's sync button. Then (after firmly closing Tomdroid, as usual) run a tomboy-ng Tomdroid <highlight>Join</highlight> creating a new sync connection.
+
+
 
 
 

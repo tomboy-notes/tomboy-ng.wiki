@@ -1,4 +1,4 @@
-Building tomboy-ng
+<underline>Building tomboy-ng</underline>
 ===========
 
 
@@ -17,7 +17,11 @@ Tomboy-ng is built on Linux, Windows or Mac using  -
 
 * Lazarus - https://www.lazarus-ide.org/ - version 2.0.10  (earlier versions may have some specific bugs, can be patched but easier to use 2.0.10 or later. Lazarus Fixes or trunk don't need patches either.)
 
+* Note that Lazarus 2.2.0 and later can better handle the problems that the Gnome Desktop has with the System Tray Icon.
+
 * kcontrols - https://bitbucket.org/tomkrysl/kcontrols - current version requires no patches.
+
+
 
 
 
