@@ -35,7 +35,7 @@ Install gnome-shell-extension-appindicator (that will also install libappindicat
 ### Ubuntu Gnome
 Just works as it should, "out of the box" except Ubuntu 21.10.  Ubuntu Gnome has the gnome-shell-extension-appindicator installed and enabled and it uses libappindicator1 (or libayana in 21.10) library. 
 
-**Ubuntu 21.10 Gnome** however does 'something' different, your menu from the TrayIcon pops up in apparently random places.  Getting the newest tomboy-ng from here will help, especially once tomboy-ng v0.34 is released. But the version in the Ubuntu repo can be made work if you run the following commands -
+**Ubuntu 21.10 Gnome** however does 'something' different, your menu from the TrayIcon pops up in apparently random places.  Getting the newest tomboy-ng (v0.34) from here will solves the problem. But the version in the Ubuntu repo can be made work if you run the following commands (but probably easier to use v0.34 from here or the PPA) -
 
   `echo  "LAZUSEAPPIND=YES" >>  ~/.profile`
 
