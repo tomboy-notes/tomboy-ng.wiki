@@ -1,19 +1,17 @@
 ## Release Plan
-With v0.33 out now, tomboy-ng release cycles are a little longer. Given that basic functionality is almost all there now, we can afford the luxury of a beta release cycle before formal release, the extra testing period will ensue a quality release and avoid bugs that sometimes creep in that require an unexpected (to me) combination to demonstrate.
-
-So, please see the [github release page](https://github.com/tomboy-notes/tomboy-ng/releases/tag/v0.33a) , v0.33d is there as a pre-release packages, multilevel bullets and a Github Sync. 'd' for dangerous. 
+With v0.34 out now, tomboy-ng release cycles are a little longer. Given that basic functionality is almost all there now, we can afford the luxury of a beta release cycle before formal release, the extra testing period will ensue a quality release and avoid bugs that sometimes creep in that require an unexpected (to me) combination to demonstrate.
 
 ## New Features
-Any, all or even none of these may make it into v0.34 or beyond. 
+Any, all or even none of these may make it into v0.35 or beyond. 
 
 ### Calc separator
-In the calculator, many countries use the comma instead of a period as a decimal separator.
+In the calculator, many countries use the comma instead of a period as a decimal separator. Turns out this could be quite a challenge, my apologies to people from locales where this is an issue.
 
 ### Reindex when note added externally.
 When adding a file as a note in the repo, from the command line, we should be able to notify the existing instance that it should reindex ?
 
 
-### Run autosave in a separate thread (on schedule for 0.34).
+### Run autosave in a separate thread (Done in v0.34).
 This will deliver two advantages :
 1. Will be less obtrusive to a user busily typing away, may help with some existing issues.
 2. By taking save out of a critical timing loop, I can do a better job of saving, in particular, make the xml pretty.
@@ -24,12 +22,9 @@ I have already made the Normalising code from commonmark a separate unit. So, th
 Will avoid a few seconds of non responsiveness, particularly at startup.
 
 ### Run indexing in separate thread (done in 0.33)
-Speeds up initial index for users with large note collections and good hardware. Is, however a bit slower for systems with only one core. Done and tested.
 
 ### Ctrl-Z, Ctrl-Y (done in 0.33)
-Seems people really want undo/redo.
 
-**Progress Report** : I now have a working.  It acts key press by key press (or paste, cut) and I am considering 25 steps back. It is not smart enough to group together a series of similar keystrokes like some Undo systems do. That would be too invasive to keystroke processing, slowing down system for fast typists. Fully tested.
 
 ### Ctrl N
 ~~When focus is on the Search Window, seems that a Ctrl-N can go to a number of controls with being acted on, that is, a new note please.~~ Done in v0.32b - **confirm this, I don't think its working ???**
@@ -66,12 +61,12 @@ I am still unconvinced that their API is suitable. So, this one is likely to be 
 It may well be looked at in he future. Once the Nextcloud API is stable.
 
 ### Tomdroid sync 
-While working nicely for Linux user (who don't have too many notes), would be good to extend to Windows. Clunky and difficult to extend to Windows and MacOS. Unless I hear from users that they need this capability, I will drop it out and save some code.
+While working nicely for Linux user (who don't have too many notes), clunky and difficult to extend to Windows and MacOS. Unless I hear from users that they need this capability, I will drop it out and save some code.
 
 ### Selective Sync
 Useful if we could associate (each separate) sync with a Notebook. Especially so now that we have a function (for Linux) users Tomdroid sync. That way, a user can declare a sync only involves certain notes. Need to model this a bit to ensure its safe.
 
-Selective Sync now works with Github Sync and could be extended to work with File Sync reasonably easily.
+Selective Sync now works with Github Sync and could be extended to work with File Sync reasonably easily. Is there a need ?
 
 ### PO tools
 It would be nice to be able to manage the Help Notes via the .po system. This would make maintaining them a lot simpler for translators. But there are some issues. While a start has been made, did not make it it to 0.32.
