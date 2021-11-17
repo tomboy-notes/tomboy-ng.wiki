@@ -11,7 +11,7 @@ You can use Github Sync in the same way as File Sync or Tomboy's Network Sync, s
 
 
 
-In addition, syncing to Github allows you to access your notes through Github's pretty reasonable Markdown editor. So, view and edit using your phone, tablet or a friend's computer. Need nothing but a browser needed.
+In addition, syncing to Github allows you to access your notes through Github's pretty reasonable Markdown editor from almost any device with a browser. So, view and edit using your phone, tablet or a friend's computer. 
 
 
 
