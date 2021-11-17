@@ -3,10 +3,7 @@
 
 
 
-**A work in progress - applies to beta release of tomboy-ng v0.33d.*** Available from the [github release page](https://github.com/tomboy-notes/tomboy-ng/releases/tag/v0.33a). If you use this, please report your experiences, good or bad.
-
-**Update** - first draft of this document stated, incorrectly, that you should not give the Token any permissions, in fact, you must give it "Repo" permission (or scope) as Github likes to say.
-
+**Applies to v0.34 and beyond.** 
 
 **Overview**
 --------
