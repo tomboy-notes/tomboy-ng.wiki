@@ -5,7 +5,7 @@ With v0.34 out now, tomboy-ng release cycles are a little longer. Given that bas
 Any, all or even none of these may make it into v0.35 or beyond. 
 
 ### Calc separator
-In the calculator, many countries use the comma instead of a period as a decimal separator. Turns out this could be quite a challenge, my apologies to people from locales where this is an issue.
+In the calculator, many countries use the comma instead of a period as a decimal separator. Turns out this could be quite a challenge, my apologies to people from locales where this is an issue. https://forum.lazarus.freepascal.org/index.php/topic,56305.msg418384.html#msg418384
 
 ### Reindex when note added externally.
 When adding a file as a note in the repo, from the command line, we should be able to notify the existing instance that it should reindex ?
