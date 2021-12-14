@@ -21,16 +21,22 @@ As to why the Gnome Developers make System Tray so hard, I don't know!  I cannot
 
 ### Debian Gnome
 
-Debian 11 or Bullseye with **Gnome** has two issues, firstly, the version of tomboy-ng in the Bullseye Repository cannot find a necessary library (sadly, early in 2021 Debian renamed their appindicator library !). So please consider upgrading tomboy-ng. https://github.com/tomboy-notes/tomboy-ng
+Debian 11 or Bullseye with **Gnome** has two issues, firstly, the version of tomboy-ng in the Bullseye Repository cannot find a necessary library (sadly, early in 2021 Debian renamed their appindicator library !). So please consider upgrading tomboy-ng. https://github.com/tomboy-notes/tomboy-ng . The tomboy-ng in Debian Bookworm, 0.34, works fine, Debian power users may prefer to use it. 
 
 Secondly, you need to manually install gnome-shell-extension-appindicator.    
 
 `su -c "apt install gnome-shell-extension-appindicator" [enter]`
 
-Log out and back in again. When you next start tomboy-ng, it will ask if you want the plugin enabled, answer yes.  Note, you can enable and disable the plugin with the gnome-extensions command.
+**Log out and back in again**. When you next start tomboy-ng, it will ask if you want the plugin enabled, answer yes.  Note, you can enable and disable the plugin with the gnome-extensions command.
 
 ### Fedora Gnome
-Install gnome-shell-extension-appindicator (that will also install libappindicator-gtk3), log out and back in, start tomboy-ng and answer 'yes' when asked about enabling the plugin. 
+This is know to work on Fedora Gnome 34 and 35.
+
+Install gnome-shell-extension-appindicator (that will also install libappindicator-gtk3), log out and back in, start tomboy-ng and answer 'yes' when asked about enabling the plugin. Install with this -
+
+   `su -c "dnf install gnome-shell-extension-appindicator"`
+
+Note - you **must** logout and back in after the above install before you restart tomboy-ng.
 
 ### Ubuntu Gnome
 Just works as it should, "out of the box" except Ubuntu 21.10.  Ubuntu Gnome has the gnome-shell-extension-appindicator installed and enabled and it uses libappindicator1 (or libayana in 21.10) library. 
