@@ -13,7 +13,7 @@ If you can see a **small, yellow icon**, possibly upper right of your screen, yo
    - [Open SUSE](https://github.com/tomboy-notes/tomboy-ng/wiki/System-Tray-on-Linux#Open-SUSE-Gnome)
 * [All the other Desktops](https://github.com/tomboy-notes/tomboy-ng/wiki/System-Tray-on-Linux#Other-Desktops)
 * [tomboy-ng without a System Tray](https://github.com/tomboy-notes/tomboy-ng/wiki/System-Tray-on-Linux#tomboy-ng-without-a-System-Tray)
-* [Still having problems ?](https://github.com/tomboy-notes/tomboy-ng/wiki/System-Tray-on-Linux#Still-having-problems-?)
+* [Still having problems ?](https://github.com/tomboy-notes/tomboy-ng/wiki/System-Tray-on-Linux#Still-having-problems-)
 
 ## Gnome Desktops
 
