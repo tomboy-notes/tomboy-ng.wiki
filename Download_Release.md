@@ -186,7 +186,7 @@ I recommend downloading the file and using the apt command (note the full path t
 
 **Arch or Manjaro**
 ---------
-And other Linux Distributions that use the Arch, Pacman package system. This is new and therefore relatively untested but does look OK. I have made only a [GTK 64bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.34/tomboy-ng-0.34-1-x86_64.pkg.tar.zst) version at this stage, could make other combinations if needed. Download and install with this command -
+And other Linux Distributions that use the Arch, Pacman package system. This is new and therefore relatively untested but does look OK. I have made only a [GTK 64bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.34/tomboy-ng-0.34-1-x86_64.pkg.tar.zst) version at this stage, could make other combinations if needed. Click the link, choose download and install with this command from ~/Downloads -
 
     sudo pacman -U ./tomboy-ng-0.34-1-x86_64.pkg.tar.zst
 
