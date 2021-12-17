@@ -24,6 +24,7 @@ Downloads and information for specific platforms further down the page.
 * [MacOS Downloads](https://github.com/tomboy-notes/tomboy-ng/wiki/Download_Release#MacOS)
 
 * [Linux Downloads](https://github.com/tomboy-notes/tomboy-ng/wiki/Download_Release#Linux)
+    * [PPA](https://github.com/tomboy-notes/tomboy-ng/wiki/Download_Release#ppa-using-distros-ubuntu-linux-mint-etc) - [Ubuntu](https://github.com/tomboy-notes/tomboy-ng/wiki/Download_Release#ubuntu) - [Linux Mint](https://github.com/tomboy-notes/tomboy-ng/wiki/Download_Release#linux-mint) - [Fedora](https://github.com/tomboy-notes/tomboy-ng/wiki/Download_Release#fedora) - [Debian](https://github.com/tomboy-notes/tomboy-ng/wiki/Download_Release#debian) - [Open SUSE](https://github.com/tomboy-notes/tomboy-ng/wiki/Download_Release#opensuse) - [Mageia](https://github.com/tomboy-notes/tomboy-ng/wiki/Download_Release#mageia) - [Raspberry Pi](https://github.com/tomboy-notes/tomboy-ng/wiki/Download_Release#raspberry-pi)
 
 
 
@@ -183,6 +184,11 @@ I recommend downloading the file and using the apt command (note the full path t
 **Devaun XFCe** - Tested against version 3.0.0.  Much like Debian above.
 
 
+**Arch or Manjaro**
+---------
+And other Linux Distributions that use the Arch, Pacman package system. This is new and therefore relatively untested but does look OK. I have made only a [GTK 64bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.34/tomboy-ng-0.34-1-x86_64.pkg.tar.zst) version at this stage, could make other combinations if needed. Download and install with this command -
+
+    sudo pacman -U ./tomboy-ng-0.34-1-x86_64.pkg.tar.zst
 
 **OpenSuse**
 --------
