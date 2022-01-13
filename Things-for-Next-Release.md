@@ -7,7 +7,7 @@ Any, all or even none of these may make it into v0.35 or beyond.
 ### Calc separator
 In the calculator, many countries use the comma instead of a period as a decimal separator. Turns out this could be quite a challenge, my apologies to people from locales where this is an issue. https://forum.lazarus.freepascal.org/index.php/topic,56305.msg418384.html#msg418384
 
-### Reindex when note added externally.
+### Reindex when note added externally. Done, in 0.35
 When adding a file as a note in the repo, from the command line, we should be able to notify the existing instance that it should reindex ?
 
 
@@ -32,7 +32,7 @@ Will avoid a few seconds of non responsiveness, particularly at startup.
 ### Sorting of Notebook List 
 ~~Hmm, just alphabetical I guess ?~~ Done in v0.32b (done in 0.33)
 
-### Exporting (and importing ?) 
+### Exporting (and importing ?) Done, in 0.35
 
 Update - TomboyTools has now been prettyied up, has a nice installed and auto build system.
 
@@ -40,7 +40,7 @@ Also available is [TomboyTools](https://github.com/davidbannon/TomboyTools) it p
 
 Commonmark and importnote units from TT now shared with tomboy-ng.
  
-**New plan (target v0.35) - Done**
+**New plan (target v0.35) - All Done**
 * import-txt=, import-md=, import-note= will make a new note from the indicated file (or template). First line will become title.
 * adding --title-fname will get the title from file name.
 * in every case, note will be imported, an existing instance of tomboy-ng advised to reindex and this instance exits.
@@ -65,7 +65,7 @@ I am still unconvinced that their API is suitable. So, this one is likely to be 
 It may well be looked at in he future. Once the Nextcloud API is stable.
 
 ### Tomdroid sync 
-While working nicely for Linux user (who don't have too many notes), clunky and difficult to extend to Windows and MacOS. Unless I hear from users that they need this capability, I will drop it out and save some code.
+While working nicely for Linux user (who don't have too many notes), clunky and difficult to extend to Windows and MacOS. Unless I hear from users that they need this capability, I will drop it out and save some code. V 0.35 will be the last to have it.
 
 ### Selective Sync
 Useful if we could associate (each separate) sync with a Notebook. Especially so now that we have a function (for Linux) users Tomdroid sync. That way, a user can declare a sync only involves certain notes. Need to model this a bit to ensure its safe.
