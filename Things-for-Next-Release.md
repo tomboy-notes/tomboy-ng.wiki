@@ -40,18 +40,18 @@ Also available is [TomboyTools](https://github.com/davidbannon/TomboyTools) it p
 
 Commonmark and importnote units from TT now shared with tomboy-ng.
  
-At present, tomboy-ng will implicitly **load** a note, text file or (limited) RTF file if provided on command line, the note is left, as a single note, in the directory it was imported from, a change is required to trigger a save. 
-
-The --save-exit does importing, it will cause the new note to be moved to the -ng repo and app to exit. The first line of the note is used as title.  Pretty clunky.  
-
-**New plan (target v0.35) -**
+**New plan (target v0.35) - Done**
 * import-txt=, import-md=, import-note= will make a new note from the indicated file (or template). First line will become title.
 * adding --title-fname will get the title from file name.
 * in every case, note will be imported, an existing instance of tomboy-ng advised to reindex and this instance exits.
   
-* Maybe, and Maybe NOT adding --to-dir= will send it to a nominated directory instead of repo, eg --to-dir=./
+* The new notes are directed to the Notes repository BUT if you also provide a --config-dir on the command line pointing to a dir with an alternative tomboy-ng.cfg file it will be used to determine where the imported notes end up. You can use tomboy-ng to make that config file for you (just by starting it with eg `tomboy-ng --config-dir=my-special-dir` and then changing its default note path. Or just make a dummy config file, all it needs is the NoteDir path. eg
 
-* the use of a filename on the commandline without switches will be limited to note format only, single not mode, note saved back to same place. This is not an import operation.
+`[BasicSettings]`
+
+`NotesPath=/home/dbannon/myspecialdir/`
+
+* the use of a filename on the commandline without switches will be limited to note format only, single note mode, note saved back to same place. This is not an import operation.
 
   
 This is intend as a one note at a time model and is probably only appealing to Linux users, how to cater to Windows and Mac ? , Linux user will also be able to do a shell for loop and process a directory. Might be workable under PowerShell. Technically workable under bash on MacOS but who knows what Apple has put in our way ? TT is still the answer for bulk imports/exports. 
