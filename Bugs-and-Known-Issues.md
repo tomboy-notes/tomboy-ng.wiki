@@ -99,7 +99,7 @@ These are things I have no immediate plans to fix, but they might be addressed s
 
 * Move notes into database (ie sqlite for small users, something bigger for BIG users). Multithreaded indexing of large collections of file based notes indicates there is little advantage.
 
-* Better export abilities - at present plain text, markdown and RTF. What about html, PDF etc ? Man Page
+* Better export abilities - at present plain text, markdown and RTF. What about html, PDF etc ? Man pages can be exported by TomboyTools. 
 
 * Import ability. Import a directory of Tomboy notes. Import other formats.
 
