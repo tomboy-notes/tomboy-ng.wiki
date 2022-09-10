@@ -87,17 +87,17 @@ These are things I have no immediate plans to fix, but they might be addressed s
 
 * Restoring cursor position on note load.
 
-* Network Sync - most users happy with file sync. With sshfs, you can sync to any server you can ssh to.
+* Network Sync - most users happy with file sync or Github sync. With sshfs, you can sync to any server you can ssh to. Tomboy-ng does not connect to the old Rainy or Snowy servers that Tomboy used.
 
 * Dark theme is less than perfect on Windows and unknown on Mac.  Windows will not let us set a dark background to buttons, must look at owner draw modes.
 
-* We don't do multilevel bullets. Lines starting with an '*' should be auto converted to a Bullet.
+* Lines starting with an '*' should be auto converted to a Bullet.
 
 * Tabs do not work.
 
 * Embed images in a note. Technically something we can now do, indeed, some users have noted they can paste an image in there now but it does not last over a save / reload cycle. Images will break compatibility with old Tomboy and probably Tomdroid, so it will have to be optional. Will have to invent a means to save those images and, of course, work with the recover and archive models. Hmm....
 
-* Move notes into database (ie sqlite for small users, something bigger for BIG users).
+* Move notes into database (ie sqlite for small users, something bigger for BIG users). Multithreaded indexing of large collections of file based notes indicates there is little advantage.
 
 * Better export abilities - at present plain text, markdown and RTF. What about html, PDF etc ? Man Page
 
