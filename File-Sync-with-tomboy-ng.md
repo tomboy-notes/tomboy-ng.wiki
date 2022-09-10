@@ -2,7 +2,7 @@
 
 
 
-*This is about file syncing between Linux, Windows and Mac computers. See a separate document that talks about syncing to Tomdroid.*
+*This is about file syncing between Linux, Windows and Mac computers. See a separate document that talks about syncing to Github and making notes available on your various devices.*
 
  
 
