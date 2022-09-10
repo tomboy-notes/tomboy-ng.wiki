@@ -3,7 +3,7 @@
 
 
 
-**WARNING** - I am not aware of anyone using Tomdroid Sync, as I am not particularly proud of it, its clunky to use and perhaps the online note access provided by GitHub Sync makes it unnecessary. So, unless I receive an indication its needed by someone, **Tomdroid Sync will be removed in a near future version of tomboy-ng, possibly 0.35.**
+**WARNING** - I am not aware of anyone using Tomdroid Sync, as I am not particularly proud of it, its clunky to use and perhaps the online note access provided by GitHub Sync makes it unnecessary. So, unless I receive an indication its needed by someone, **Tomdroid Sync will be removed in any version of tomboy-ng after 0.35.**
 
 
 
