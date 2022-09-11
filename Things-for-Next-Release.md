@@ -8,7 +8,6 @@ Any, all or even none of these may make it into v0.35 or beyond.
 * import-txt=, import-md=, import-note= will make a new note from the indicated file (or template). First line will become title.
 * adding --title-fname will get the title from file name.
 * in every case, note will be imported, an existing instance of tomboy-ng advised to reindex and this instance exits.
-* When importing a file (to become a note) from the command line, a existing instance of tomboy-ng is informed and it indexes that new note.
 * The new notes are directed to the Notes repository BUT if you also provide a --config-dir on the command line pointing to a dir with an alternative tomboy-ng.cfg file it will be used to determine where the imported notes end up. You can use tomboy-ng to make that config file for you (just by starting it with eg `tomboy-ng --config-dir=my-special-dir` and then changing its default note path. Or just make a dummy config file, all it needs is the NoteDir path. eg
 
 `[BasicSettings]`
