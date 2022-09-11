@@ -4,8 +4,19 @@ With v0.34 out now, tomboy-ng release cycles are a little longer. Given that bas
 ## New Features
 Any, all or even none of these may make it into v0.35 or beyond. 
 
-### Reindex when note added externally. Done, in 0.35
-When adding a file as a note in the repo, from the command line, we should be able to notify the existing instance that it should reindex ?
+### Importing and Exporting. Done, in 0.35
+* import-txt=, import-md=, import-note= will make a new note from the indicated file (or template). First line will become title.
+* adding --title-fname will get the title from file name.
+* in every case, note will be imported, an existing instance of tomboy-ng advised to reindex and this instance exits.
+* When importing a file (to become a note) from the command line, a existing instance of tomboy-ng is informed and it indexes that new note.
+* The new notes are directed to the Notes repository BUT if you also provide a --config-dir on the command line pointing to a dir with an alternative tomboy-ng.cfg file it will be used to determine where the imported notes end up. You can use tomboy-ng to make that config file for you (just by starting it with eg `tomboy-ng --config-dir=my-special-dir` and then changing its default note path. Or just make a dummy config file, all it needs is the NoteDir path. eg
+
+`[BasicSettings]`
+
+`NotesPath=/home/dbannon/myspecialdir/`
+
+* the use of a filename on the commandline without switches will be limited to note format only, single note mode, note saved back to same place. This is not an import operation.
+* This is intend as a one note at a time model and is probably only appealing to Linux users, how to cater to Windows and Mac ? , Linux user will also be able to do a shell for loop and process a directory. Might be workable under PowerShell. Technically workable under bash on MacOS but who knows what Apple has put in our way ? TT is still the answer for bulk imports/exports. 
 
 ### Revised Search Model
 * SWYT - Search While You Type, optional (because of the extra memory and compute load).
@@ -17,31 +28,13 @@ When adding a file as a note in the repo, from the command line, we should be ab
 ### Ctrl N
 ~~When focus is on the Search Window, seems that a Ctrl-N can go to a number of controls with being acted on, that is, a new note please.~~ Done in v0.32b - **confirm this, I don't think its working ???**
 
-### Exporting (and importing ?) Done, in 0.35
-
-**New plan (target v0.35) - All Done**
-* import-txt=, import-md=, import-note= will make a new note from the indicated file (or template). First line will become title.
-* adding --title-fname will get the title from file name.
-* in every case, note will be imported, an existing instance of tomboy-ng advised to reindex and this instance exits.
-  
-* The new notes are directed to the Notes repository BUT if you also provide a --config-dir on the command line pointing to a dir with an alternative tomboy-ng.cfg file it will be used to determine where the imported notes end up. You can use tomboy-ng to make that config file for you (just by starting it with eg `tomboy-ng --config-dir=my-special-dir` and then changing its default note path. Or just make a dummy config file, all it needs is the NoteDir path. eg
-
-`[BasicSettings]`
-
-`NotesPath=/home/dbannon/myspecialdir/`
-
-* the use of a filename on the commandline without switches will be limited to note format only, single note mode, note saved back to same place. This is not an import operation.
-
-  
-This is intend as a one note at a time model and is probably only appealing to Linux users, how to cater to Windows and Mac ? , Linux user will also be able to do a shell for loop and process a directory. Might be workable under PowerShell. Technically workable under bash on MacOS but who knows what Apple has put in our way ? TT is still the answer for bulk imports/exports. 
-
 ### Tomdroid sync 
 While working nicely for Linux user (who don't have too many notes), clunky and difficult to extend to Windows and MacOS. Unless I hear from users that they need this capability, I will drop it out and save some code. V 0.35 will be the last to have it.
 
 ### Github Selective Sync
 Selective Sync now works with Github Sync and could be extended to work with File Sync reasonably easily. Is there a need ?
 
-### PO tools (Deep Blue Syk Stuff)
+### PO tools (Deep Blue Sky Stuff)
 It would be nice to be able to manage the Help Notes via the .po system. This would make maintaining them a lot simpler for translators. But there are some issues. While a start has been made, did not make it it to 0.32.
 * Add an export in .po format.
 * Add an import from .po format.
