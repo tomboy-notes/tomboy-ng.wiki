@@ -41,6 +41,8 @@ Probably the most common shared drive at home, Windows, Linux and Mac can all co
 
 `/run/user/1000/gvfs/smb-share\:server.....`
 
+If that /run/user/1000/gvfs directory is empty while you have the share open in your file manager, try installing gvfs-fuse (it replaces fuse) and restarting.
+
 ### sshfs to do network sync
 
 tomboy-ng can sync quite happily to any remote server that you have ssh access to. The author has a cut price hosting plan with a much neglected website and a few gig of diskspace. Its useful because I can ssh into it ! So, if I can ssh to it, I can use sshfs with it. For example, on a linux machine, I would install sshfs then, initially ssh to this remote server and create a directory called eg TB_Sync, then back on my local machine-
