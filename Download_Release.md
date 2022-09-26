@@ -13,7 +13,7 @@
 
 Downloads and information for specific platforms further down the page.
 
-
+**Note** The [0.34 download](https://github.com/tomboy-notes/tomboy-ng/releases/tag/v0.34) directory also contains some 0.34d possible release candidates for the brave.
 
 **Index**
 ========
