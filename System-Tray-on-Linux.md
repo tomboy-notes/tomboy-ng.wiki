@@ -52,7 +52,9 @@ Just works as it should, "out of the box" except Ubuntu 21.10.  Ubuntu Gnome has
 The first line adds an env var your profile so that tomboy-ng knows to use the appindicator model, the second line, **run as root**, adds a symlink from the libayatana library to the name this library used to be called. Be careful with both commands, a mistake can be messy.
 
 ### Open Suse Gnome
-Its just a bit harder in SUSE. Firstly, the QT5 version is the one to use, the GTK2 tomboy-ng has (Wayland) problems. Next, you need to install the same Gnome plugin mentioned above but it does not exist (as far as I can determine) in the SUSE repository. So, you need to install it via your browser from the [Gnome Extensions Web Site](https://extensions.gnome.org/). When you land, the first time, on that page, you see it tells you you need to install things, firstly, a plugin into your Browser (just a couple of clicks) and, fortunately, the other other component, is already installed.
+While earlier SUSE needed some care, Leap 15.4 just works "out of the box". 
+
+But if your SUSE is a bit older, some notes - Firstly, the QT5 version is the one to use, the GTK2 tomboy-ng has (Wayland) problems. Next, you need to install the same Gnome plugin mentioned above but it does not exist (as far as I can determine) in the SUSE repository. So, you need to install it via your browser from the [Gnome Extensions Web Site](https://extensions.gnome.org/). When you land, the first time, on that page, you see it tells you you need to install things, firstly, a plugin into your Browser (just a couple of clicks) and, fortunately, the other component, is already installed.
 
 Once the Extensions page is working, you need to find "AppIndicator and KStatusNotifierItem Support", usually appears on the first page. There is a nice On/Off switch top right.
 
