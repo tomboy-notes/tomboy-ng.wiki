@@ -1,4 +1,4 @@
-<underline>Building tomboy-ng</underline>
+<underline>Building-tomboy-ng</underline>
 ===========
 
 
@@ -15,13 +15,11 @@ Tomboy-ng is built on Linux, Windows or Mac using  -
 
 * Free Pascal Compiler - https://freepascal.org/ - version 3.2.0 or later.
 
-* Lazarus - https://www.lazarus-ide.org/ - version 2.0.10  (earlier versions may have some specific bugs, can be patched but easier to use 2.0.10 or later. Lazarus Fixes or trunk don't need patches either.)
+* Lazarus - https://www.lazarus-ide.org/ - version 2.2.0  (earlier versions may have some specific bugs, can be patched but .... Lazarus Fixes or trunk don't need patches either.)
 
-* Note that Lazarus 2.2.0 and later can better handle the problems that the Gnome Desktop has with the System Tray Icon.
+* Note that Lazarus 2.2.0 and later can better handle the problems that the Gnome Desktop has with the System Tray Icon. Strongly recommend Lazarus 2.2.2 or later for Gnome users.
 
 * kcontrols - https://bitbucket.org/tomkrysl/kcontrols - current version requires no patches.
-
-
 
 
 
@@ -39,7 +37,7 @@ Pascal is still widely used as a teaching language, its strong typing promotes g
 
 **Build tomboy-ng using the IDE**
 ========
-You are strongly encouraged to try building tomboy-ng for yourself. While Linux users may be able to get appropriate packages through their distribution, all users are advised to use Lazarus 2.0.10 (or later or Fixes, earlier releases such as 2.0.8 not recommended). Please see https://wiki.freepascal.org/Installing_Lazarus
+You are strongly encouraged to try building tomboy-ng for yourself. While Linux users may be able to get appropriate packages through their distribution, all users are advised to use current versions. Please see https://wiki.freepascal.org/Installing_Lazarus
 
 
 
@@ -77,7 +75,7 @@ See the Deb_SRC.readme file in the tomboy-ng kit for details.
 
 **Building Releases**
 --------
-This section intended for production releases, not DIY. The author has a Linux VB that has FPC 3.2.0 cross compilers to build 32 and 64bit Linux and Windows binaries. In the 'package' directory, there is a script that does so. That  script makes a 32bit and 64bit deb files and a directory containing windows binaries along with necessary files to make a Windows installer. Another script, that must be run as fakeroot will make RPMs (using the debs as input) that are suitable for RedHat systems.
+This section intended for production releases, not DIY. The author has a Linux VB that has FPC 3.2.2 cross compilers to build ARM, 32 and 64bit Linux and Windows binaries. In the 'package' directory, there is a script that does so. That  script makes a 32bit and 64bit deb files and a directory containing windows binaries along with necessary files to make a Windows installer.
 
 
 
@@ -89,20 +87,7 @@ The **Mac** kits are made on a Sierra Mac, again using a script. Requires simila
 
 
 
-**Raspberry Pi**
-
-On my Raspberry PI, I have a binary install of FPC 3.2.0 and a source build of Lazarus Trunk.  Build only the binary on the Pi, move it to the main packaging VM and package it there.
-
-Use the prepare.bash script, start in a clean directory, pull down the prepare.bash script, the current tomboy-ng master zip file, rename it tomboy-ng-master.zip and then run prepare -
-
-
-
-    bash ./prepare.bash -l /home/dbannon/bin/Lazarus/trunk/lazbuild
-    cd tomboy-ng_{$ver}
-    bash ./buildit
-
-
-The binary is in the source directory
+**Packman** kits built on my 21.2-X VM, using the script in scripts dir.
 
 
 

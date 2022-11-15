@@ -1,4 +1,4 @@
-<underline>In Your Language</underline>
+<underline>In-Your-Language</underline>
 ===========
 
 
@@ -19,7 +19,7 @@ There are two independent aspects to a tomboy-ng translation. The first is all t
 
 
 
-At the time of writing, we have only Spanish (Application Translations and Help Notes), French (Application Translations and part Help Notes)  and Dutch (dated Application Translation only). Please consider making a translation to another language if you can.
+At the time of writing, we have only Spanish (Application Translations and Help Notes), French (Application Translations and part Help Notes)  and Dutch (dated Application Translation only) and Ukranian (Application Translations and Help Notes). Please consider making a translation to another language if you can.
 
 
 
@@ -52,7 +52,7 @@ You can either return the edited file via a Git pull request or, perhaps easier,
 
 **Updates to Translations**
 --------
-Tomboy-ng is quite a young application and its still evolving quite rapidly. Sadly that means an existing translation needs updating sometimes. If you see something that needs attention, download the existing po file in your language, make your updates and send it back.
+Tomboy-ng is now reasonably stable and huge changes to translations is not expected. But if you see something that needs attention, download the existing po file in your language, make your updates and send it back.
 
 
 

@@ -1,5 +1,7 @@
-<underline>Contributions and Feature Requests</underline>
+<underline>Contributions-and-Feature-Requests</underline>
 ===========
+
+
 
 
 
@@ -39,18 +41,6 @@ If you sync your notes to some site outside your control, or even just have nose
 
 
 
-**Multi Level Bullets**
---------
-Done in version 0.34 of tomboy-ng.
-
-
-
-**Import / Export**
---------
-Do you have a need to import into tomboy-ng or export from tomboy-ng in a particular format ?  I cannot undertake to implement every format out there and most certainly not completely but some are quite possible.  There is a experimental TomboyTools that imports and exports text and Mark Down.
-
-
-
 **Embedded Images**
 --------
 Do you want to have pretty pictures in your notes, if so, what format would you want ?
@@ -63,7 +53,13 @@ By netsync, I mean to dedicated servers like Snowy, Rainy or, more practicable t
 
 
 
-And perhaps v0.34's ability to display (and edit) your notes online on any device with a browser solves this problem ?
+And perhaps v0.34's ability to sync and then display (and edit) your notes online, via Github, on any device with a browser solves this problem ?
+
+
+
+**Database**
+--------
+Move notes into database (ie sqlite for small users, something bigger for BIG users). tomboy-ng now does multithreaded indexing of notes, my tests indicate that there is little to be gained.
 
 
 
