@@ -213,7 +213,7 @@ Next, to install tomboy-ng, please click on appropriate link, and if it suggests
 
 
 
-    sudo zypper install ~/Downdloads/tomboy-ngQt_0.34-0_amd64.deb [enter]
+    sudo zypper install ~/Downloads/tomboy-ngQt_0.35-0_amd64.deb [enter]
 
 
 **Mageia**
