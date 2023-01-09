@@ -41,6 +41,8 @@ Pretty simple, tomboy-ng 0.34 (or 0.33d for the risk takers) and a github accoun
 
 **SetUp**
 --------
+   * Windows users may need to see the FAQ below about OpenSSL InOut errors, its just a case of adding some OpenSSL DLLs.
+
    * Firstly, decide now if you will use a "selective sync" or sync your full repository. You can change later (easy to remove and recreate the repo) but better to get it right the first time. If its selective, create a tomboy-ng notebook called SyncGithub (yes, cases sensitive, no space) and maybe add some notes to it. To create a notebook, from tomboy-ng's Search window, right click the notebook list, left hand side.
 
    * Next, if you don't already have a Github account (or want a separate one for this purpose) go to https://github.com and create that account.
@@ -120,3 +122,10 @@ Sure can. Probably you want to keep all your tomboy-ng instances in sync with Fi
 Easily ? No !
 
 Willing to play a bit, maybe. Github keeps every revision of your notes it has seen. In their web interface, you can go back to a previous version of a note, download  to your computer (no, not in tomboy-ng) as a markdown file. Then import that md file into tomboy-ng, see the command line help for the right command. I have not tested this ...
+
+**I get a message about OpenSSL InOut Error when trying to Sync**
+--------
+tomboy-ng uses openSSL to connect to github and transfer files. Windows users may not have openSSL installed system wide (or have an old version installed). You will need to download current OpenSSL libraries, I suggest you get them from the Indy people, https://indy.fulgan.com/SSL/ - they are tested and keep up to date. Extract the two DLL files and put them in the same directory as the tomboy-ng binary, in my case thats c:\Program Files\tomboy-ng
+
+If you have your own favourite OpenSSL libraries, try then in the tomboy-ng binary directory if you prefer.
+
