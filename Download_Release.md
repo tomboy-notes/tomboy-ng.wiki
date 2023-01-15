@@ -1,4 +1,4 @@
-<underline>tomboy-ng v0.35 Release Page</underline>
+tomboy-ng v0.35a Release Page
 ===========
 
 
@@ -29,25 +29,25 @@ Downloads and information for specific platforms further down the page.
 
 **Release Notes**
 ========
-* * A better Search all notes capability. Search While You Type, its faster, more convenient and kinder on memory. It does however need a certain amount of CPU to respond between keystrokes, especially if you are a fast typist. You can disable SWYT from the Options button.
+   * A better Search all notes capability. Search While You Type, its faster, more convenient and kinder on memory. It does however need a certain amount of CPU to respond between keystrokes, especially if you are a fast typist. You can disable SWYT from the Options button.
 
-* * A better Find with in the open note capability. Again, faster, more convenient and uses less memory.
+   * A better Find with in the open note capability. Again, faster, more convenient and uses less memory.
 
-* * A Ukrainian Translation.
+   * A Ukrainian Translation.
 
-* * You can now stop Ctrl-F (ie Find) from toggling or closing the Find windows if you prefer.
+   * You can now stop Ctrl-F (ie Find) from toggling or closing the Find windows if you prefer.
 
-* * You can, optionally, allow the ESC key to close a note.
+   * You can, optionally, allow the ESC key to close a note.
 
-* * A revised command line with better import capabilities, plain text, RTF and Markdown.
+   * A revised command line with better import capabilities, plain text, RTF and Markdown.
 
-* * Export (plain text, markdown and rtf) from the tools button on the Edit Window.
+   * Export (plain text, markdown and rtf) from the tools button on the Edit Window.
 
-* * Ctrl-Z (ie Undo) will now revert an errant Date Stamp
+   * Ctrl-Z (ie Undo) will now revert an errant Date Stamp
 
-* * A number of minor bug fixes.
+   * A number of minor bug fixes.
 
-* * A number of speed up tricks that will help, particularly, users with very large note collections.
+   * A number of speed up tricks that will help, particularly, users with very large note collections.
 
 
 
@@ -55,13 +55,13 @@ Additionally, minor release 0.35a brings -
 
 
 
-* * A fix to a problem where you may have problems searching for content in a new note.
+   * A fix to a problem where you may have problems searching for content in a new note.
 
-* * Added ability to set custom colour of a link.
+   * Added ability to set custom colour of a link.
 
-* * Made the Search Window just a touch more intuitive.
+   * Made the Search Window just a touch more intuitive.
 
-* * Fixed a but that sometimes might prevent your settings for Auto Snapshot not to be saved.
+   * Fixed a but that sometimes might prevent your settings for Auto Snapshot not to be saved.
 
 
 
@@ -115,11 +115,11 @@ Ubuntu 22.4 has tomboy-ng v0.34 available in its repository but v0.35 is new and
 
 Firstly, consider using the PPA (above). Otherwise, generally, all versions work fine but earlier distributions should use GTK2 and recent ones may use Qt5 based version.
 
-* * 16.04 and 18.04 (while out of date, we still test with tomboy-ng) Use GTK2 version[32bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.35a/tomboy-ng_0.35a-0_i386.deb) or [64bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.35a/tomboy-ng_0.35a-0_amd64.deb). Will not work with QT5.
+   * 16.04 and 18.04 (while out of date, we still test with tomboy-ng) Use GTK2 version [32bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.35a/tomboy-ng_0.35a-0_i386.deb) or [64bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.35a/tomboy-ng_0.35a-0_amd64.deb). Will not work with QT5.
 
-* * 20.04 Your choice between  [64bit QT](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.35a/tomboy-ng_0.35a-0_amd64Qt.deb)  which needs the Qt5 libraries or the [64bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.35a/tomboy-ng_0.35a-0_amd64.deb) which needs only a couple of extra things.
+   * 20.04 Your choice between  [64bit QT](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.35a/tomboy-ng_0.35a-0_amd64Qt.deb)  which needs the Qt5 libraries or the [64bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.35a/tomboy-ng_0.35a-0_amd64.deb) which needs only a couple of extra things.
 
-* * 22.04 and 22.10 As above but the QT5 version has a problem with [Dark Theme](https://github.com/tomboy-notes/tomboy-ng/wiki/Bugs-and-Known-Issues#QT5-versions-and-Dark-Theme).
+   * 22.04 and 22.10 As above but the QT5 version has a problem with [Dark Theme](https://github.com/tomboy-notes/tomboy-ng/wiki/Bugs-and-Known-Issues#QT5-versions-and-Dark-Theme).
 
 
 
@@ -127,11 +127,11 @@ On Ubuntu, you can install the appropriate package in one of several way  -
 
 
 
-* * **Recommended, install gdebi first**.  Its available from your normal repos and is easy and reliable. Then download the appropriate tomboy-ng package, your browser will direct it to Gdebi. Strongly recommended for U16.04.
+   * **Recommended, install gdebi first**.  Its available from your normal repos and is easy and reliable. Then download the appropriate tomboy-ng package, your browser will direct it to Gdebi. Strongly recommended for U16.04.
 
-* * Depending on your version, you may be able to download and get directed to another tool to install, perhaps Software Installer, it probably will not work.
+   * Depending on your version, you may be able to download and get directed to another tool to install, perhaps Software Installer, it probably will not work.
 
-* * Thirdly, will work on all except U16.04, click on the appropriate link, download and save the file. Use  the following apt command (note the './' in front of the filename, you must explicitly state the location of the file, else apt will look in its own repositories). Adjust the deb name for your specific downloaded file -
+   * Thirdly, will work on all except U16.04, click on the appropriate link, download and save the file. Use  the following apt command (note the './' in front of the filename, you must explicitly state the location of the file, else apt will look in its own repositories). Adjust the deb name for your specific downloaded file -
 
 
 
@@ -156,7 +156,7 @@ The LMDE, at time of writing is Debian 11 and should all work fine.
 
 **Fedora**
 --------
-Tested on Fedora 36. Generally, on Fedora the [GTK2 32bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.35a/tomboy-ng-0.35a-2.x86.rpm) or [GTK2 64bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.35a/tomboy-ng-0.35a-2.x86_64.rpm) version is recommended. To install, please click on appropriate link, download and save, then use the yum command, eg -
+Tested on Fedora 36. Generally, on Fedora the [GTK2 32bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.35a/tomboy-ng-0.35a-1.x86.rpm) or [GTK2 64bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.35a/tomboy-ng-0.35a-1.x86_64.rpm) version is recommended. To install, please click on appropriate link, download and save, then use the yum command, eg -
 
 
 
@@ -167,7 +167,7 @@ Tested on Fedora 36. Generally, on Fedora the [GTK2 32bit](https://github.com/to
 
 
 
- The [QT5 version](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.35a/tomboy-ngQt-0.35a-2.x86_64.rpm) has a problem with [Dark Theme](https://github.com/tomboy-notes/tomboy-ng/wiki/Bugs-and-Known-Issues#QT5-versions-and-Dark-Theme) and generates some harmless warnings messages.
+ The [QT5 version](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.35a/tomboy-ngQt-0.35a-1.x86_64.rpm) has a problem with [Dark Theme](https://github.com/tomboy-notes/tomboy-ng/wiki/Bugs-and-Known-Issues#QT5-versions-and-Dark-Theme) and generates some harmless warnings messages.
 
 
 
@@ -212,7 +212,7 @@ sudo pacman -U ./tomboy-ng-0.35-1-x86_64.pkg.tar.zst
 
 **OpenSuse**
 --------
-If you are using the Gnome Desktop, then use the  [Qt5 64bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.35a/tomboy-ngQt-0.35a-2.x86_64.rpm) version and look at https://github.com/tomboy-notes/tomboy-ng/wiki/System-Tray-on-Linux . Other Desktops should be OK with [GTK2 32bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.35a/tomboy-ng-0.35a-2.x86.rpm) or [GTK2 64bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.35a/tomboy-ng-0.35a-2.x86_64.rpm). Almost all the necessary libraries seem to be pre installed in either case.
+If you are using the Gnome Desktop, then use the  [Qt5 64bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.35a/tomboy-ngQt-0.35a-1.x86_64.rpm) version and look at https://github.com/tomboy-notes/tomboy-ng/wiki/System-Tray-on-Linux . Other Desktops should be OK with [GTK2 32bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.35a/tomboy-ng-0.35a-1.x86.rpm) or [GTK2 64bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.35a/tomboy-ng-0.35a-1.x86_64.rpm). Almost all the necessary libraries seem to be pre installed in either case.
 
 
 
@@ -239,18 +239,18 @@ Mageia warns you if you try to install a package who's signature it does not rec
     sudo rpm --import tomboy-ng-GPG-KEY [enter]
 
 
-Then, you can just click on the appropriate tomboy rpm link  [GTK2 32bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.35a/tomboy-ng-0.35a-2.x86.rpm) or [GTK2 64bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.35a/tomboy-ng-0.35a-2.x86_64.rpm) and allow Software Installer to install it for you but I found it occasionally generated an error that you don't get to see ! Try it by all means but if you don't find your tomboy-ng installed or upgraded, then revert to old fashioned way, download the file, save it, and use a command a bit like this -
+Then, you can just click on the appropriate tomboy rpm link  [GTK2 32bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.35a/tomboy-ng-0.35a-1.x86.rpm) or [GTK2 64bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.35a/tomboy-ng-0.35a-1.x86_64.rpm) and allow Software Installer to install it for you but I found it occasionally generated an error that you don't get to see ! Try it by all means but if you don't find your tomboy-ng installed or upgraded, then revert to old fashioned way, download the file, save it, and use a command a bit like this -
 
 
 
     sudo -c "yum localinstall ./tomboy-ng-0.34-2.x86_64.rpm" [enter]
 
 
-* * **Mate, XFCE, KDE (ie Plasma) and Cinnamon** work fine.
+   * **Mate, XFCE, KDE (ie Plasma) and Cinnamon** work fine.
 
-* * **Mageia with Enlightenment** requires you to activate the System Tray, Settings->Modules and then scroll down until you find "System Tray" and enable it. Now, you need to assign the System Tray to a Shelf, open the appropriate Shelf, click Add, find the System Tray and choose it. Sadly, Enlightenment in the GTK variety still has a problem, instead of tomboy-ng's icon, you see a white triangular warning icon. But it works.
+   * **Mageia with Enlightenment** requires you to activate the System Tray, Settings->Modules and then scroll down until you find "System Tray" and enable it. Now, you need to assign the System Tray to a Shelf, open the appropriate Shelf, click Add, find the System Tray and choose it. Sadly, Enlightenment in the GTK variety still has a problem, instead of tomboy-ng's icon, you see a white triangular warning icon. But it works.
 
-* * **Mageia Gnome,** its likely that the comments relating to Fedora Gnome above apply but have not been tested.
+   * **Mageia Gnome,** its likely that the comments relating to Fedora Gnome above apply but have not been tested.
 
 
 
