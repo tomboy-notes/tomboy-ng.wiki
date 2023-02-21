@@ -23,13 +23,15 @@ As to why the Gnome Developers make System Tray so hard, I don't know!  I cannot
 
 ### Debian Gnome
 
-Debian 11 or Bullseye with **Gnome** has two issues, firstly, the version of tomboy-ng in the Bullseye Repository cannot find a necessary library (sadly, early in 2021 Debian renamed their appindicator library !). So please consider upgrading tomboy-ng. https://github.com/tomboy-notes/tomboy-ng . The tomboy-ng in Debian Bookworm, 0.34, works fine, Debian power users may prefer to use it. 
+**Debian 11** or Bullseye with **Gnome** has an additional issue, the version of tomboy-ng in the Bullseye Repository cannot find a necessary library (sadly, early in 2021 Debian renamed their appindicator library !). So please consider upgrading tomboy-ng. https://github.com/tomboy-notes/tomboy-ng . Then follow the gnome-shell-extension-appindicator instruction below.
 
-Secondly, you need to manually install gnome-shell-extension-appindicator.    
+**Debian 12** or Bookworm has tomboy-ng 0.35 (hopefully 0.36), works fine if you just add gnome-shell-extension-appindicator, instruction below. 
+
+In either case, you need to manually install gnome-shell-extension-appindicator.    
 
 `su -c "apt install gnome-shell-extension-appindicator" [enter]`
 
-**Log out and back in again**. When you next start tomboy-ng, it will ask if you want the plugin enabled, answer yes.  Note, you can enable and disable the plugin with the gnome-extensions command.
+**Log out and back in again**. When you next start tomboy-ng, it will ask if you want the plugin enabled, answer yes, restart tomboy-ng.  Note, you can enable and disable the plugin with the gnome-extensions command.
 
 ### Fedora Gnome
 This is know to work on Fedora Gnome 34 and 35.
@@ -41,7 +43,7 @@ Install gnome-shell-extension-appindicator (that will also install libappindicat
 Note - you **must** logout and back in after the above install before you restart tomboy-ng.
 
 ### Ubuntu Gnome
-Just works as it should, "out of the box" except Ubuntu 21.10.  Ubuntu Gnome has the gnome-shell-extension-appindicator installed and enabled and it uses libappindicator1 (or libayana in 21.10) library. 
+Just works as it should, "out of the box".  Ubuntu Gnome has the gnome-shell-extension-appindicator installed and enabled and it uses libappindicator1 (or libayana in 21.10 and beyond) library. 
 
 **Ubuntu 21.10 Gnome** however does 'something' different, your menu from the TrayIcon pops up in apparently random places.  Getting the newest tomboy-ng (v0.34) from here will solves the problem. But the version in the Ubuntu repo can be made work if you run the following commands (but probably easier to use v0.34 from here or the PPA) -
 
