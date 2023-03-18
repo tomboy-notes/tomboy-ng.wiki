@@ -40,8 +40,8 @@ There is some advice about DIY debugging further down this document.
 Can be a problem on some Linux Desktops. Generally, I don't suggest Qt5 version of tomboy-ng with systems that use Qt5 earlier than 5.15. So, using Ubuntu 20.04 (Qt5 is 5.12) is a risk factor. Setting your Qt theme to 'gtk3' on those early Qt5 systems is asking for trouble. I have not tested on systems with Qt5 between 5.12 and 5.15 so your mileage may vary. By time you get to Qt5 5.15, it all just works !
 
 **Dark Theme**
-
-On a number of Linux Distros, the QT5 version does not pick up the Dark Theme from the operating system. You can pass the executable a --dark-theme switch but much better to install **qt5ct** and set the colour theme you like. You will need to set an environment variable that tells Qt apps (including qt5ct itself) that you are using qt5ct colours, either by adding an environment variable when you start tomboy-ng  -
+----------
+Like most Qt applications, the QT5 version does not pick up the Dark Theme from the operating system. You can pass the executable a --dark-theme switch (poor choice) but much better to install **qt5ct** and set the colour theme you like. You will need to set an environment variable that tells Qt apps (including qt5ct itself) that you are using qt5ct colours, either by adding an environment variable when you start tomboy-ng  -
 
 
 
@@ -57,17 +57,13 @@ Better still, make all your Qt5 app have a nice uniform look. Set that var in ei
 
 And logging out and back in again, the qt5ct command has a nice GUI to let you select your look and feel. But don't set qt5ct to gtk2, messes with highlighting found text.
 
+A similar, simpler and perhaps better approach is to tell the Qt5 app to follow the current (probably gtk2) theme on your system. Similar to above, just set `QT_QPA_PLATFORMTHEME=gtk2` instead of the above. You may need to install qt5-style-plugins package package if its not already installed.
 
 
 **Cancelled Bullets** - When text is bulleted and then converted back to plaintext, it has a small indent that is not removable. It goes away when next the note is loaded and is not show in printed copy but is annoying! Its an upstream issue and its being worked on.
 
 
 
-**Dark Theme**
---------
-At present, seems only GTK2 and to a limited extent, Windows can pick up colours from the OS :-(
-
-So, its now possible to pass --dark-theme to the application on the command line and you get, sort of, a Dark Theme.  Sadly, some forms in the application are based on components that simply will not play, Settings being a good example. Sorry.
 
 
 
