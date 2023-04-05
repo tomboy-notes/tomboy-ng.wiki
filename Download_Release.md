@@ -97,7 +97,7 @@ Firstly, consider using the PPA (above). Otherwise, generally, all versions work
 
    * 16.04 and 18.04 (while out of date, we still test with tomboy-ng) Use GTK2 version[32bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.36a/tomboy-ng_0.36a-0_i386.deb) or [64bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.36a/tomboy-ng_0.36a-0_amd64.deb). Will not work with QT5.
 
-   * 20.04 Your choice between  [64bit QT](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.36a/tomboy-ng_0.36a-0_amd64Qt.deb)  which needs the Qt5 libraries or the [64bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.36a/tomboy-ng_0.36a-0_amd64.deb) which needs only a couple of extra things.
+   * 20.04 Your choice between the Qt5 [64bit QT](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.36a/tomboy-ng_0.36a-0_amd64Qt.deb) version which needs the Qt5 libraries or the GTK2 [64bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.36a/tomboy-ng_0.36a-0_amd64.deb) version which needs only a couple of extra things.
 
    * 22.04 and 22.10 As above but the QT5 version has a problem with [Dark Theme](https://github.com/tomboy-notes/tomboy-ng/wiki/Bugs-and-Known-Issues#QT5-versions-and-Dark-Theme).
 
