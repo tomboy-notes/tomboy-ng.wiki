@@ -1,4 +1,4 @@
-<underline>Bugs-and-Known-Issues</underline>
+Bugs-and-Known-Issues
 ===========
 
 
@@ -21,9 +21,9 @@ There is some advice about DIY debugging further down this document.
 ========
 
 
-* * On some  Macs, when using the in note Find tool, a 'shadow highlight' can appear superimposed over the button bar. It does no harm, disappears when you move the mouse over the button but is unsightly. Its a know upstream problem, https://forum.lazarus.freepascal.org/index.php/topic,53055.0.html .
+   * On some  Macs, when using the in note Find tool, a 'shadow highlight' can appear superimposed over the button bar. It does no harm, disappears when you move the mouse over the button but is unsightly. Its a know upstream problem, https://forum.lazarus.freepascal.org/index.php/topic,53055.0.html .
 
-* * Do not set your notes directory to be on a network share.  Please keep your notes on a local disk and use the sync facility to share them with other machines (or even the same multiboot machine).
+   * Do not set your notes directory to be on a network share.  Please keep your notes on a local disk and use the sync facility to share them with other machines (or even the same multiboot machine).
 
 
 
@@ -35,13 +35,17 @@ There is some advice about DIY debugging further down this document.
 
 **QT5 versions**
 --------
+
+
 **Qt5 with earlier Qt5 libraries**
 
 Can be a problem on some Linux Desktops. Generally, I don't suggest Qt5 version of tomboy-ng with systems that use Qt5 earlier than 5.15. So, using Ubuntu 20.04 (Qt5 is 5.12) is a risk factor. Setting your Qt theme to 'gtk3' on those early Qt5 systems is asking for trouble. I have not tested on systems with Qt5 between 5.12 and 5.15 so your mileage may vary. By time you get to Qt5 5.15, it all just works !
 
+
+
 **Dark Theme**
-----------
-Like most Qt applications, the QT5 version does not pick up the Dark Theme from the operating system. You can pass the executable a --dark-theme switch (poor choice) but much better to install **qt5ct** and set the colour theme you like. You will need to set an environment variable that tells Qt apps (including qt5ct itself) that you are using qt5ct colours, either by adding an environment variable when you start tomboy-ng  -
+
+On a number of Linux Distros, the QT5 version does not pick up the Dark Theme from the operating system. You can pass the executable a --dark-theme switch but much better to install **qt5ct** and set the colour theme you like. You will need to set an environment variable that tells Qt apps (including qt5ct itself) that you are using qt5ct colours, either by adding an environment variable when you start tomboy-ng  -
 
 
 
@@ -57,13 +61,19 @@ Better still, make all your Qt5 app have a nice uniform look. Set that var in ei
 
 And logging out and back in again, the qt5ct command has a nice GUI to let you select your look and feel. But don't set qt5ct to gtk2, messes with highlighting found text.
 
-A similar, simpler and perhaps better approach is to tell the Qt5 app to follow the current (probably gtk2) theme on your system. Similar to above, just set `QT_QPA_PLATFORMTHEME=gtk2` instead of the above. You may need to install qt5-style-plugins package package if its not already installed.
 
+
+A similar, simpler and perhaps better approach is to tell the Qt5 app to follow the current (probably gtk2) theme on your system. Similar to above, just set QT_QPA_PLATFORMTHEME=gtk2 instead of the above. You may need to install qt5-style-plugins package package if its not already installed.
 
 **Cancelled Bullets** - When text is bulleted and then converted back to plaintext, it has a small indent that is not removable. It goes away when next the note is loaded and is not show in printed copy but is annoying! Its an upstream issue and its being worked on.
 
 
 
+**Dark Theme**
+--------
+At present, seems only GTK2 and to a limited extent, Windows can pick up colours from the OS :-(
+
+So, its now possible to pass --dark-theme to the application on the command line and you get, sort of, a Dark Theme.  Sadly, some forms in the application are based on components that simply will not play, Settings being a good example. Sorry.
 
 
 
@@ -101,19 +111,19 @@ Please see https://github.com/tomboy-notes/tomboy-ng/wiki/System-Tray-on-Linux
 ========
 These are things I have no immediate plans to fix, but they might be addressed some time in the future if there is some demand from end users.
 
-* * On Linux GTK2 based versions, using the Compose Key approach to entering accented characters results in a bad character also being inserted. This is a known, upstream issue,  https://bugs.freepascal.org/view.php?id=38454 . Qt5 versions do not have this problem.
+   * On Linux GTK2 based versions, using the Compose Key approach to entering accented characters results in a bad character also being inserted. This is a known, upstream issue,  https://bugs.freepascal.org/view.php?id=38454 . Qt5 versions do not have this problem.
 
-* * Stop house keeping from moving viewport.
+   * Stop house keeping from moving viewport.
 
-* * Restoring cursor position on note load.
+   * Restoring cursor position on note load.
 
-* * Dark theme is less than perfect on Windows and unknown on Mac.  Windows will not let us set a dark background to buttons, must look at owner draw modes.
+   * Dark theme is less than perfect on Windows and unknown on Mac.  Windows will not let us set a dark background to buttons, must look at owner draw modes.
 
-* * Lines starting with an '*' should be auto converted to a Bullet.
+   * Lines starting with an '*' should be auto converted to a Bullet.
 
-* * Tabs do not work.
+   * Tabs do not work.
 
-* * Revise controls, at present modelled on Tomboy, we can improve.
+   * Revise controls, at present modelled on Tomboy, we can improve.
 
 
 
@@ -133,35 +143,35 @@ If tomboy-ng crashes or does something unexpected, there are a number of command
 
 
 
-   * * `--dark-theme`
+      * `--dark-theme`
 
-   * * `-l --lang=CCode               Force Language, en, es, uk, fr, nl`
+      * `-l --lang=CCode               Force Language, en, es, uk, fr, nl`
 
-   * * `-h --help                     Show this help message and exit.`
+      * `-h --help                     Show this help message and exit.`
 
-   * * `--version                     Print version and exit`
+      * `--version                     Print version and exit`
 
-   * * `--no-splash                   Do not show small status/splash window`
+      * `--no-splash                   Do not show small status/splash window`
 
-   * * `--debug-sync                  Show debug messages during Sync`
+      * `--debug-sync                  Show debug messages during Sync`
 
-   * * `--debug-index                 Show debug msgs while indexing notes`
+      * `--debug-index                 Show debug msgs while indexing notes`
 
-   * * `--debug-spell                 Show debug messages while spell setup`
+      * `--debug-spell                 Show debug messages while spell setup`
 
-   * * `--config-dir=PATH_to_DIR      Create or use an alternative config`
+      * `--config-dir=PATH_to_DIR      Create or use an alternative config`
 
-   * * `--open-note=PATH_to_NOTE      Open indicated note, switch is optional`
+      * `--open-note=PATH_to_NOTE      Open indicated note, switch is optional`
 
-   * * `--debug-log=SOME.LOG          Direct debug output to SOME.LOG.`
+      * `--debug-log=SOME.LOG          Direct debug output to SOME.LOG.`
 
-   * * `--import-txt=PATH_to_FILE     Import file into Note Repo  also -t`
+      * `--import-txt=PATH_to_FILE     Import file into Note Repo  also -t`
 
-   * * `--import-md=PATH_to_FILE      Import file into Note Repo  also -m`
+      * `--import-md=PATH_to_FILE      Import file into Note Repo  also -m`
 
-   * * `--import-note=PATH_to_NOTE    Import file into Note Repo  also -n`
+      * `--import-note=PATH_to_NOTE    Import file into Note Repo  also -n`
 
-   * * `--title-fname                 Use Filename as title for import txt & md`
+      * `--title-fname                 Use Filename as title for import txt & md`
 
 
 
@@ -195,13 +205,13 @@ Windows and Mac do not, for this purpose, have a console. But they too  can be t
 
 
 
-* * Right click the startbutton and select "run".  In the field, enter this command line exactly as show (including the inverted commas) -
+   * Right click the startbutton and select "run".  In the field, enter this command line exactly as show (including the inverted commas) -
 
-* * "C:\Program Files\tomboy-ng\tomboy-ng.exe" --debug-index --debug-log=%userprofile%\Desktop\tomboy-log.txt
+   * "C:\Program Files\tomboy-ng\tomboy-ng.exe" --debug-index --debug-log=%userprofile%\Desktop\tomboy-log.txt
 
-* * Press enter, tomboy-ng should start up normally. Close it.
+   * Press enter, tomboy-ng should start up normally. Close it.
 
-* * A file called tomboy-log.txt will have been created on your desktop.
+   * A file called tomboy-log.txt will have been created on your desktop.
 
 
 
