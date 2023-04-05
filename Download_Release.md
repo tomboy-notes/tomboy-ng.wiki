@@ -73,7 +73,11 @@ I am only shipping the 64bit Cocoa version now.  I believe I can easily produce 
 
 **Linux**
 ========
-Linux users need to be a bit careful about which version they download. With quite a range of Distributions,  Desktops, 32bit and 64bit and GTK2 v. Qt5 to cater for, its not easy ! The Qt5 version requires Qt5.12 or later and 64bit. The GTK version, GTK2.
+Linux users need to be a bit careful about which version they download. With quite a range of Distributions,  Desktops, 32bit and 64bit and GTK2 v. Qt5 to cater for, its not easy ! The Qt5 version requires Qt5.12 (preferably Qt5.15) or later and 64bit. The GTK version, GTK2, pre installed on most Distros at present.
+
+
+
+If you use a **dark theme** with the QT5 version you should also read the man page (man tomboy-ng <enter>) or  [Dark Theme](https://github.com/tomboy-notes/tomboy-ng/wiki/Bugs-and-Known-Issues#QT5-versions-and-Dark-Theme).
 
 
 
@@ -89,7 +93,7 @@ For distributions that use .deb packages (but cannot use the PPA), do yourself a
 
 **Ubuntu**
 --------
-Ubuntu 22.4 has tomboy-ng v0.34 available in its repository but v0.35 is new and shiny.
+Ubuntu 22.04 has tomboy-ng v0.34 available in its repository but v0.36a is new and shiny.
 
 
 
@@ -97,9 +101,9 @@ Firstly, consider using the PPA (above). Otherwise, generally, all versions work
 
    * 16.04 and 18.04 (while out of date, we still test with tomboy-ng) Use GTK2 version[32bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.36a/tomboy-ng_0.36a-0_i386.deb) or [64bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.36a/tomboy-ng_0.36a-0_amd64.deb). Will not work with QT5.
 
-   * 20.04 Your choice between the Qt5 [64bit QT](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.36a/tomboy-ng_0.36a-0_amd64Qt.deb) version which needs the Qt5 libraries or the GTK2 [64bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.36a/tomboy-ng_0.36a-0_amd64.deb) version which needs only a couple of extra things.
+   * 20.04  the GTK2 [64bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.36a/tomboy-ng_0.36a-0_amd64.deb) version which needs only a couple of extra things and is probably a better choice than the Qt5  [64bit QT](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.36a/tomboy-ng_0.36a-0_amd64Qt.deb) version which needs the Qt5 libraries
 
-   * 22.04 and 22.10 As above but the QT5 version has a problem with [Dark Theme](https://github.com/tomboy-notes/tomboy-ng/wiki/Bugs-and-Known-Issues#QT5-versions-and-Dark-Theme).
+   * 22.04 and beyond, your choice of the Qt5 [64bit QT](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.36a/tomboy-ng_0.36a-0_amd64Qt.deb) version which needs the Qt5 libraries or the GTK2 [64bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.36a/tomboy-ng_0.36a-0_amd64.deb) version which needs only a couple of extra things.
 
 
 
@@ -117,18 +121,22 @@ On Ubuntu, you can install the appropriate package in one of several way  -
 
 Like this -
 
-    sudo apt install ./tomboy-ng_0.35-0_amd64.deb [enter]
+    sudo apt install ./tomboy-ng_0.36a-0_amd64.deb [enter]
 
 
 **Linux Mint**
 --------
-LinuxMint 21 has tomboy-ng v0.34 available in its repository but v0.35 is new and shiny.
+LinuxMint 21 has tomboy-ng v0.34 available in its repository but v0.36a is new and shiny.
 
 
 
-Firstly, consider using the PPA (Update Manager -> Edit -> Software Sources -> PPAs -> Add => ppa:d-bannon/ppa-tomboy-ng ).  Otherwise note I have only tested against 20.1 and 21 Cinnamon with GTK2. And it,  [64bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.36a/tomboy-ng_0.36a-0_amd64.deb) worked perfectly.
+Firstly, consider using the PPA (Update Manager -> Edit -> Software Sources -> PPAs -> Add => ppa:d-bannon/ppa-tomboy-ng ).  Otherwise note I have only tested against 20.1 and 21 Cinnamon with GTK2. And it,  [64bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.36a/tomboy-ng_0.36a-0_amd64.deb) worked perfectly. But so too should the qt5 version.
 
-Click on the appropriate link from your browser and allow the suggested installer, GDebi, to run the install for you. Linux Mint does report any install errors that happen during this process (unlike some distros!) so its a good approach. Noted that tomboy-ng did not seem to pickup a desktop dark theme but other apps did not either, maybe a VM issue ?
+
+
+Click on the appropriate link from your browser and allow the suggested installer, GDebi, to run the install for you. Linux Mint does report any install errors that happen during this process (unlike some distros!) so its a good approach.
+
+
 
 The LMDE, at time of writing is Debian 11 and should all work fine.
 
@@ -140,14 +148,10 @@ Tested on Fedora 36. Generally, on Fedora the [GTK2 32bit](https://github.com/to
 
 
 
-    sudo yum localinstall ./tomboy-ng-0.35-2.x86_64.rpm [enter]
+    sudo yum localinstall ./tomboy-ng-0.36a-2.x86_64.rpm [enter]
 
 
 **Fedora's default install is based on Gnome** and  recent Gnome versions block the System Tray icon. Please see https://github.com/tomboy-notes/tomboy-ng/wiki/System-Tray-on-Linux .  Other flavours of Fedora (eg  **Plasma, Cinnamon, XFce**) all seem happy to display the System Tray Icon.
-
-
-
- The [QT5 version](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.36a/tomboy-ngQt-0.36a-2.x86_64.rpm) has a problem with [Dark Theme](https://github.com/tomboy-notes/tomboy-ng/wiki/Bugs-and-Known-Issues#QT5-versions-and-Dark-Theme) and generates some harmless warnings messages.
 
 
 
@@ -155,19 +159,15 @@ Tested on Fedora 36. Generally, on Fedora the [GTK2 32bit](https://github.com/to
 
 **Debian**
 --------
-An older version of tomboy-ng, v0.32 is available in the Debian **Bullseye** repository. However, due to changes to Bullseye after it was added to Debian, that version will have problems if you use a Gnome Desktop. Please see https://github.com/tomboy-notes/tomboy-ng/wiki/System-Tray-on-Linux . For other Desktops, you can install as you would for other repository applications but the version here is "bigger and better" than 0.32.
+An older version of tomboy-ng, v0.32 is available in the Debian **Bullseye** repository.However, due to changes to Bullseye after it was added to Debian, that version will have problems if you use a Gnome Desktop. Please see https://github.com/tomboy-notes/tomboy-ng/wiki/System-Tray-on-Linux . For other Desktops, you can install as you would for other repository applications but the version here is "bigger and better" than 0.32.   **Bookworm** will probably have 0.36a.
 
 
 
-For earlier versions of Debian and distros based on them, (e.g, MX Linux 18.x), you will need to use the [32bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.36a/tomboy-ng_0.36a-0_i386.deb) or [64bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.36a/tomboy-ng_0.36a-0_amd64.deb) GTK2 version. Stretch does not have the Qt5 Pascal libraries in its repository.  By time you get to Debian 10.4, Qt is, perhaps, a better bet if you are using 64bit. [64bit QT](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.36a/tomboy-ng_0.36a-0_amd64Qt.deb). Note that dark themes work better with the GTK version but  Qt5 catches up, if you add the --dark-theme switch or better still, set the QT_QPA_PLATFORMTHEME environment variable.
+For earlier versions of Debian and distros based on them, (e.g, MX Linux 18.x), you will need to use the [32bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.36a/tomboy-ng_0.36a-0_i386.deb) or [64bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.36a/tomboy-ng_0.36a-0_amd64.deb) GTK2 version. Stretch does not have the Qt5 Pascal libraries in its repository.  By time you get to Debian 10.4, Qt is, perhaps, a better bet if you are using 64bit. [64bit QT](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.36a/tomboy-ng_0.36a-0_amd64Qt.deb).
 
 
 
-If you wish to sync to a SMB: network share, you probably will need to install gvfs and gvfs-fuse. Tell tomboy-ng that the share (when open) is in something like /run/user/1000/gvfs/smb-share\:server\=greybox\,share\=store2 (where greybox is the server and store2 the share). Easy to find in the GUI file browser.
-
-
-
-QT5 version has a known problem with [Dark Theme](https://github.com/tomboy-notes/tomboy-ng/wiki/Bugs-and-Known-Issues#QT5-versions-and-Dark-Theme)
+If you wish to sync to a SMB: network share, you probably will need to install gvfs and gvfs-fuse (but bookworm seems to have them preinstalled). Tell tomboy-ng that the share (when open) is in something like /run/user/1000/gvfs/smb-share\:server\=greybox\,share\=store2 (where greybox is the server and store2 the share). Easy to find in the GUI file browser.
 
 
 
@@ -175,7 +175,9 @@ I recommend downloading the file and using the apt command (note the full path t
 
 
 
-    sudo apt install ~/Downdloads/tomboy-ng_0.35-0_amd64.deb [enter]    -- note Qt5 version has a slightly different name.
+    sudo apt install ~/Downdloads/tomboy-ng_0.36a-0_amd64.deb [enter]    -- note the Qt5 version has a slightly different name.
+
+
 
 
 **Arch and Manjaro**
@@ -207,7 +209,7 @@ Next, to install tomboy-ng, please click on appropriate link, and if it suggests
 
 
 
-    sudo zypper install ~/Downloads/tomboy-ngQt-0.35-2-x86_64.rpm [enter]
+    sudo zypper install ~/Downloads/tomboy-ngQt-0.36a-1-x86_64.rpm [enter]
 
 
 **Mageia**
@@ -223,7 +225,7 @@ Then, you can just click on the appropriate tomboy rpm link  [GTK2 32bit](https:
 
 
 
-    sudo -c "yum localinstall ./tomboy-ng-0.34-2.x86_64.rpm" [enter]
+    sudo -c "yum localinstall ./tomboy-ng-0.36a-1.x86_64.rpm" [enter]
 
 
    * **Mate, XFCE, KDE (ie Plasma) and Cinnamon** work fine.
@@ -245,6 +247,8 @@ Users of the official Raspberry Pi OS (previously know as Raspbian) can now down
 
 
 ToDo : New Raspberry Pi OS, 32 and 64 bit do not ship with GTK2 preinstalled. So, I need to change over to use Qt5, the supporting libraries are a much smaller download.
+
+
 
 
 
