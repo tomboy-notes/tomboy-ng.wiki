@@ -1,4 +1,4 @@
-tomboy-ng v0.36a Release Page
+tomboy-ng v0.36b Release Page
 ===========
 
 
@@ -57,13 +57,13 @@ tomboy-ng is available for Linux, Mac and Windows. For Debian derivatives (Ubunt
 
 **Windows**
 --------
-Tested on 32bit Windows Vista and 64bit Windows 11.  Windows users should download the Windows Installer, https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.36a/tomboy-ng-setup-0.36a.exe, it works for both 32 and 64bit installs.  Windows Defender will (quite rightly) tell you it stopped an unrecognised app, warning its risky. Click "More Info" and you will see a "Run Anyway". Now you will be asked if you want to allow an unknown publisher (me!) to change your device. If you do, click yes. Depending on your build of Win11, you may need to go through a process of clicking the More Info link and Run Anyway, possibly through several stages.
+Tested on 32bit Windows Vista and 64bit Windows 11.  Windows users should download the Windows Installer, https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.36b/tomboy-ng-setup-0.36b.exe, it works for both 32 and 64bit installs.  Windows Defender will (quite rightly) tell you it stopped an unrecognised app, warning its risky. Click "More Info" and you will see a "Run Anyway". Now you will be asked if you want to allow an unknown publisher (me!) to change your device. If you do, click yes. Depending on your build of Win11, you may need to go through a process of clicking the More Info link and Run Anyway, possibly through several stages.
 
 
 
 **MacOS**
 --------
-Tested on a Mac Sierra Powerbook. Use (https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.36a/tomboy-ng64_0.36a.dmg). Install by double clicking the .dmg file and drag the tomboy-ng icon into the nearby Applications Folder. Because I don't pay a fee to Apple, first time users will need to control click (that is, hold the Control Key down and click) the tomboy-ng icon in Applications and select "Open".
+Tested on a Mac Sierra Powerbook. Use (https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.36b/tomboy-ng64_0.36b.dmg). Install by double clicking the .dmg file and drag the tomboy-ng icon into the nearby Applications Folder. Because I don't pay a fee to Apple, first time users will need to control click (that is, hold the Control Key down and click) the tomboy-ng icon in Applications and select "Open".
 
 
 
@@ -99,11 +99,11 @@ Ubuntu 22.04 has tomboy-ng v0.34 available in its repository but v0.36a is new a
 
 Firstly, consider using the PPA (above). Otherwise, generally, all versions work fine but earlier distributions should use GTK2 and recent ones may use Qt5 based version.
 
-   * 16.04 and 18.04 (while out of date, we still test with tomboy-ng) Use GTK2 version[32bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.36a/tomboy-ng_0.36a-0_i386.deb) or [64bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.36a/tomboy-ng_0.36a-0_amd64.deb). Will not work with QT5.
+   * 16.04 and 18.04 (while out of date, we still test with tomboy-ng) Use GTK2 version[32bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.36b/tomboy-ng_0.36b-0_i386.deb) or [64bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.36b/tomboy-ng_0.36b-0_amd64.deb). Will not work with QT5.
 
-   * 20.04  the GTK2 [64bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.36a/tomboy-ng_0.36a-0_amd64.deb) version which needs only a couple of extra things and is probably a better choice than the Qt5  [64bit QT](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.36a/tomboy-ng_0.36a-0_amd64Qt.deb) version which needs the Qt5 libraries
+   * 20.04  the GTK2 [64bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.36b/tomboy-ng_0.36b-0_amd64.deb) version which needs only a couple of extra things and is probably a better choice than the Qt5  [64bit QT](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.36b/tomboy-ng_0.36b-0_amd64Qt.deb) version which needs the Qt5 libraries
 
-   * 22.04 and beyond, your choice of the Qt5 [64bit QT](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.36a/tomboy-ng_0.36a-0_amd64Qt.deb) version which needs the Qt5 libraries or the GTK2 [64bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.36a/tomboy-ng_0.36a-0_amd64.deb) version which needs only a couple of extra things.
+   * 22.04 and beyond, your choice of the Qt5 [64bit QT](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.36b/tomboy-ng_0.36b-0_amd64Qt.deb) version which needs the Qt5 libraries or the GTK2 [64bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.36b/tomboy-ng_0.36b-0_amd64.deb) version which needs only a couple of extra things.
 
 
 
@@ -130,7 +130,7 @@ LinuxMint 21 has tomboy-ng v0.34 available in its repository but v0.36a is new a
 
 
 
-Firstly, consider using the PPA (Update Manager -> Edit -> Software Sources -> PPAs -> Add => ppa:d-bannon/ppa-tomboy-ng ).  Otherwise note I have only tested against 20.1 and 21 Cinnamon with GTK2. And it,  [64bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.36a/tomboy-ng_0.36a-0_amd64.deb) worked perfectly. But so too should the qt5 version.
+Firstly, consider using the PPA (Update Manager -> Edit -> Software Sources -> PPAs -> Add => ppa:d-bannon/ppa-tomboy-ng ).  Otherwise note I have only tested against 20.1 and 21 Cinnamon with GTK2. And it,  [64bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.36b/tomboy-ng_0.36b-0_amd64.deb) worked perfectly. But so too should the qt5 version.
 
 
 
@@ -144,7 +144,7 @@ The LMDE, at time of writing is Debian 11 and should all work fine.
 
 **Fedora**
 --------
-Tested on Fedora 36. Generally, on Fedora the [GTK2 32bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.36a/tomboy-ng-0.36a-2.x86.rpm) or [GTK2 64bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.36a/tomboy-ng-0.36a-2.x86_64.rpm) version is recommended. To install, please click on appropriate link, download and save, then use the yum command, eg -
+Tested on Fedora 36. Generally, on Fedora the [GTK2 32bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.36b/tomboy-ng-0.36b-2.x86.rpm) or [GTK2 64bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.36b/tomboy-ng-0.36b-2.x86_64.rpm) version is recommended. To install, please click on appropriate link, download and save, then use the yum command, eg -
 
 
 
@@ -163,7 +163,7 @@ An older version of tomboy-ng, v0.32 is available in the Debian **Bullseye** rep
 
 
 
-For earlier versions of Debian and distros based on them, (e.g, MX Linux 18.x), you will need to use the [32bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.36a/tomboy-ng_0.36a-0_i386.deb) or [64bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.36a/tomboy-ng_0.36a-0_amd64.deb) GTK2 version. Stretch does not have the Qt5 Pascal libraries in its repository.  By time you get to Debian 10.4, Qt is, perhaps, a better bet if you are using 64bit. [64bit QT](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.36a/tomboy-ng_0.36a-0_amd64Qt.deb).
+For earlier versions of Debian and distros based on them, (e.g, MX Linux 18.x), you will need to use the [32bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.36b/tomboy-ng_0.36b-0_i386.deb) or [64bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.36b/tomboy-ng_0.36b-0_amd64.deb) GTK2 version. Stretch does not have the Qt5 Pascal libraries in its repository.  By time you get to Debian 10.4, Qt is, perhaps, a better bet if you are using 64bit. [64bit QT](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.36b/tomboy-ng_0.36b-0_amd64Qt.deb).
 
 
 
@@ -182,7 +182,7 @@ I recommend downloading the file and using the apt command (note the full path t
 
 **Arch and Manjaro**
 --------
-And other Linux Distributions that use the Arch, Pacman package system. This is new and therefore relatively untested but does look OK. I have made only a [GTK 64bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.36a/tomboy-ng-0.36a-1-x86_64.pkg.tar.zst) version at this stage, could make other combinations if needed. Click the link, choose download and install with this command from ~/Downloads -
+And other Linux Distributions that use the Arch, Pacman package system. This is new and therefore relatively untested but does look OK. I have made only a [GTK 64bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.36b/tomboy-ng-0.36b-1-x86_64.pkg.tar.zst) version at this stage, could make other combinations if needed. Click the link, choose download and install with this command from ~/Downloads -
 
 
 
@@ -194,7 +194,7 @@ sudo pacman -U ./tomboy-ng-0.35-1-x86_64.pkg.tar.zst
 
 **OpenSuse**
 --------
-If you are using the Gnome Desktop, then use the  [Qt5 64bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.36a/tomboy-ngQt-0.36a-2.x86_64.rpm) version and look at https://github.com/tomboy-notes/tomboy-ng/wiki/System-Tray-on-Linux . Other Desktops should be OK with [GTK2 32bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.36a/tomboy-ng-0.36a-2.x86.rpm) or [GTK2 64bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.36a/tomboy-ng-0.36a-2.x86_64.rpm). Almost all the necessary libraries seem to be pre installed in either case.
+If you are using the Gnome Desktop, then use the  [Qt5 64bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.36b/tomboy-ngQt-0.36b-2.x86_64.rpm) version and look at https://github.com/tomboy-notes/tomboy-ng/wiki/System-Tray-on-Linux . Other Desktops should be OK with [GTK2 32bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.36b/tomboy-ng-0.36b-2.x86.rpm) or [GTK2 64bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.36b/tomboy-ng-0.36b-2.x86_64.rpm). Almost all the necessary libraries seem to be pre installed in either case.
 
 
 
@@ -221,7 +221,7 @@ Mageia warns you if you try to install a package who's signature it does not rec
     sudo rpm --import tomboy-ng-GPG-KEY [enter]
 
 
-Then, you can just click on the appropriate tomboy rpm link  [GTK2 32bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.36a/tomboy-ng-0.36a-2.x86.rpm) or [GTK2 64bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.36a/tomboy-ng-0.36a-2.x86_64.rpm) and allow Software Installer to install it for you but I found it occasionally generated an error that you don't get to see ! Try it by all means but if you don't find your tomboy-ng installed or upgraded, then revert to old fashioned way, download the file, save it, and use a command a bit like this -
+Then, you can just click on the appropriate tomboy rpm link  [GTK2 32bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.36b/tomboy-ng-0.36b-2.x86.rpm) or [GTK2 64bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.36b/tomboy-ng-0.36b-2.x86_64.rpm) and allow Software Installer to install it for you but I found it occasionally generated an error that you don't get to see ! Try it by all means but if you don't find your tomboy-ng installed or upgraded, then revert to old fashioned way, download the file, save it, and use a command a bit like this -
 
 
 
@@ -242,7 +242,7 @@ To install, please download and save the file, then use the rpm command, note th
 
 **Raspberry PI**
 --------
-Users of the official Raspberry Pi OS (previously know as Raspbian) can now download a deb and install it using the apt commands mentioned above.  Note its 32bit, even if your Raspberry Pi is 64bit the OS is 32bit at present. I have not tested against things like Ubuntu's 64bit OS or the testing Raspberry Pi OS.   Download [GTK2 32bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.36a/tomboy-ng_0.36a-0_armhf.deb)
+Users of the official Raspberry Pi OS (previously know as Raspbian) can now download a deb and install it using the apt commands mentioned above.  Note its 32bit, even if your Raspberry Pi is 64bit the OS is 32bit at present. I have not tested against things like Ubuntu's 64bit OS or the testing Raspberry Pi OS.   Download [GTK2 32bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.36b/tomboy-ng_0.36b-0_armhf.deb)
 
 
 
