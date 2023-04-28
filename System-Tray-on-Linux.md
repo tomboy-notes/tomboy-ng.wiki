@@ -43,7 +43,9 @@ Install gnome-shell-extension-appindicator (that will also install libappindicat
 Note - you **must** logout and back in after the above install before you restart tomboy-ng.
 
 ### Ubuntu Gnome
-Just works as it should, "out of the box".  Ubuntu Gnome has the gnome-shell-extension-appindicator installed and enabled and it uses libappindicator1 (or libayana in 21.10 and beyond) library. 
+Is becoming a problem again. Lets be clear, the other desktops on Ubuntu just work. How good is that. But Gnome Desktops are, as I said, a problem.
+
+It used to just works as it should, "out of the box".  Ubuntu Gnome has the gnome-shell-extension-appindicator installed and enabled and it uses libappindicator1 (or libayana in 21.10 and beyond) library. 
 
 **Ubuntu 21.10 Gnome** however does 'something' different, your menu from the TrayIcon pops up in apparently random places.  Getting the newest tomboy-ng (v0.34) from here will solves the problem. But the version in the Ubuntu repo can be made work if you run the following commands (but probably easier to use v0.34 from here or the PPA) -
 
@@ -52,6 +54,12 @@ Just works as it should, "out of the box".  Ubuntu Gnome has the gnome-shell-ext
   `sudo ln -s /usr/lib/x86_64-linux-gnu/libayatana-appindicator3.so.1.0.0 /usr/lib/x86_64-linux-gnu/libappindicator3.so.1`
 
 The first line adds an env var your profile so that tomboy-ng knows to use the appindicator model, the second line, **run as root**, adds a symlink from the libayatana library to the name this library used to be called. Be careful with both commands, a mistake can be messy.
+
+**Ubuntu 23.04 Gnome** - Firstly, it has tomboy-ng Qt5 0.36b in its repository, taken from Debian without testing. On Gnome it 'sometimes' pops up the System Tray menu on the other side of the screen. Easy fix is to logout, before entering password to log in again, click the gear symbol, lower right, and choose "Ubuntu on X11", magically, that works fine from there on.
+
+The GTK2 version is also available, its more reliable that the Qt5 version except that the first time you start it after a reboot, no menu at all ! Close it down, restart and it works from then on. A dbus issue. Personally Ubuntu, I am not impressed !
+
+Use Ubuntu Mate, apart from looking vastly better, having a range of colour themes and being faster, it works with either the Qt5 or gtk2 version of tomboy-ng. Further information will be provided as it becomes available.
 
 ### Open Suse Gnome
 While earlier SUSE needed some care, Leap 15.4 just works "out of the box". 
