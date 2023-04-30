@@ -57,7 +57,7 @@ The first line adds an env var your profile so that tomboy-ng knows to use the a
 
 **Ubuntu 23.04 Gnome** - Firstly, it has tomboy-ng Qt5 0.36b in its repository, taken from Debian without testing. On Gnome it 'sometimes' pops up the System Tray menu on the other side of the screen. Easy fix is to logout, before entering password to log in again, click the gear symbol, lower right, and choose "Ubuntu on X11", magically, that works fine from there on.
 
-The GTK2 version is also available, its more reliable that the Qt5 version except that the first time you start it after a reboot, no menu at all ! Close it down, restart and it works from then on. A dbus issue. Personally Ubuntu, I am not impressed !
+The GTK2 version is also available, its more reliable that the Qt5 version except that the first time you start it after a reboot, no menu at all ! Close it down, restart and it works from then on. A dbus issue. Personally Ubuntu, I am not impressed ! **Expect a fix in the next couple of days - Davo.**
 
 Use Ubuntu Mate, apart from looking vastly better, having a range of colour themes and being faster, it works with either the Qt5 or gtk2 version of tomboy-ng. Further information will be provided as it becomes available.
 
