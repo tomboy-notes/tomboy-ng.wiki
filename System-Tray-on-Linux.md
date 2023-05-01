@@ -25,7 +25,7 @@ As to why the Gnome Developers make System Tray so hard, I don't know!  I cannot
 
 **Debian 11** or Bullseye with **Gnome** has an additional issue, the version of tomboy-ng in the Bullseye Repository cannot find a necessary library (sadly, early in 2021 Debian renamed their appindicator library !). So please consider upgrading tomboy-ng. https://github.com/tomboy-notes/tomboy-ng . Then follow the gnome-shell-extension-appindicator instruction below.
 
-**Debian 12** or Bookworm has tomboy-ng 0.35 (hopefully 0.36), works fine if you just add gnome-shell-extension-appindicator, instruction below. 
+**Debian 12** or Bookworm has tomboy-ng 0.36a, works fine if you just add gnome-shell-extension-appindicator, instruction below. (Debian 12 with any other Desktop works fine just out of the box.)
 
 In either case, you need to manually install gnome-shell-extension-appindicator.    
 
@@ -43,11 +43,15 @@ Install gnome-shell-extension-appindicator (that will also install libappindicat
 Note - you **must** logout and back in after the above install before you restart tomboy-ng.
 
 ### Ubuntu Gnome
-Is becoming a problem again. Lets be clear, the other desktops on Ubuntu just work. How good is that. But Gnome Desktops are, as I said, a problem.
+Is becoming a problem again. Lets be clear, the other desktops on Ubuntu just work. 
 
-It used to just works as it should, "out of the box".  Ubuntu Gnome has the gnome-shell-extension-appindicator installed and enabled and it uses libappindicator1 (or libayana in 21.10 and beyond) library. 
+Ubuntu Gnome has the gnome-shell-extension-appindicator installed and enabled and it uses libappindicator1 (or libayana in 21.10 and beyond) library. However, in U23.04, Luna, Gnome/Wayland has introduced a new bug that leaves the Systray Menu unusable. A fix is coming but you cannot use the tomboy-ng-qt5 that Ubuntu sources from Debian because U23.04 uses **Gnome-desktop 44.0** (Debian Bookworm uses 43.2 and works fine).
 
-**Ubuntu 21.10 Gnome** however does 'something' different, your menu from the TrayIcon pops up in apparently random places.  Getting the newest tomboy-ng (v0.34) from here will solves the problem. But the version in the Ubuntu repo can be made work if you run the following commands (but probably easier to use v0.34 from here or the PPA) -
+**Ubuntu 23.04 Gnome** - Firstly, it has tomboy-ng Qt5 0.36b in its repository, taken from Debian without testing. On Gnome it 'sometimes' pops up the System Tray menu on the other side of the screen. Easy fix is to logout, before entering password to log in again, click the gear symbol, lower right, and choose "Ubuntu on X11", magically, that works fine from there on.
+
+If you feel the need to use Wayland, then replace the 0.36b Qt5 version with 0.36c GTK2 version, all necessary libraries appear to be installed "out of the box". The GTK2 version will be available from this repo shortly (undergoing some testing at present).
+  
+**Ubuntu 21.10 Gnome** (way past time you upgraded) however does 'something' different, your menu from the TrayIcon pops up in apparently random places.  Getting the newest tomboy-ng (v0.34) from here will solves the problem. But the version in the Ubuntu repo can be made work if you run the following commands (but probably easier to use v0.34 from here or the PPA) -
 
   `echo  "LAZUSEAPPIND=YES" >>  ~/.profile`
 
@@ -55,11 +59,7 @@ It used to just works as it should, "out of the box".  Ubuntu Gnome has the gnom
 
 The first line adds an env var your profile so that tomboy-ng knows to use the appindicator model, the second line, **run as root**, adds a symlink from the libayatana library to the name this library used to be called. Be careful with both commands, a mistake can be messy.
 
-**Ubuntu 23.04 Gnome** - Firstly, it has tomboy-ng Qt5 0.36b in its repository, taken from Debian without testing. On Gnome it 'sometimes' pops up the System Tray menu on the other side of the screen. Easy fix is to logout, before entering password to log in again, click the gear symbol, lower right, and choose "Ubuntu on X11", magically, that works fine from there on.
-
-The GTK2 version is also available, its more reliable that the Qt5 version except that the first time you start it after a reboot, no menu at all ! Close it down, restart and it works from then on. A dbus issue. Personally Ubuntu, I am not impressed ! **Expect a fix in the next couple of days - Davo.**
-
-Use Ubuntu Mate, apart from looking vastly better, having a range of colour themes and being faster, it works with either the Qt5 or gtk2 version of tomboy-ng. Further information will be provided as it becomes available.
+**Other Ubuntu Desktops** have no problems (and look vastly better, having a range of colour themes and are faster).
 
 ### Open Suse Gnome
 While earlier SUSE needed some care, Leap 15.4 just works "out of the box". 
@@ -68,17 +68,15 @@ But if your SUSE is a bit older, some notes - Firstly, the QT5 version is the on
 
 Once the Extensions page is working, you need to find "AppIndicator and KStatusNotifierItem Support", usually appears on the first page. There is a nice On/Off switch top right.
 
-
-
 ## Other Desktops
 Occasionally, we see desktops other than Gnome have SysTray problems, almost always resolved by adding in something typically called "Notification Area" to one of your panels.
 
 Debian Bullseye other than Gnome desktops (Mate, XFCe etc) all work well but you might need to add a plugin to the Desktop panel such as "Notification Area", right click the panel and choose "Add to Panel". Most distributions install that plugin by default but recent Bullseye release candidates seem to miss it.
 
 ### tomboy-ng without a System Tray
-If you use a system that does not allow you to have a System Tray, or you prefer not to follow the suggestions above, its possible to use tomboy-ng with a System Tray.
+If you use a system that does not allow you to have a System Tray, or you prefer not to follow the suggestions above, its possible to use tomboy-ng without a System Tray. Probably only necessary for Gnome Desktop users.
 
-The app is designed to ensure only one instance is running so, if you start a second instance, it will tell the first instance to popup the Search Window, even if the instance is hidden or in another workspace. So, people who use a dock for example, can add tomboy-ng to that dock and use that icon in the dock to call up the possibly hidden instance of tomboy-ng. To add a app to the dock you typically start the app, when its running (and visible) you will see its icon in the dock, right click it and choose "add to favorites" or "add to dock" or, something similar.
+The app is designed to ensure only one instance is running so, if you start a second instance, it will tell the first instance to popup the Search Window, even if the instance is hidden or in another workspace. So, people who use a dock for example, can add tomboy-ng to that dock and use that icon in the dock to call up the possibly hidden instance of tomboy-ng. To add an app to the dock you typically start the app, when its running (and visible) you will see its icon in the dock (maybe click Activities to show the dock), right click it and choose "add to favorites", "add to dock", "pin to dash" or, something similar. Now, a click on that dock icon will either start tomboy-ng or bring its Search Window to the fore.
 
 ### Still having problems ?
 Hmm, starting tomboy-ng from the command line can sometime reveal extra clues about whats wrong. Further, setting an env var will make tomboy-ng a bit more "wordy" -
