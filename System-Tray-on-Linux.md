@@ -45,12 +45,10 @@ Note - you **must** logout and back in after the above install before you restar
 ### Ubuntu Gnome
 Is becoming a problem again. Lets be clear, the other desktops on Ubuntu just work. 
 
-Ubuntu Gnome has the gnome-shell-extension-appindicator installed and enabled and it uses libappindicator1 (or libayana in 21.10 and beyond) library. However, in U23.04, Luna, Gnome/Wayland has introduced a new bug that leaves the Systray Menu unusable. A fix is coming but you cannot use the tomboy-ng-qt5 that Ubuntu sources from Debian because U23.04 uses **Gnome-desktop 44.0** (Debian Bookworm uses 43.2 and works fine).
+Ubuntu Gnome has the gnome-shell-extension-appindicator installed and enabled and it uses libappindicator1 (or libayana in 21.10 and beyond) library. However, in U23.04, Luna, Gnome/Wayland has introduced a new bug that leaves the Systray Menu unusable again. 
 
-**Ubuntu 23.04 Gnome** - Firstly, it has tomboy-ng Qt5 0.36b in its repository, taken from Debian without testing. On Gnome it 'sometimes' pops up the System Tray menu on the other side of the screen. Easy fix is to logout, before entering password to log in again, click the gear symbol, lower right, and choose "Ubuntu on X11", magically, that works fine from there on.
-
-If you feel the need to use Wayland, then replace the 0.36b Qt5 version with 0.36c GTK2 version, all necessary libraries appear to be installed "out of the box". The GTK2 version will be available from this repo shortly (undergoing some testing at present).
-  
+**Ubuntu 23.04 Gnome** - has tomboy-ng Qt5 0.36b in its repository (taken from Debian without testing), will not work with Gnome-Shell 44. On Gnome it sometimes pops up the System Tray menu on the other side of the screen. Two choices, switch back to XOrg (logout, before entering password to log in again, click the gear symbol, lower right, and choose "Ubuntu on X11") or download and install the 'fixed' version 0.36c from here.
+ 
 **Ubuntu 21.10 Gnome** (way past time you upgraded) however does 'something' different, your menu from the TrayIcon pops up in apparently random places.  Getting the newest tomboy-ng (v0.34) from here will solves the problem. But the version in the Ubuntu repo can be made work if you run the following commands (but probably easier to use v0.34 from here or the PPA) -
 
   `echo  "LAZUSEAPPIND=YES" >>  ~/.profile`
