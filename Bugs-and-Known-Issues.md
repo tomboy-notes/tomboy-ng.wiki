@@ -25,6 +25,10 @@ There is some advice about DIY debugging further down this document.
 
    * Do not set your notes directory to be on a network share.  Please keep your notes on a local disk and use the sync facility to share them with other machines (or even the same multiboot machine).
 
+   * On at least Debian Bookworm KDE (using Wayland) tomboy-n will fail unless its passed an enviournment variable to force use of xcb, see below.
+
+   * Qt versions do not always pick up System Colours, you need to give the app a hint what colour theme to use, see bleow.
+
 
 
 
@@ -34,47 +38,95 @@ There is some advice about DIY debugging further down this document.
 
 
 **QT5 versions**
---------
+========
 
 
 **Qt5 with earlier Qt5 libraries**
-
+--------
 Can be a problem on some Linux Desktops. Generally, I don't suggest Qt5 version of tomboy-ng with systems that use Qt5 earlier than 5.15. So, using Ubuntu 20.04 (Qt5 is 5.12) is a risk factor. Setting your Qt theme to 'gtk3' on those early Qt5 systems is asking for trouble. I have not tested on systems with Qt5 between 5.12 and 5.15 so your mileage may vary. By time you get to Qt5 5.15, it all just works !
 
 
 
+**Qt5 and Wayland**
+--------
+On some (but not all) Wayland using Desktops, there are still a number of Qt5 problems. This is particularly the case **Debian KDE Bookworm**. The solution is to force the app to use xcb instead of direct to Wayland. Set an environment variable, QT_PLATFORM=xcb and it all works perfectly. Test this from the command line like this
+
+
+
+$> QT_PLATFORM=xcb tomboy-ng [enter]
+
+
+
+And if you like the result, set it permently using one of the models described below.
+
+
+
 **Dark Theme**
+--------
+Generally, the QT5 apps do not pick up the Dark Theme from the operating system. You can pass the executable a --dark-theme switch but the results are not great. A much better approach is to use Qt5's theme setting capability, using **QT_QPA_PLATFORMTHEME** env var. Some operating systems set this for you, other require you to do it. The easist approach (on most Linux systems) is set it to your existing gtk2 or gtk3 theme, you will need to install the **qt5-style-plugins** package using your normal package manager, then, start tomboy-ng with the enviournment variable set to either 'gtk2' or 'gtk3'. Small section below on setting the variable.
 
-Generally, the QT5 version does not pick up the Dark Theme from the operating system. You can pass the executable a --dark-theme switch but the results are not great. A much better approach is to use Qt5's theme setting capability, using **QT_QPA_PLATFORMTHEME** env var. The easist approach (on most Linux systems) is set it to your existing gtk2 or gtk3 theme, you will need to install the **qt5-style-plugins** package using your normal package manager, then, start tomboy-ng with the enviournment variable set to either 'gtk2' or 'gtk3'. Small section below on setting the variable.
+
+
+Another approach is to install the **qt5ct** package from your package manager and set any colour theme you like. The qt5ct command has a nice GUI, select 'custom' and choose the theme you want. Again, you will need to set the same environment variable, this time to 'qt5ct', it tells Qt apps (including qt5ct itself) that you are using qt5ct colours but only works after you have started qt5ct and selected a color scheme.
 
 
 
-Another approach is to install the **qt5ct** package from your package manager and set any colour theme you like. Again, you will need to set the same environment variable, this time to 'qt5ct', it tells Qt apps (including qt5ct itself) that you are using qt5ct colours but only works after you have started qt5ct and selected a color scheme.
+To test it, from the command line, you might do one of (remembering that the THEME setting might be one of 'qt5ct', 'gtk2', gtk3' ) -
+
+
+
+$>   QT_QPA_PLATFORMTHEME=qt5ct tomboy-ng [enter]
+
+
+
+$>   QT_PLATFORM=xcb  QT_QPA_PLATFORMTHEME=qt5ct  tomboy-ng [enter]
 
 
 
 **Setting that Enviournment Variable**
-
-As usual, there are several way to tell a Qt5 app about your desired color scheme, likely settings are 'gtk2', 'gtk3' or 'qt5ct', all done the same ways -
-
-If just starting tomboy-ng from the command line, maybe just testing, just set the variable before the app name, leaving a space between them -
-
-$>   `QT_QPA_PLATFORMTHEME=qt5ct tomboy-ng [enter]`
+--------
+So far, we have identified two env vars we may want to set for your Qt5 app. You can set both or one or the other. And there are several ways to do so. You can mix these modes too, setting the colours in .xsessionrc so all apps look the same but setting PLATFORM to xcb only for tomboy-ng.
 
 
 
-Better still, make all your Qt5 app have a nice uniform look. Set that var in either /etc/environment (requires root) or, far simpler in a .xsessionrc file in your home dir.
+**In .xsessionrc**
+
+Set everything, eg, make all your Qt5 app have a nice uniform look. Set that var in either /etc/environment (requires root) or, far simpler in a .xsessionrc file in your home dir.
 
 
 
     cd ; echo "export QT_QPA_PLATFORMTHEME=qt5ct" >> .xsessionrc
 
 
-And logging out and back in again, the qt5ct command has a nice GUI to let you select your look and feel.
+And logging out and back in again.
 
 
 
-**Cancelled Bullets** - When text is bulleted and then converted back to plaintext, it has a small indent that is not removable. It goes away when next the note is loaded and is not show in printed copy but is annoying! Its an upstream issue and its being worked on.
+**For a Specific App**
+
+Assuming you are opening tomboy-ng from the menu system, the best place to set one or more env vars is in its desktop file. Its usually /usr/share/applications/tomboy-ng.desktop and needs root access to edit it. You will find it has a line that looks like this -
+
+
+
+    Exec=tomboy-ng %f
+
+
+You need to make it look like this (eg) -
+
+
+
+    Exec=QT_PLATFORM=xcb QT_PLATFORMTHEME='gtk2'  tomboy-ng  %f
+
+
+That example shows setting both vars, you can, of course, just set one or the other.
+
+
+
+
+
+**Cancelled Bullets**
+--------
+When text is bulleted and then converted back to plaintext, it has a small indent that is not removable. It goes away when next the note is loaded and is not show in printed copy but is annoying! Its an upstream issue and its being worked on.
 
 
 
