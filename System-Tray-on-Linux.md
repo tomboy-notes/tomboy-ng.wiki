@@ -23,13 +23,18 @@ As to why the Gnome Developers make System Tray so hard, I don't know!  I cannot
 
 ### Debian Gnome
 
+Debian with any desktop other than the default Gnome does not have any problem displaying a System Tray Icon. But if you use Gnome, sorry, read on.
+
 **Debian 11** or Bullseye with **Gnome** has an additional issue, the version of tomboy-ng in the Bullseye Repository cannot find a necessary library (sadly, early in 2021 Debian renamed their appindicator library !). So please consider upgrading tomboy-ng. https://github.com/tomboy-notes/tomboy-ng . Then follow the gnome-shell-extension-appindicator instruction below.
 
-**Debian 12** or Bookworm has tomboy-ng 0.36a, works fine if you just add gnome-shell-extension-appindicator, instruction below. (Debian 12 with any other Desktop works fine just out of the box.)
+**Debian 12** or Bookworm has tomboy-ng 0.36a, works fine if you just add gnome-shell-extension-appindicator and turn on Gnome Extensions. 
 
-In either case, you need to manually install gnome-shell-extension-appindicator.    
+In either 11 or 12, you need to manually install gnome-shell-extension-appindicator, with 12 you also have to enable Extensions.    
 
 `su -c "apt install gnome-shell-extension-appindicator" [enter]`
+`gsettings set org.gnome.shell disable-user-extensions false`
+
+The second line above only applies to Debian 12, bookworm (I believe) and is because Debian now ships with extensions disabled. You can do the same thing from the GUI using the command gnome-extensions-app (which appears in the GUI with the name gnome-extensions.
 
 **Log out and back in again**. When you next start tomboy-ng, it will ask if you want the plugin enabled, answer yes, restart tomboy-ng.  Note, you can enable and disable the plugin with the gnome-extensions command.
 
