@@ -35,7 +35,7 @@ In either 11 or 12, you need to manually install gnome-shell-extension-appindica
 
 `gsettings set org.gnome.shell disable-user-extensions false [enter]`
 
-The second line above only applies to Debian 12, Bookworm (I believe) and is because Debian now ships with extensions disabled. You can do the same thing from the GUI using the command "gnome-extensions-app" (which appears in the GUI with the name "gnome-extensions".)
+The second line above only applies to Debian 12, Bookworm (I believe) and is because Debian now ships with extensions disabled. You can do the same thing from the GUI using the command "gnome-extensions-app" (which appears in the GUI with the name "extensions".)
 
 **Log out and back in again**. When you next start tomboy-ng, it will ask if you want the plugin enabled, answer yes, restart tomboy-ng.  Note, you can enable and disable the plugin with the gnome-extensions command and disable all extensions with the gnome-extensions-app command (but why would you ?).
 
