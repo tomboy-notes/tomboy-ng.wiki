@@ -25,9 +25,9 @@ There is some advice about DIY debugging further down this document.
 
    * Do not set your notes directory to be on a network share.  Please keep your notes on a local disk and use the sync facility to share them with other machines (or even the same multiboot machine).
 
-   * On at least Debian Bookworm KDE (using Wayland) tomboy-n will fail unless its passed an enviournment variable to force use of xcb, see below.
+   * On at least Debian Bookworm KDE (using Wayland) tomboy-ng will fail unless its passed an environment variable to force use of xcb, see below.
 
-   * Qt versions do not always pick up System Colours, you need to give the app a hint what colour theme to use, see bleow.
+   * Qt versions do not always pick up System Colours, you might need to give the app a hint what colour theme to use, see below.
 
 
 
@@ -45,11 +45,12 @@ There is some advice about DIY debugging further down this document.
 --------
 Can be a problem on some Linux Desktops. Generally, I don't suggest Qt5 version of tomboy-ng with systems that use Qt5 earlier than 5.15. So, using Ubuntu 20.04 (Qt5 is 5.12) is a risk factor. Setting your Qt theme to 'gtk3' on those early Qt5 systems is asking for trouble. I have not tested on systems with Qt5 between 5.12 and 5.15 so your mileage may vary. By time you get to Qt5 5.15, it all just works !
 
+With Qt6, earlier systems will not have Qt6 (and its a serious job installing from scratch) and you must be using a Linux with glibc 2.34 or later. 
 
 
 **Qt5 and Wayland**
 --------
-On some (but not all) Wayland using Desktops, there are still a number of Qt5 problems. This is particularly the case **Debian KDE Bookworm**. The solution is to force the app to use xcb instead of direct to Wayland. Set an environment variable, QT_QPA_PLATFORM=xcb and it all works perfectly. Test this from the command line like this
+On some (but not all) Wayland using Desktops, there are still a number of Qt5 problems. This is particularly the case **Debian KDE Bookworm and Trixie (Testing)**. The solution is to force the app to use xcb instead of direct to Wayland. Set an environment variable, QT_QPA_PLATFORM=xcb and it all works perfectly. Test this from the command line like this
 
 
 
@@ -57,7 +58,9 @@ $> QT_QPA_PLATFORM=xcb tomboy-ng [enter]
 
 
 
-And if you like the result, set it permanently using one of the models described below.
+And if you like the result, set it permanently using one of the models described below.  
+
+Bookworm and Trixie using KDE Plasma also have problems with a left click on the Tray Icon popping up a menu in apparently random locations. The solution is to use the Right Click. To make that easier, tomboy-ng 0.36f and later do not pop up a menu at all.
 
 
 
