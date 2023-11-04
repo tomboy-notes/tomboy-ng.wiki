@@ -49,21 +49,21 @@ Can be a problem on some Linux Desktops. Generally, I don't suggest Qt5 version 
 
 **Qt5 and Wayland**
 --------
-On some (but not all) Wayland using Desktops, there are still a number of Qt5 problems. This is particularly the case **Debian KDE Bookworm**. The solution is to force the app to use xcb instead of direct to Wayland. Set an environment variable, QT_PLATFORM=xcb and it all works perfectly. Test this from the command line like this
+On some (but not all) Wayland using Desktops, there are still a number of Qt5 problems. This is particularly the case **Debian KDE Bookworm**. The solution is to force the app to use xcb instead of direct to Wayland. Set an environment variable, QT_QPA_PLATFORM=xcb and it all works perfectly. Test this from the command line like this
 
 
 
-$> QT_PLATFORM=xcb tomboy-ng [enter]
+$> QT_QPA_PLATFORM=xcb tomboy-ng [enter]
 
 
 
-And if you like the result, set it permently using one of the models described below.
+And if you like the result, set it permanently using one of the models described below.
 
 
 
 **Dark Theme**
 --------
-Generally, the QT5 apps do not pick up the Dark Theme from the operating system. You can pass the executable a --dark-theme switch but the results are not great. A much better approach is to use Qt5's theme setting capability, using **QT_QPA_PLATFORMTHEME** env var. Some operating systems set this for you, other require you to do it. The easist approach (on most Linux systems) is set it to your existing gtk2 or gtk3 theme, you will need to install the **qt5-style-plugins** package using your normal package manager, then, start tomboy-ng with the enviournment variable set to either 'gtk2' or 'gtk3'. Small section below on setting the variable.
+Generally, the QT5 apps do not pick up the Dark Theme from the operating system. You can pass the executable a --dark-theme switch but the results are not great. A much better approach is to use Qt5's theme setting capability, using **QT_QPA_PLATFORMTHEME** env var. Some operating systems set this for you, other require you to do it. The easiest approach (on most Linux systems) is set it to your existing gtk2 or gtk3 theme, you will need to install the **qt5-style-plugins** package using your normal package manager, then, start tomboy-ng with the environment variable set to either 'gtk2' or 'gtk3'. Small section below on setting the variable.
 
 
 
@@ -79,11 +79,11 @@ $>   QT_QPA_PLATFORMTHEME=qt5ct tomboy-ng [enter]
 
 
 
-$>   QT_PLATFORM=xcb  QT_QPA_PLATFORMTHEME=qt5ct  tomboy-ng [enter]
+$>   QT_QPA_PLATFORM=xcb  QT_QPA_PLATFORMTHEME=qt5ct  tomboy-ng [enter]
 
 
 
-**Setting that Enviournment Variable**
+**Setting that Environment Variable**
 --------
 So far, we have identified two env vars we may want to set for your Qt5 app. You can set both or one or the other. And there are several ways to do so. You can mix these modes too, setting the colours in .xsessionrc so all apps look the same but setting PLATFORM to xcb only for tomboy-ng.
 
