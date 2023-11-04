@@ -29,6 +29,8 @@ There is some advice about DIY debugging further down this document.
 
    * Qt versions do not always pick up System Colours, you might need to give the app a hint what colour theme to use, see below.
 
+   * For both Qt5 and Qt6, releases 0.36e and later require newer versions of the libqt5pas or libqt6pas libraries. This will be the case until Lazarus 3.0 is formally released and the distros catch up so don't hold your breath. I maintain installable current versions of these libraries here - https://github.com/davidbannon/libqt5pas/releases and https://github.com/davidbannon/libqt6pas/releases 
+
 
 
 
