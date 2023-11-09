@@ -75,7 +75,7 @@ Tested on a Mac Sierra Powerbook. Use (https://github.com/tomboy-notes/tomboy-ng
 
 
 
-I am only shipping the 64bit Cocoa version now.  I believe I can easily produce an Apple silicon version but as I don't have that hardware, so don't offer it now. If you would like to test an Apple Silicon version, please get in touch.
+I am only shipping the 64bit Intel Cocoa version with this release.  There is a Universal Binary package in the Beta Test directory, it is untested on Apple Silicon. I would greatly appreciate some feedback about how it works and if the packaging needs attention.
 
 
 
