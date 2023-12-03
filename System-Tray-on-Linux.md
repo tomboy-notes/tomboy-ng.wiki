@@ -21,40 +21,34 @@ Firstly, Gnome Desktops using Wayland **can** display the SysTray Icon, they jus
 
 As to why the Gnome Developers make System Tray so hard, I don't know!  I cannot declare that tomboy-ng depends on these additional packages because they are quite unnecessary in non-gnome desktops and there they pull in a lot of other dependencies. So, if you use a Gnome Desktop  you may need to do some manual installs.
 
+    `su -c "apt install gnome-shell-extension-appindicator" [enter]
+
+Logout (yes, you must logout!) and back in again. Most distro now seem to ship with extensions enable, if thats the case, start tomboy-ng now and it will spot the new extension and offer to enable it for you. All should be working. OpenSuse is the exception, see below.
+
+There is a reasonable GUI app to control extensions, search for 'extensions' under Gnome Activities. And some command line tools as well, see gnome-shell-extension-tool.  
+ 
 ### Debian Gnome
 
 Debian with any desktop other than the default Gnome does not have any problem displaying a System Tray Icon. But if you use Gnome, sorry, read on.
 
-**Debian 11** or Bullseye with **Gnome** has a serious issue, the version of tomboy-ng in the Bullseye Repository cannot find a necessary library (sadly, early in 2021 Debian renamed their appindicator library just before release !). So please consider upgrading tomboy-ng. https://github.com/tomboy-notes/tomboy-ng . Then follow the gnome-shell-extension-appindicator instruction below.
+**Debian 11** or Bullseye with **Gnome** has a serious issue, the version of tomboy-ng in the Bullseye Repository cannot find a necessary library (sadly, early in 2021 Debian renamed their appindicator library just before release !). So please consider upgrading tomboy-ng. https://github.com/tomboy-notes/tomboy-ng . Then follow the gnome-shell-extension-appindicator instruction above.
 
-**Debian 12** or Bookworm has tomboy-ng 0.36a, works fine if you just add gnome-shell-extension-appindicator and turn on Gnome Extensions. 
-
-In either 11 or 12, you need to manually install gnome-shell-extension-appindicator, with 12 you also have to enable Extensions.    
-
-`su -c "apt install gnome-shell-extension-appindicator" [enter]`
-
-`gsettings set org.gnome.shell disable-user-extensions false [enter]`
-
-The second line above only applies to Debian 12, Bookworm (I believe) and is because Debian now ships with extensions disabled. You can do the same thing from the GUI using the command "gnome-extensions-app" (which appears in the GUI with the name "extensions".)
-
-**Log out and back in again**. When you next start tomboy-ng, it will ask if you want the plugin enabled, answer yes, restart tomboy-ng.  Note, you can enable and disable the plugin with the gnome-extensions command and disable all extensions with the gnome-extensions-app command (but why would you ?).
+**Debian 12** or Bookworm has tomboy-ng 0.36a, works fine if you just add gnome-shell-extension-appindicator .
 
 ### Fedora Gnome
-This is know to work on Fedora Gnome 34 and 35. ToDo - test against newer Fedora's that probably have Gnome 43 or 44. Maybe sam problems as above.
-
-Install gnome-shell-extension-appindicator (that will also install libappindicator-gtk3), log out and back in, start tomboy-ng and answer 'yes' when asked about enabling the plugin. Install with this -
+Again install gnome-shell-extension-appindicator, log out and back in, start tomboy-ng and answer 'yes' when asked about enabling the plugin. Install with this -
 
    `su -c "dnf install gnome-shell-extension-appindicator"`
 
 Note - you **must** logout and back in after the above install before you restart tomboy-ng.
 
 ### Ubuntu Gnome
-Is becoming a problem again. Lets be clear, the other desktops on Ubuntu just work. 
+Is becoming a problem again. Lets be clear, the other desktops on Ubuntu just work. However, the introduction of Gnome 44 brought a new bug that affects the Ubuntu Repo versions of tomboy-ng. You need tomboy-ng 0,36c or later, if the appropriate repo does not have it, please consider the PPA or manually installing a newer tomboy-ng from here.
 
-Ubuntu Gnome has the gnome-shell-extension-appindicator installed and enabled and it uses libappindicator1 (or libayana in 21.10 and beyond) library. However, in U23.04, Luna, Gnome/Wayland has introduced a new bug that leaves the Systray Menu unusable again. 
+Alternatively, switch back to XOrg (logout, before entering password to log in again, click the gear symbol, lower right, and choose "Ubuntu on X11".
 
-**Ubuntu 23.04 Gnome** - has tomboy-ng Qt5 0.36b in its repository (taken from Debian without testing), will not work with Gnome-Shell 44. On Gnome it sometimes pops up the System Tray menu on the other side of the screen. Two choices, switch back to XOrg (logout, before entering password to log in again, click the gear symbol, lower right, and choose "Ubuntu on X11") or download and install the 'fixed' version 0.36c from here.
- 
+Ubuntu Gnome usually has the gnome-shell-extension-appindicator installed and enabled and it uses libappindicator1 (or libayana in 21.10 and beyond) library. However, in U23.04, Luna, Gnome/Wayland has introduced a new bug that leaves the Systray Menu unusable again. 
+
 **Ubuntu 21.10 Gnome** (way past time you upgraded) however does 'something' different, your menu from the TrayIcon pops up in apparently random places.  Getting the newest tomboy-ng (v0.34) from here will solves the problem. But the version in the Ubuntu repo can be made work if you run the following commands (but probably easier to use v0.34 from here or the PPA) -
 
   `echo  "LAZUSEAPPIND=YES" >>  ~/.profile`
@@ -67,18 +61,20 @@ The first line adds an env var your profile so that tomboy-ng knows to use the a
 
 ### Open Suse Gnome
 While earlier SUSE needed some care, Leap 15.4 just works "out of the box". 
+But sadely, with OpenSuse Leap 15.5, not only is the gnome-shell-extension-appindicator not installed by default, its not available in the official repos. Google it "opensuse gnome-shell-extension-appindicator" and you will find some "community editions", I tried the most popular,seemed to work find, your choice.
 
-But if your SUSE is a bit older, some notes - Firstly, the QT5 version is the one to use, the GTK2 tomboy-ng has (Wayland) problems. Next, you need to install the same Gnome plugin mentioned above but it does not exist (as far as I can determine) in the SUSE repository. So, you need to install it via your browser from the [Gnome Extensions Web Site](https://extensions.gnome.org/). When you land, the first time, on that page, you see it tells you you need to install things, firstly, a plugin into your Browser (just a couple of clicks) and, fortunately, the other component, is already installed.
+Some notes - Firstly, the QT5 version is the one to use, the GTK2 tomboy-ng has (Wayland) problems. Next, you need to install the same Gnome plugin mentioned above but it does not exist (as far as I can determine) in the SUSE repository. So, you need to install it via your browser from the [Gnome Extensions Web Site](https://extensions.gnome.org/). When you land, the first time, on that page, you see it tells you you need to install things, firstly, a plugin into your Browser (just a couple of clicks) and, fortunately, the other component, is already installed.
 
 Once the Extensions page is working, you need to find "AppIndicator and KStatusNotifierItem Support", usually appears on the first page. There is a nice On/Off switch top right.
 
 ## Other Desktops
-Occasionally, we see desktops other than Gnome have SysTray problems, almost always resolved by adding in something typically called "Notification Area" to one of your panels.
 
-Debian Bullseye other than Gnome desktops (Mate, XFCe etc) all work well but you might need to add a plugin to the Desktop panel such as "Notification Area", right click the panel and choose "Add to Panel". Most distributions install that plugin by default but recent Bullseye release candidates seem to miss it.
+Generally, tomboy-ng is tested and know to work 'out of the box' with Mate, Cinnamon, budgie, Xfce, LXQt and so on.
+ 
+But occasionally, we do see desktops other than Gnome have SysTray problems, almost always resolved by adding in something typically called "Notification Area" to one of your panels. Maybe right click a panel and choose "Add to Panel". Most distributions install that plugin by default.
 
 ### tomboy-ng without a System Tray
-If you use a system that does not allow you to have a System Tray, or you prefer not to follow the suggestions above, its possible to use tomboy-ng without a System Tray. Probably only necessary for Gnome Desktop users.
+If you use a system that does not allow you to have a System Tray, or you prefer not to follow the suggestions above, its possible to use tomboy-ng without a System Tray. Probably only necessary for Gnome Desktop users. Sounds complicated but is not really and is very easy to use.
 
 The app is designed to ensure only one instance is running so, if you start a second instance, it will tell the first instance to popup the Search Window, even if the instance is hidden or in another workspace. So, people who use a dock for example, can add tomboy-ng to that dock and use that icon in the dock to call up the possibly hidden instance of tomboy-ng. To add an app to the dock you typically start the app, when its running (and visible) you will see its icon in the dock (maybe click Activities to show the dock), right click it and choose "add to favorites", "add to dock", "pin to dash" or, something similar. Now, a click on that dock icon will either start tomboy-ng or bring its Search Window to the fore.
 
