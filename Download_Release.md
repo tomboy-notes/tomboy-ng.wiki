@@ -202,7 +202,7 @@ sudo pacman -U ./tomboy-ng-0.35-1-x86_64.pkg.tar.zst
 
 **OpenSuse**
 --------
-If you are using the Gnome Desktop, then use the  [Qt5 64bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.36c/tomboy-ngQt-0.36c-1.x86_64.rpm) version and look at https://github.com/tomboy-notes/tomboy-ng/wiki/System-Tray-on-Linux . Other Desktops should be OK with [GTK2 32bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.36c/tomboy-ng-0.36c-1.x86.rpm) or [GTK2 64bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.36c/tomboy-ng-0.36c-1.x86_64.rpm). Almost all the necessary libraries seem to be pre installed in either case.
+If you are using the Gnome Desktop, then look at https://github.com/tomboy-notes/tomboy-ng/wiki/System-Tray-on-Linux. All Desktops should be OK with [GTK2 32bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.36c/tomboy-ng-0.36c-1.x86.rpm) or [GTK2 64bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.36c/tomboy-ng-0.36c-1.x86_64.rpm). Almost all the necessary libraries seem to be pre installed in either case.
 
 
 
