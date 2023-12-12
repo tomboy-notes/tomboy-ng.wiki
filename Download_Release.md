@@ -152,7 +152,7 @@ The LMDE, at time of writing is Debian 11 and should all work fine.
 
 **Fedora**
 --------
-Tested on Fedora 36. Generally, on Fedora the [GTK2 32bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.36c/tomboy-ng-0.36c-2.x86.rpm) or [GTK2 64bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.36c/tomboy-ng-0.36c-2.x86_64.rpm) version is recommended. To install, please click on appropriate link, download and save, then use the yum command, eg -
+Tested on Fedora 36. Generally, on Fedora the [GTK2 32bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.36c/tomboy-ng-0.36c-1.x86.rpm) or [GTK2 64bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.36c/tomboy-ng-0.36c-1.x86_64.rpm) version is recommended. To install, please click on appropriate link, download and save, then use the yum command, eg -
 
 
 
@@ -202,7 +202,7 @@ sudo pacman -U ./tomboy-ng-0.35-1-x86_64.pkg.tar.zst
 
 **OpenSuse**
 --------
-If you are using the Gnome Desktop, then use the  [Qt5 64bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.36c/tomboy-ngQt-0.36c-2.x86_64.rpm) version and look at https://github.com/tomboy-notes/tomboy-ng/wiki/System-Tray-on-Linux . Other Desktops should be OK with [GTK2 32bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.36c/tomboy-ng-0.36c-2.x86.rpm) or [GTK2 64bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.36c/tomboy-ng-0.36c-2.x86_64.rpm). Almost all the necessary libraries seem to be pre installed in either case.
+If you are using the Gnome Desktop, then use the  [Qt5 64bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.36c/tomboy-ngQt-0.36c-1.x86_64.rpm) version and look at https://github.com/tomboy-notes/tomboy-ng/wiki/System-Tray-on-Linux . Other Desktops should be OK with [GTK2 32bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.36c/tomboy-ng-0.36c-1.x86.rpm) or [GTK2 64bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.36c/tomboy-ng-0.36c-1.x86_64.rpm). Almost all the necessary libraries seem to be pre installed in either case.
 
 
 
