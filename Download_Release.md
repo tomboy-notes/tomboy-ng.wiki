@@ -5,7 +5,7 @@ tomboy-ng v0.36c Release Page
 
 <sub>Don't edit this file, its generated from Releases.note in doc dir, converted to md and processed by releasepage tool.</sub>
 
-There are some **beta releases**, pretty stable, ready for interested testers at https://github.com/tomboy-notes/tomboy-ng/releases/tag/v0.36g
+There are some **beta releases**, stable, just about ready for release at https://github.com/tomboy-notes/tomboy-ng/releases/tag/v0.36i
 
 **WARNING:** if you used File Sync, previous to v0.34, you must go into Settings->Sync>FileSync and tick the Enable box. Its a new setting and I cannot tell if you have it unticked because its new or because you want it unticked !
 
