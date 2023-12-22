@@ -21,15 +21,13 @@ There is some advice about DIY debugging further down this document.
 ========
 
 
-   * On some  Macs, when using the in note Find tool, a 'shadow highlight' can appear superimposed over the button bar. It does no harm, disappears when you move the mouse over the button but is unsightly. Its a know upstream problem, https://forum.lazarus.freepascal.org/index.php/topic,53055.0.html .
+   * On some  older Macs, when using the in note Find tool, a 'shadow highlight' can appear superimposed over the button bar. It does no harm, disappears when you move the mouse over the button but is unsightly. Its a know upstream problem, https://forum.lazarus.freepascal.org/index.php/topic,53055.0.html .
 
    * Do not set your notes directory to be on a network share.  Please keep your notes on a local disk and use the sync facility to share them with other machines (or even the same multiboot machine).
 
-   * On at least Debian Bookworm KDE (using Wayland) tomboy-ng will fail unless its passed an environment variable to force use of xcb, see below.
+   * On at least Debian Bookworm KDE (using Wayland) tomboy-n will fail unless its passed an enviournment variable to force use of xcb, see below. Because of Wayland, all KDE users must use the Right Click on the Tray Icon.
 
-   * Qt versions do not always pick up System Colours, you might need to give the app a hint what colour theme to use, see below.
-
-   * For both Qt5 and Qt6, releases 0.36e and later require newer versions of the libqt5pas or libqt6pas libraries. This will be the case until Lazarus 3.0 is formally released and the distros catch up so don't hold your breath. I maintain installable current versions of these libraries here - https://github.com/davidbannon/libqt5pas/releases and https://github.com/davidbannon/libqt6pas/releases 
+   * Qt versions do not always pick up System Colours, you need to give the app a hint what colour theme to use, see below.
 
 
 
@@ -47,28 +45,29 @@ There is some advice about DIY debugging further down this document.
 --------
 Can be a problem on some Linux Desktops. Generally, I don't suggest Qt5 version of tomboy-ng with systems that use Qt5 earlier than 5.15. So, using Ubuntu 20.04 (Qt5 is 5.12) is a risk factor. Setting your Qt theme to 'gtk3' on those early Qt5 systems is asking for trouble. I have not tested on systems with Qt5 between 5.12 and 5.15 so your mileage may vary. By time you get to Qt5 5.15, it all just works !
 
-With Qt6, earlier systems will not have Qt6 (and its a serious job installing from scratch) and you must be using a Linux with glibc 2.34 or later. 
 
 
 **Qt5 and Wayland**
 --------
-On some (but not all) Wayland using Desktops, there are still a number of Qt5 problems. This is particularly the case **Debian KDE Bookworm and Trixie (Testing)**. The solution is to force the app to use xcb instead of direct to Wayland. Set an environment variable, QT_QPA_PLATFORM=xcb and it all works perfectly. Test this from the command line like this
+On some (but not all) Wayland using Desktops, there are still a few Qt5 problems. This is particularly the case **Debian KDE Bookworm**. The solution is to force the app to use xcb instead of direct to Wayland. Set an environment variable, QT_PLATFORM=xcb and it all works perfectly. Test this from the command line like this
 
 
 
-$> QT_QPA_PLATFORM=xcb tomboy-ng [enter]
+$> QT_PLATFORM=xcb tomboy-ng [enter]
 
 
 
-And if you like the result, set it permanently using one of the models described below.  
+And if you like the result, set it permently using one of the models described below.
 
-Bookworm and Trixie using KDE Plasma also have problems with a left click on the Tray Icon popping up a menu in apparently random locations. The solution is to use the Right Click. To make that easier, tomboy-ng 0.36f and later do not pop up a menu at all.
+
+
+If you launch tomboy-ng from the console on a Wayland using system, you see a number of harmless messages coming from the Qt libraries. Just ignore them.
 
 
 
 **Dark Theme**
 --------
-Generally, the QT5 apps do not pick up the Dark Theme from the operating system. You can pass the executable a --dark-theme switch but the results are not great. A much better approach is to use Qt5's theme setting capability, using **QT_QPA_PLATFORMTHEME** env var. Some operating systems set this for you, other require you to do it. The easiest approach (on most Linux systems) is set it to your existing gtk2 or gtk3 theme, you will need to install the **qt5-style-plugins** package using your normal package manager, then, start tomboy-ng with the environment variable set to either 'gtk2' or 'gtk3'. Small section below on setting the variable.
+Generally, the QT5 apps do not pick up the Dark Theme from the operating system. You can pass the executable a --dark-theme switch but the results are not great. A much better approach is to use Qt5's theme setting capability, using **QT_QPA_PLATFORMTHEME** env var. Some operating systems set this for you, other require you to do it. The easist approach (on most Linux systems) is set it to your existing gtk2 or gtk3 theme, you will need to install the **qt5-style-plugins** package using your normal package manager, then, start tomboy-ng with the enviournment variable set to either 'gtk2' or 'gtk3'. Small section below on setting the variable.
 
 
 
@@ -84,11 +83,11 @@ $>   QT_QPA_PLATFORMTHEME=qt5ct tomboy-ng [enter]
 
 
 
-$>   QT_QPA_PLATFORM=xcb  QT_QPA_PLATFORMTHEME=qt5ct  tomboy-ng [enter]
+$>   QT_PLATFORM=xcb  QT_QPA_PLATFORMTHEME=qt5ct  tomboy-ng [enter]
 
 
 
-**Setting that Environment Variable**
+**Setting that Enviournment Variable**
 --------
 So far, we have identified two env vars we may want to set for your Qt5 app. You can set both or one or the other. And there are several ways to do so. You can mix these modes too, setting the colours in .xsessionrc so all apps look the same but setting PLATFORM to xcb only for tomboy-ng.
 
@@ -127,6 +126,25 @@ That example shows setting both vars, you can, of course, just set one or the ot
 
 
 
+**Using a script**
+
+Create a 'bin' directory in your home directory (if its not already there) and put a script like this in there -
+
+
+
+    #!/usr/bin/bash
+    QT_QPA_PLATFORM=xcb /usr/bin/tomboy-ng %f
+
+
+Debian nicely adds ~/bin to your PATH (on next login) and the menu system will find the script before it finds the tomboy-ng binary. However, if you have tomboy-ng set to autostart, that happens before the OS fixes up you PATH and autostart will directly try to start the real binary. Solution, edit $HOME/.config/autostart/tomboy-ng.desktop to set an absolute path to the script, the Exec line like this -
+
+
+
+    Exec=/home/YOURNAME/bin/tomboy-ng %f
+Assuming your user name is not "YOURNAME", you should substitute your real user name there.
+
+
+
 
 
 **Cancelled Bullets**
@@ -145,7 +163,7 @@ It also possible to pass a --dark-theme switch to the application on the command
 
 
 
-**QT5 versions and Gnome Desktops**
+**QT5 (or Qt6) versions and Gnome Desktops**
 --------
 It appears that even Qt5 apps can now use XWayland so much of this is unnecessary, leave it here for now, just in case.
 
@@ -161,17 +179,15 @@ You can do so (if you have qtwayland5 installed) but it seems to make little or 
 
 
 
+**System Tray Issues**
+--------
+Please see https://github.com/tomboy-notes/tomboy-ng/wiki/System-Tray-on-Linux - generally only a problem for people using the Gnome Desktop
+
+
+
 **Calc separator**
 --------
 In the calculator, many countries use the comma instead of a period as a decimal separator. Quite difficult to fix, my apologies to people from locales where this is an issue. https://forum.lazarus.freepascal.org/index.php/topic,56305.msg418384.html#msg418384
-
-
-
-**System Tray Issues**
---------
-Please see https://github.com/tomboy-notes/tomboy-ng/wiki/System-Tray-on-Linux - generally only a problem for people using the Gnome Desktop.
-
-
 
 
 
@@ -185,11 +201,11 @@ These are things I have no immediate plans to fix, but they might be addressed s
 
    * Restoring cursor position on note load.
 
-   * Dark theme is less than perfect on Windows and unknown on Mac.  Windows will not let us set a dark background to buttons, must look at owner draw modes.
+   * Dark theme is less than perfect on Windows and unknown on Mac.  Windows will not let us set a dark background to button.
 
    * Lines starting with an '*' should be auto converted to a Bullet.
 
-   * Tabs do not work.
+   * Tabs do not work and probably never will.
 
    * Revise controls, at present modelled on Tomboy, we can improve.
 
@@ -240,6 +256,8 @@ If tomboy-ng crashes or does something unexpected, there are a number of command
       * `--import-note=PATH_to_NOTE    Import file into Note Repo  also -n`
 
       * `--title-fname                 Use Filename as title for import txt & md`
+
+   * `--useappind=[yes|no]           Ctrl use of AppInd (ie TrayIcon) on Linux`
 
 
 
