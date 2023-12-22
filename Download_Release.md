@@ -133,7 +133,7 @@ Firstly, consider using the PPA (above). Otherwise, generally, all versions work
 
    * 20.04  the GTK2 [64bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.37/tomboy-ng_0.37-0_amd64.deb) version which needs only a couple of extra things and is probably a better choice than the Qt5  [64bit QT](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.37/tomboy-ng_0.37-0_amd64Q5t.deb) version which needs the Qt5 libraries
 
-   * 22.04 and beyond, I suggest the the Qt5 [64bit QT](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.37/tomboy-ng_0.37-0_amd64Q5t.deb) version or Qt6 [64bit QT](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.37/tomboy-ng_0.37-0_amd64Qt6.deb) version. The GTK2 [64bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.37/tomboy-ng_0.37-0_amd64.deb) version is probably OK too as long as you are not useing Gnome.
+   * 22.04 and beyond, I suggest the the Qt5 [64bit QT](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.37/tomboy-ng_0.37-0_amd64Q5t.deb) version or Qt6 [64bit QT](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.37/tomboy-ng_0.37-0_amd64Qt6.deb) version. The GTK2 [64bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.37/tomboy-ng_0.37-0_amd64.deb) version is probably OK too as long as you are not using Gnome.
 
    * If using Qt5 or Qt6, see the "Linux Qt5 and Qt6 Libraries" section above.
 
@@ -222,7 +222,7 @@ sudo pacman -U ./tomboy-ng-0.36c-1-x86_64.pkg.tar.zst
 
 **OpenSuse**
 --------
-Generally use the  [Qt5 64bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.37/tomboy-ngQt5-0.37-1.x86_64.rpm) version or  [Qt5 64bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.37/tomboy-ngQt6-0.37-1.x86_64.rpm) and look at https://github.com/tomboy-notes/tomboy-ng/wiki/System-Tray-on-Linux if you are using Gnome . Other Desktops should be OK with [GTK2 32bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.37/tomboy-ng-0.37-1.i686.rpm) or [GTK2 64bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.37/tomboy-ng-0.37-1.x86_64.rpm). Almost all the necessary libraries seem to be pre installed in either case. If using Qt5 or Qt6, see the "Linux Qt5 and Qt6 Libraries" section above.
+Generally use the  [Qt5 64bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.37/tomboy-ngQt5-0.37-1.x86_64.rpm) version or  [Qt6 64bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.37/tomboy-ngQt6-0.37-1.x86_64.rpm) and look at https://github.com/tomboy-notes/tomboy-ng/wiki/System-Tray-on-Linux if you are using Gnome . Other Desktops should be OK with [GTK2 32bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.37/tomboy-ng-0.37-1.i686.rpm) or [GTK2 64bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.37/tomboy-ng-0.37-1.x86_64.rpm). Almost all the necessary libraries seem to be pre installed in either case. If using Qt5 or Qt6, see the "Linux Qt5 and Qt6 Libraries" section above.
 
 
 
