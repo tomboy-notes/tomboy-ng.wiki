@@ -29,29 +29,31 @@ Downloads and information for specific platforms further down the page.
 
 **Release Notes**
 ========
-   * 'c' bugfix for Gnome Desktop in Ubuntu 23.04 with Gnome 44.0, System Tray Menu not working.
 
-   * 'c' bugfix when Qt5 user asks to use an unconfigured qt5ct.
 
-   * 'b' Faster loading of large notes.
+* Qt5 and Qt6 now use native dialogs. But must use new libqt5pas or libqt6pas libraries.
 
-   * 'b' better use of colours, especially for dark themes when using qt5.
+* Auto Sync now runs in background thread.
 
-   * New Feature - export as PDF.
+* User Selectable Auto Sync Timing.
 
-   * New Feature - insert a symbol or accented character.
+* New Note Directory Selector.
 
-   * General improvements when using dark theme, especially for Qt5, see man page.
+* Can copy a note in plain text.
 
-   * Bug fix in column mode of calculator.
+* Extra Build modes, Qt5_32bit, Qt6 rpm, Mac Universal, x86_64 & arm64 (ie Apple Silicon)
 
-   * Warn user about setting non mono font when mono expected.
+* Bug Fixes : Spelling error in Bullet Menu; Undo bug; drop Shift-Enter key press; revised name for 32bit RPMs
 
-   * All Tomdroid functionality removed.
 
-   * A fix for SWYT not finding some text in a brand new note.
 
-   * Can set colour of a link, more suitable default.
+**Qt5 and Qt6 users MUST install a new libqt5pas1 or libqt6pas6 libraries, your distro version is almost certainly not suitable any more. Get the new libraries from the links below and install them before or at the same time as you install tomboy-ng**
+
+
+
+https://github.com/davidbannon/libqt5pas/releases
+
+https://github.com/davidbannon/libqt6pas/releases
 
 
 
@@ -281,6 +283,8 @@ If your Operating System is a 64bit download [gtk2 64bit](https://github.com/tom
 
 
 I have not made Raspberry Pi rpms, seems few users.
+
+
 
 
 
