@@ -1,7 +1,7 @@
 tomboy-ng v0.37 Release Page
 ===========
 
-
+**Feeling brave ?  Try https://github.com/tomboy-notes/tomboy-ng/releases/tag/v0.38a Test Release**
 
 <sub>Don't edit this file, its generated from Releases.note in doc dir, converted to md and processed by releasepage tool.</sub>
 
