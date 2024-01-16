@@ -15,11 +15,11 @@ If you can see a **small, yellow icon**, possibly upper right of your screen, yo
 * [tomboy-ng without a System Tray](https://github.com/tomboy-notes/tomboy-ng/wiki/System-Tray-on-Linux#tomboy-ng-without-a-System-Tray)
 * [Still having problems ?](https://github.com/tomboy-notes/tomboy-ng/wiki/System-Tray-on-Linux#Still-having-problems-)
 
-## Gnome Desktops
+## Gnome Desktops need gnome-shell-extension-appindicator
 
 Firstly, Gnome Desktops using Wayland **can** display the SysTray Icon, they just need the Gnome plugin, gnome-shell-extension-appindicator, installed and enabled and in the case of GTK2 version, the appropriate libappindicator library (either libappindicator3-1 or libayatana-appindicator3-1 will work but versions of tomboy-ng earlier than 0.32g won't know to look for the libayatana one).
 
-As to why the Gnome Developers make System Tray so hard, I don't know!  I cannot declare that tomboy-ng depends on these additional packages because they are quite unnecessary in non-gnome desktops and there they pull in a lot of other dependencies. So, if you use a Gnome Desktop  you may need to do some manual installs.
+As to why the Gnome Developers make System Tray so hard, I don't know!  I cannot declare that tomboy-ng depends on these additional packages because they are quite unnecessary in non-gnome desktops and there they would pull in a lot of other dependencies. So, if you use a Gnome Desktop  you may need to do some manual installs.
 
     `su -c "apt install gnome-shell-extension-appindicator" [enter]
 
@@ -29,18 +29,18 @@ There is a reasonable GUI app to control extensions, search for 'extensions' und
  
 ### Debian Gnome
 
-Debian with any desktop other than the default Gnome does not have any problem displaying a System Tray Icon. But if you use Gnome, sorry, read on.
+Debian with any desktop other than the default Gnome does not have any problem displaying a System Tray Icon. But if you use Gnome, sorry, read on. If you use Debian 11 or 12 you may be well advised to install the newer version from here. 
 
 **Debian 11** or Bullseye with **Gnome** has a serious issue, the version of tomboy-ng in the Bullseye Repository cannot find a necessary library (sadly, early in 2021 Debian renamed their appindicator library just before release !). So please consider upgrading tomboy-ng. https://github.com/tomboy-notes/tomboy-ng . Then follow the gnome-shell-extension-appindicator instruction above.
 
-**Debian 12** or Bookworm has tomboy-ng 0.36a, works fine if you just add gnome-shell-extension-appindicator .
+**Debian 12** or Bookworm and Debian 13 or Trixie work fine if you just add gnome-shell-extension-appindicator as detailed above. 
 
 ### Fedora Gnome
-Again install gnome-shell-extension-appindicator, log out and back in, start tomboy-ng and answer 'yes' when asked about enabling the plugin. Install with this -
+Again install gnome-shell-extension-appindicator, as detailed above. Install with this -
 
    `su -c "dnf install gnome-shell-extension-appindicator"`
 
-Note - you **must** logout and back in after the above install before you restart tomboy-ng.
+Note - you **must** logout and back in after the above install before you restart tomboy-ng. And you must restart tomboy-ng after it enables it for you.
 
 ### Ubuntu Gnome
 Is becoming a problem again. Lets be clear, the other desktops on Ubuntu just work. However, the introduction of Gnome 44 brought a new bug that affects the Ubuntu Repo versions of tomboy-ng. You need tomboy-ng 0,36c or later, if the appropriate repo does not have it, please consider the [PPA](https://launchpad.net/~d-bannon/+archive/ubuntu/ppa-tomboy-ng) or manually installing a newer tomboy-ng from here.
