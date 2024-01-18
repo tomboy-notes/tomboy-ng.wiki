@@ -25,9 +25,9 @@ There is some advice about DIY debugging further down this document.
 
    * Do not set your notes directory to be on a network share.  Please keep your notes on a local disk and use the sync facility to share them with other machines (or even the same multiboot machine).
 
-   * On at least Debian Bookworm KDE (using Wayland) tomboy-n will fail unless its passed an enviournment variable to force use of xcb, see below. Because of Wayland, all KDE users must use the Right Click on the Tray Icon.
-
    * Qt versions do not always pick up System Colours, you need to give the app a hint what colour theme to use, see below.
+
+   * Some Linux systems using Wayland to not bring an open note to the forground when another note's link to it is clicked.
 
 
 
@@ -37,37 +37,39 @@ There is some advice about DIY debugging further down this document.
 ========
 
 
-**QT5 versions**
+**QT5 and Qt6 versions**
 ========
 
 
-**Qt5 with earlier Qt5 libraries**
+**Qt5 and Qt6 libraries**
 --------
-Can be a problem on some Linux Desktops. Generally, I don't suggest Qt5 version of tomboy-ng with systems that use Qt5 earlier than 5.15. So, using Ubuntu 20.04 (Qt5 is 5.12) is a risk factor. Setting your Qt theme to 'gtk3' on those early Qt5 systems is asking for trouble. I have not tested on systems with Qt5 between 5.12 and 5.15 so your mileage may vary. By time you get to Qt5 5.15, it all just works !
+All FPC/Lazarus applications using Qt5 need to use libqt5pas library. A new version of that library was released in late 2023 and it has substantial improvements and is, therefore used with this release of tomboy-ng. Your distribution of Linux will probably not have a suitably up to date library yet. So, you MUST manually install the library yourself from -
+
+
+
+https://github.com/davidbannon/libqt5pas/releases
+
+https://github.com/davidbannon/libqt6pas/releases
+
+
+
+Establishing colours can be a problem on some Linux Desktops. If you are lucky, your desktop will already have suitable setting for all Qt apps in place, if not, you may need to do it yourself using the QT_QPA_PLATFORMTHEME Enviournment variable. See the Dark Theme heading below.
 
 
 
 **Qt5 and Wayland**
 --------
-On some (but not all) Wayland using Desktops, there are still a few Qt5 problems. This is particularly the case **Debian KDE Bookworm**. The solution is to force the app to use xcb instead of direct to Wayland. Set an environment variable, QT_PLATFORM=xcb and it all works perfectly. Test this from the command line like this
-
-
-
-$> QT_PLATFORM=xcb tomboy-ng [enter]
-
-
-
-And if you like the result, set it permently using one of the models described below.
-
-
-
 If you launch tomboy-ng from the console on a Wayland using system, you see a number of harmless messages coming from the Qt libraries. Just ignore them.
+
+
+
+Setting an Enviournment variable, QT_QPA_PLATFORM=xcb will tell a Qt app to try and use libxcb instead of Wayland, in many ways, that might be a good idea.
 
 
 
 **Dark Theme**
 --------
-Generally, the QT5 apps do not pick up the Dark Theme from the operating system. You can pass the executable a --dark-theme switch but the results are not great. A much better approach is to use Qt5's theme setting capability, using **QT_QPA_PLATFORMTHEME** env var. Some operating systems set this for you, other require you to do it. The easist approach (on most Linux systems) is set it to your existing gtk2 or gtk3 theme, you will need to install the **qt5-style-plugins** package using your normal package manager, then, start tomboy-ng with the enviournment variable set to either 'gtk2' or 'gtk3'. Small section below on setting the variable.
+Sometimes, QT5 apps do not pick up the Dark Theme from the operating system. You can pass the executable a --dark-theme switch but the results are not great. A much better approach is to use Qt5's theme setting capability, using **QT_QPA_PLATFORMTHEME** env var. Some operating systems set this for you, other require you to do it. The easiest approach (on most Linux systems) is set it to your existing gtk2 or gtk3 theme, you will need to install the **qt5-style-plugins** package using your normal package manager, then, start tomboy-ng with the Enviournment variable set to either 'gtk2' or 'gtk3'. Small section below on setting the variable.
 
 
 
@@ -119,7 +121,7 @@ You need to make it look like this (eg) -
 
 
 
-    Exec=QT_PLATFORM=xcb QT_PLATFORMTHEME='gtk2'  tomboy-ng  %f
+    Exec=env QT_PLATFORM=xcb QT_PLATFORMTHEME='gtk2'  tomboy-ng  %f
 
 
 That example shows setting both vars, you can, of course, just set one or the other.
@@ -163,20 +165,6 @@ It also possible to pass a --dark-theme switch to the application on the command
 
 
 
-**QT5 (or Qt6) versions and Gnome Desktops**
---------
-It appears that even Qt5 apps can now use XWayland so much of this is unnecessary, leave it here for now, just in case.
-
-Almost all Gnome Desktops now use the Wayland Display Manager instead of X (or XCB). QT5 has a plugin that will manage the connection between a QT5 app and Wayland, typically called qtwayland5, you may find it already installed or need to manually install it yourself.  If you run a QT5 app, such as the QT5 version of tomboy-ng, you may see a warning to the effect that its ignoring the request to run under Wayland, if you want it to run under Wayland, do something like -
-
-
-
-QT_QPA_PLATFORM=wayland  tomboy-ng [enter]
-
-
-
-You can do so (if you have qtwayland5 installed) but it seems to make little or no difference and does trigger a couple of warning messages from the QT libraries. So, honestly, don't worry about it.
-
 
 
 **System Tray Issues**
@@ -197,10 +185,6 @@ These are things I have no immediate plans to fix, but they might be addressed s
 
    * On Linux GTK2 based versions, using the Compose Key approach to entering accented characters results in a bad character also being inserted. This is a known, upstream issue,  https://bugs.freepascal.org/view.php?id=38454 . Qt5 versions do not have this problem.
 
-   * Stop house keeping from moving viewport.
-
-   * Restoring cursor position on note load.
-
    * Dark theme is less than perfect on Windows and unknown on Mac.  Windows will not let us set a dark background to button.
 
    * Lines starting with an '*' should be auto converted to a Bullet.
@@ -212,6 +196,40 @@ These are things I have no immediate plans to fix, but they might be addressed s
 
 
 
+
+**Legacy Fixes**
+========
+**Notes, kept in case needed but generally do not apply anymore.**
+
+
+
+**Qt and KDE Desktop Issues**
+--------
+On some (but not all) Wayland using Desktops, there are still a few Qt5 problems. This is particularly the case **Debian KDE Bookworm**. The solution is to force the app to use xcb instead of direct to Wayland. Set an environment variable, QT_PLATFORM=xcb and it all works perfectly. Test this from the command line like this
+
+
+
+$> QT_PLATFORM=xcb tomboy-ng [enter]
+
+
+
+And if you like the result, set it permanently, see Setting that Environment Variable
+
+
+
+**QT5 (or Qt6) versions and Gnome Desktops**
+--------
+It appears that even Qt5 apps can now use XWayland so much of this is unnecessary, leave it here for now, just in case.
+
+Almost all Gnome Desktops now use the Wayland Display Manager instead of X (or XCB). QT5 has a plugin that will manage the connection between a QT5 app and Wayland, typically called qtwayland5, you may find it already installed or need to manually install it yourself.  If you run a QT5 app, such as the QT5 version of tomboy-ng, you may see a warning to the effect that its ignoring the request to run under Wayland, if you want it to run under Wayland, do something like -
+
+
+
+QT_QPA_PLATFORM=wayland  tomboy-ng [enter]
+
+
+
+You can do so (if you have qtwayland5 installed) but it seems to make little or no difference and does trigger a couple of warning messages from the QT libraries. So, honestly, don't worry about it.
 
 
 
@@ -263,7 +281,7 @@ If tomboy-ng crashes or does something unexpected, there are a number of command
 
 **Capturing to a file**
 
-Windows and Mac do not, for this purpose, have a console. But they too  can be told to capture this log info to a file using  another  command  line  switch or by setting an env variable that specifies a file name. Please ensure you have permission to write to the location specified. For example a linux user would  -
+Windows and Mac do not, for this purpose, have a console. But they too  can be told to capture this log info to a file using  another  command  line  switch or by setting an env variable that specifies a file name. Please ensure you have permission to write to the location specified. For example a Linux user would  -
 
 
 
