@@ -129,7 +129,7 @@ For GTK based distributions that use .deb packages (but cannot use the PPA), do 
 
 **Ubuntu**
 --------
-Ubuntu 22.04 has tomboy-ng v0.34 available in its repository but v0.39 is new and shiny. I hope 0.37 will be in Ubuntu 24.04
+Ubuntu 22.04 has tomboy-ng v0.34 available in its repository but v0.39 is new and shiny. I hope 0.39 will be in Ubuntu 24.04
 
 
 
@@ -137,9 +137,9 @@ Generally, all versions work fine but earlier distributions should use GTK2 and 
 
    * 16.04 and 18.04 (while out of date, we still test with tomboy-ng) Use GTK2 version [32bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.39/tomboy-ng_0.39-0_i386.deb) or [64bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.39/tomboy-ng_0.39-0_amd64.deb). Will not work with QT5.
 
-   * 20.04  the GTK2 [64bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.39/tomboy-ng_0.39-0_amd64.deb) version which needs only a couple of extra things and is probably a better choice than the Qt5  [64bit QT](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.39/tomboy-ng_0.39-0_amd64Q5t.deb) version which needs the Qt5 libraries
+   * 20.04  the GTK2 [64bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.39/tomboy-ng_0.39-0_amd64.deb) version which needs only a couple of extra things and is probably a better choice than the Qt5  [64bit QT](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.39/tomboy-ng_0.39-0_amd64Qt5.deb) version which needs the Qt5 libraries
 
-   * 22.04 and beyond, I suggest the the Qt5 [64bit QT](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.39/tomboy-ng_0.39-0_amd64Q5t.deb) version or Qt6 [64bit QT](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.39/tomboy-ng_0.39-0_amd64Qt6.deb) version. The GTK2 [64bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.39/tomboy-ng_0.39-0_amd64.deb) version is probably OK too as long as you are not using Gnome.
+   * 22.04 and beyond, I suggest the the Qt5 [64bit QT](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.39/tomboy-ng_0.39-0_amd64Qt5.deb) version or Qt6 [64bit QT](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.39/tomboy-ng_0.39-0_amd64Qt6.deb) version. The GTK2 [64bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.39/tomboy-ng_0.39-0_amd64.deb) version is probably OK too as long as you are not using Gnome.
 
    * If using **Qt5 or Qt6**, see the "Linux Qt5 and Qt6 Libraries" section above.
 
@@ -189,7 +189,7 @@ To install, please click on appropriate link, download and save, then use the yu
 
 **Debian**
 --------
-An older version of tomboy-ng, v0.32 is available in the Debian **Bullseye** repository and 0.36c in Bookworm. Sadly, changes were made to Bullseye after it was added to Debian, that version will have problems if you use a Gnome Desktop. Please see https://github.com/tomboy-notes/tomboy-ng/wiki/System-Tray-on-Linux . For other Desktops, you can install as you would for other repository applications but the version here is "bigger and better". Both Bullseye (11) and Bookworm (12) benefit from manually installing the latest release from here, I recommend the gtk2 type for simplicity.  [32bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.39/tomboy-ng_0.39-0_i386.deb) or [64bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.39/tomboy-ng_0.39-0_amd64.deb) .  Also available is the  Qt5 [64bit QT](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.39/tomboy-ng_0.39-0_amd64Q5t.deb) version or Qt6 [64bit QT](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.39/tomboy-ng_0.39-0_amd64Qt6.deb) type.
+An older version of tomboy-ng, v0.32 is available in the Debian **Bullseye** repository and 0.36c in Bookworm. Sadly, changes were made to Bullseye after it was added to Debian, that version will have problems if you use a Gnome Desktop. Please see https://github.com/tomboy-notes/tomboy-ng/wiki/System-Tray-on-Linux . For other Desktops, you can install as you would for other repository applications but the version here is "bigger and better". Both Bullseye (11) and Bookworm (12) benefit from manually installing the latest release from here, I recommend the gtk2 type for simplicity, debs : [32bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.39/tomboy-ng_0.39-0_i386.deb) or [64bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.39/tomboy-ng_0.39-0_amd64.deb) .  Also available is the  Qt5 [64bit QT](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.39/tomboy-ng_0.39-0_amd64Qt5.deb) version or Qt6 [64bit QT](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.39/tomboy-ng_0.39-0_amd64Qt6.deb) type.
 
 
 
