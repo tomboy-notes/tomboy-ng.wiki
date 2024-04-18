@@ -85,5 +85,36 @@ Hmm, starting tomboy-ng from the command line can sometime reveal extra clues ab
 
 Posting the output of that to the tomboy-ng issues list will probably help ...
 
+### Linux Desktop and Distribution Matrix
+The following table, updated in April, 2024 attempts to document the problems different systems might have. Most have a workaround. Many (most?) of these issues relate to your distribution's decision to use Wayland, perhaps before its quite ready ?
+
+* The widget set columns refer to that widget sets ability to follow the desktops color theme.
+* Reopen refers to a note window remembering where it was previously and opening in the same place.
+* The numbers refer to the numbered "work-arounds" listed below.
+ 
+|Platform         | gtk2| Qt5|Qt6| ReOpen | SysTray|
+|------------------|------|------|------|------|------|
+|Deb Book Gnome    |x     |1     |2     |3      |5 |
+|Deb Book Mate     |ok    |2     |2     |ok     |ok|
+|Deb Book KDE      |x     |ok    |ok    |ok     |6|
+|Fedora39 Gnome    |ok    |1     |2     |3      |?|
+|Fedora39 Xfce     |ok    |ok    |ok    |ok     |ok|
+|Mint 21.3 Cinn    |ok    |ok    |2     |ok     |ok|
+|PCLinuxOS KDE     |ok    |ok    |2     |ok     |ok|
+|U 24.04 Gnome     |ok    |1     |2     |3      |ok|
+|U 23.04 Xfce      |ok    |1     |ok    |ok     |ok|
+|U 22.04 Gnome     |ok    |4     |x     |ok     |ok|
+
+1. To follow theme, install qgnomeplatform-qt5 and set envar QT_QPA_PLATFORMTHEME=gnome.
+
+2. Does not follow theme but qt5ct or qt6ct will force 'a' dark theme.
+
+3. Normally, tomboy-ng remembers where you had a note open previously and displays it in the same place on reopen. However, this does not work using Wayland. So, set QT_QPA_PLATFORM=xcb or, better still, switch your desktop to use X11.
+
+4. Older Gnome systems using Wayland require you to install qt5-style-plugins (not qgnomeplatform-qt5) and QT_QPA_PLATFORMTHEME needs to be set to eg gtk2 (not gnome).
+
+5. Gnome opposes the use of System Tray, you must install and enable gnome-shell-extension-appindicator if you want to use it. 
+
+6. Qt5 app only. Some systems using Wayland on KDE  pop up the System Tray Menu in random places with a left click. So, for KDE, we force a right click to use the menu (--kde-leftclick to override). 
 
 
