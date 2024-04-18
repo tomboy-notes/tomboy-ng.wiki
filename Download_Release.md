@@ -5,7 +5,7 @@ tomboy-ng v0.39 Release Page
 
 <sub>Don't edit this file, its generated from Releases.note in doc dir, converted to md and processed by releasepage tool.</sub>
 
-**Note, for the brave, a beta release fixes a couple of bugs and offers a new File Link feature, see https://github.com/tomboy-notes/tomboy-ng/releases/tag/v0.39a**
+**Note, a reasonably mature beta release fixes a couple of bugs and offers a new File Link feature, see https://github.com/tomboy-notes/tomboy-ng/releases/tag/v0.39a (0.39c). This allows embedding links to other files (anything you OS knows how to open) so can point to image files, music directories etc.**
 
 **WARNING:** if you used File Sync, previous to v0.34 and have not upgraded since, you must go into Settings->Sync>FileSync and tick the Enable box. Its a new setting and I cannot tell if you have it unticked because its new or because you want it unticked !
 
