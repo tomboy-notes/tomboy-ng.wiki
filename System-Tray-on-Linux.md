@@ -93,17 +93,17 @@ The following table, updated in April, 2024 attempts to document the problems di
 * The numbers refer to the numbered "work-arounds" listed below.
  
 |Platform         | gtk2| Qt5|Qt6| ReOpen | SysTray|
-|------------------|------|------|------|------|------|
-|Deb Book Gnome    |x     |1     |2     |3      |5 |
-|Deb Book Mate     |ok    |2     |2     |ok     |ok|
-|Deb Book KDE      |x     |ok    |ok    |ok     |6|
-|Fedora39 Gnome    |ok    |1     |2     |3      |?|
-|Fedora39 Xfce     |ok    |ok    |ok    |ok     |ok|
+|------------------|:------:|:------:|:------:|:------:|:------:|
+|Debian Bookworm Gnome |x     |1     |2     |3      |5 |
+|Debian Bookworm Mate |ok    |2     |2     |ok     |ok|
+|Debian Bookworm KDE  |x     |ok    |ok    |ok     |6|
+|Fedora 39 Gnome      |ok    |1     |2     |3      |?|
+|Fedora 39 Xfce     |ok    |ok    |ok    |ok     |ok|
 |Mint 21.3 Cinn    |ok    |ok    |2     |ok     |ok|
 |PCLinuxOS KDE     |ok    |ok    |2     |ok     |ok|
-|U 24.04 Gnome     |ok    |1     |2     |3      |ok|
-|U 23.04 Xfce      |ok    |1     |ok    |ok     |ok|
-|U 22.04 Gnome     |ok    |4     |x     |ok     |ok|
+|Ubuntu 24.04 Gnome     |ok    |1     |2     |3      |ok|
+|Ubuntu 23.04 Xfce      |ok    |1     |ok    |ok     |ok|
+|Ubuntu 22.04 Gnome     |ok    |4     |x     |ok     |ok|
 
 1. To follow theme, install qgnomeplatform-qt5 and set envar QT_QPA_PLATFORMTHEME=gnome.
 
