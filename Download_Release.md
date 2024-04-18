@@ -7,6 +7,8 @@ tomboy-ng v0.39 Release Page
 
 **Note, a reasonably mature beta release fixes a couple of bugs and offers a new File Link feature, see https://github.com/tomboy-notes/tomboy-ng/releases/tag/v0.39a (0.39c). This allows embedding links to other files (anything you OS knows how to open) so can point to image files, music directories etc.**
 
+Further, if your OS uses openssl 3.0 then version 0.39 cannot work with it, please try the beta 0.39c if you are doing eg github sync.
+
 **WARNING:** if you used File Sync, previous to v0.34 and have not upgraded since, you must go into Settings->Sync>FileSync and tick the Enable box. Its a new setting and I cannot tell if you have it unticked because its new or because you want it unticked !
 
 
