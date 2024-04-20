@@ -1,7 +1,7 @@
 <underline>Github Sync</underline>
 ===========
 
-
+**Please note, current tomboy-ng is either unreliable or unuseable with openssl 3.0. This issue will be fixed in v0.40, there is a reasonably reliable beta here https://github.com/tomboy-notes/tomboy-ng/releases/tag/v0.39d**
 
 **Applies to v0.34 and beyond.** 
 
