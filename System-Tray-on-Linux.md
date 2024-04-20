@@ -94,10 +94,16 @@ The following table, updated in April, 2024 attempts to document the problems di
  
 |Platform         | gtk2| Qt5|Qt6| ReOpen | SysTray|
 |------------------|:------:|:------:|:------:|:------:|:------:|
+|Artix Enlightenment | ok | ? | ? | ok | x |
+|Arix Xfce | ok | ? | ? | ok | ok |
 |Debian Bookworm Gnome |x     |1     |2     |3      |5 |
 |Debian Bookworm Mate |ok    |2     |2     |ok     |ok|
 |Debian Bookworm KDE  |x     |ok    |ok    |ok     |6|
 |Fedora 39 Gnome      |ok    |1     |2     |3      |?|
+|Mageia 9 Enlightenment | ok | ok | ok | ok | ok |
+|MX Linux 21 Xfce | ok | ok | 2 | ok | ok |
+|MX Linux 23 KDE | ? | ? | ok | ok | ok |
+|MX Linux 23 Xfce | ok | ? | ? | ok | ok | 
 |Fedora 39 Xfce     |ok    |ok    |ok    |ok     |ok|
 |Mint 21.3 Cinn    |ok    |ok    |2     |ok     |ok|
 |PCLinuxOS KDE     |ok    |ok    |2     |ok     |ok|
@@ -117,4 +123,4 @@ The following table, updated in April, 2024 attempts to document the problems di
 
 6. Qt5 app only. Some systems using Wayland on KDE  pop up the System Tray Menu in random places with a left click. So, for KDE, we force a right click to use the menu (--kde-leftclick to override). 
 
-
+Thanks to Roy for some of the above testing.
