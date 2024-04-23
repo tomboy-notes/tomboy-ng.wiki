@@ -95,7 +95,7 @@ The following table, updated in April, 2024 attempts to document the problems di
 |Platform         | gtk2| Qt5|Qt6| ReOpen | SysTray|
 |------------------|:------:|:------:|:------:|:------:|:------:|
 |Artix Enlightenment | ok | ? | ? | ok | x |
-|Arix Xfce | ok | ? | ? | ok | ok |
+|Artix Xfce | ok | ? | ? | ok | ok |
 |Debian Bookworm Gnome |x     |1     |2     |3      |5 |
 |Debian Bookworm Mate |ok    |2     |2     |ok     |ok|
 |Debian Bookworm KDE  |x     |ok    |ok    |ok     |6|
