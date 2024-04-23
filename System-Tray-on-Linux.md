@@ -100,7 +100,8 @@ The following table, updated in April, 2024 attempts to document the problems di
 |Debian Bookworm Mate |ok    |2     |2     |ok     |ok|
 |Debian Bookworm KDE  |x     |ok    |ok    |ok     |6|
 |Fedora 39 Gnome      |ok    |1     |2     |3      |?|
-|Mageia 9 Enlightenment | ok | ok | ok | ok | ok |
+|Mageia 9 KDE |ok |ok | ok |ok |
+|Mageia 9 Enlightenment | ok | ok | ok | ok | 7 |
 |MX Linux 21 Xfce | ok | ok | 2 | ok | ok |
 |MX Linux 23 KDE | ? | ? | ok | ok | ok |
 |MX Linux 23 Xfce | ok | ? | ? | ok | ok | 
@@ -122,5 +123,7 @@ The following table, updated in April, 2024 attempts to document the problems di
 5. Gnome opposes the use of System Tray, you must install and enable gnome-shell-extension-appindicator if you want to use it. 
 
 6. Qt5 app only. Some systems using Wayland on KDE  pop up the System Tray Menu in random places with a left click. So, for KDE, we force a right click to use the menu (--kde-leftclick to override). 
+
+7. With systray module enabled and added to a shelf. Note tray icon is red, not yellow ??
 
 Thanks to Roy for some of the above testing.
