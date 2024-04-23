@@ -100,6 +100,7 @@ The following table, updated in April, 2024 attempts to document the problems di
 |Debian Bookworm Mate |ok    |2     |2     |ok     |ok|
 |Debian Bookworm KDE  |x     |ok    |ok    |ok     |6|
 |Fedora 39 Gnome      |ok    |1     |2     |3      |?|
+|Fedora 40 beta Gnome |x |1 |2 |3 |5 |
 |Mageia 9 KDE |ok |ok | ok |ok |ok |
 |Mageia 9 Enlightenment | ok | 2 | 2 | ok | 7 |
 |MX Linux 21 Xfce | ok | ok | 2 | ok | ok |
@@ -125,5 +126,7 @@ The following table, updated in April, 2024 attempts to document the problems di
 6. Qt5 app only. Some systems using Wayland on KDE  pop up the System Tray Menu in random places with a left click. So, for KDE, we force a right click to use the menu (--kde-leftclick to override). 
 
 7. With systray module enabled and added to a shelf. Note tray icon is red, not yellow ??
+
+Note that both Debian Bookworm Gnome and Fedora 40 Beta Gnome did not get one 'ok' between them. 
 
 Thanks to Roy for some of the above testing.
