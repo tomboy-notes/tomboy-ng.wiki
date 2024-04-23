@@ -100,7 +100,7 @@ The following table, updated in April, 2024 attempts to document the problems di
 |Debian Bookworm Mate |ok    |2     |2     |ok     |ok|
 |Debian Bookworm KDE  |x     |ok    |ok    |ok     |6|
 |Fedora 39 Gnome      |ok    |1     |2     |3      |?|
-|Mageia 9 KDE |ok |ok | ok |ok |
+|Mageia 9 KDE |ok |ok | ok |ok |ok |
 |Mageia 9 Enlightenment | ok | ok | ok | ok | 7 |
 |MX Linux 21 Xfce | ok | ok | 2 | ok | ok |
 |MX Linux 23 KDE | ? | ? | ok | ok | ok |
