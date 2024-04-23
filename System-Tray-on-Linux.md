@@ -111,7 +111,7 @@ The following table, updated in April, 2024 attempts to document the problems di
 |Ubuntu 24.04 Gnome     |ok    |1     |2     |3      |ok|
 |Ubuntu 23.04 Xfce      |ok    |1     |ok    |ok     |ok|
 |Ubuntu 22.04 Gnome     |ok    |4     |x     |ok     |ok|
-
+|**Platform**         | **gtk2**| **Qt5**|**Qt6**| **ReOpen** | **SysTray**|
 1. To follow theme, install qgnomeplatform-qt5 and set envar QT_QPA_PLATFORMTHEME=gnome.
 
 2. Does not follow theme but qt5ct or qt6ct will force 'a' dark theme.
