@@ -127,6 +127,7 @@ The following table, updated in April, 2024 attempts to document the problems di
 
 7. With systray module enabled and added to a shelf. Note tray icon is red, not yellow ??
 
-Note that both Debian Bookworm Gnome and Fedora 40 Beta Gnome did not get one 'ok' between them. 
+[!NOTE] 
+Both Debian Bookworm Gnome and Fedora 40 Beta Gnome did not get one 'ok' between them. 
 
 Thanks to Roy for some of the above testing.
