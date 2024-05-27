@@ -5,7 +5,7 @@ tomboy-ng v0.39 Release Page
 
 <sub>Don't edit this file, its generated from Releases.note in doc dir, converted to md and processed by releasepage tool.</sub>
 
-**Note, a reasonably mature beta release fixes a couple of bugs and offers a new File Link feature, see https://github.com/tomboy-notes/tomboy-ng/releases/tag/v0.39d . This allows embedding links to other files (anything you OS knows how to open) so can point to image files, music directories etc.**
+**Note, a reasonably mature beta release fixes a couple of bugs and offers a new File Link feature, see https://github.com/tomboy-notes/tomboy-ng/releases/tag/v0.39e . This allows embedding links to other files (anything you OS knows how to open) so can point to image files, music directories etc.**
 
 Further, if your OS uses openssl 3.0 then version 0.39 cannot work with it, please try the beta 0.39c if you are doing eg github sync.
 
