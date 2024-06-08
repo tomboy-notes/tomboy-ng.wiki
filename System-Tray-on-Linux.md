@@ -111,8 +111,8 @@ The following table, updated in April, 2024 attempts to document the problems di
 |PCLinuxOS KDE     |ok    |ok    |2     |ok     |ok| If using a Qt5 version, just install qt5ct |
 |Ubuntu 24.04 Gnome     |ok    |1     |2     |3      |ok| Use gtk2 or one of *Theme* or *Colors* instructions.|
 |Ubuntu 23.04 Xfce      |ok    |1     |ok    |ok     |ok| Just follow *Theme* instructions |
-|Ubuntu 22.04 Gnome     |ok    |4     |x     |ok     |ok| Depending on your distro, *Plugins* might help. Qt6 not recommended. |
-|Ubuntu 20.04 Gnome     |ok    |4     |x     |ok     |ok| Depending on your distro, *Plugins* might help. Qt6 not recommended. |
+|Ubuntu 22.04 Gnome     |ok    |4     |x     |ok     |ok| Suggest gtk2. For Qt5, depending on your distro, *Plugins* might help. Qt6 not recommended. |
+|Ubuntu 20.04 Gnome     |ok    |4     |x     |ok     |ok| Suggest gtk2. For Qt5, depending on your distro, *Plugins* might help. Qt6 not recommended. |
 |**Platform**         | **gtk2**| **Qt5**|**Qt6**| **ReOpen** | **SysTray**|**Conclusion**|
 
 1. **Theme** To follow theme, install `qgnomeplatform-qt5` and set envar QT_QPA_PLATFORMTHEME=gnome. See [setting-that-environment-variable](https://github.com/tomboy-notes/tomboy-ng/wiki/Bugs-and-Known-Issues#setting-that-environment-variable) for more information.
