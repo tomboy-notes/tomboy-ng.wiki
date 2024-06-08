@@ -92,27 +92,27 @@ The following table, updated in April, 2024 attempts to document the problems di
 * Reopen refers to a note window remembering where it was previously and opening in the same place.
 * The numbers refer to the numbered "work-arounds" listed below.
  
-|Platform         | gtk2| Qt5|Qt6| ReOpen | SysTray|
-|------------------|:------:|:------:|:------:|:------:|:------:|
-|Artix Enlightenment | ok | ? | ? | ok | x |
-|Artix Xfce | ok | ? | ? | ok | ok |
-|Debian Bookworm Gnome |x     |1     |2     |3      |5 |
-|Debian Bookworm Mate |ok    |2     |2     |ok     |ok|
-|Debian Bookworm KDE  |x     |ok    |ok    |ok     |6|
-|Fedora 39 Gnome      |ok    |1     |2     |3      |?|
-|Fedora 40 beta Gnome |x |1 |2 |3 |5 |
-|Mageia 9 KDE |ok |ok | ok |ok |ok |
-|Mageia 9 Enlightenment | ok | 2 | 2 | ok | 7 |
-|MX Linux 21 Xfce | ok | ok | 2 | ok | ok |
-|MX Linux 23 KDE | ? | ? | ok | ok | ok |
-|MX Linux 23 Xfce | ok | ? | ? | ok | ok | 
-|Fedora 39 Xfce     |ok    |ok    |ok    |ok     |ok|
-|Mint 21.3 Cinn    |ok    |ok    |2     |ok     |ok|
-|PCLinuxOS KDE     |ok    |ok    |2     |ok     |ok|
-|Ubuntu 24.04 Gnome     |ok    |1     |2     |3      |ok|
-|Ubuntu 23.04 Xfce      |ok    |1     |ok    |ok     |ok|
-|Ubuntu 22.04 Gnome     |ok    |4     |x     |ok     |ok|
-|**Platform**         | **gtk2**| **Qt5**|**Qt6**| **ReOpen** | **SysTray**|
+|Platform         | gtk2| Qt5|Qt6| ReOpen | SysTray|Conclusion|
+|------------------|:------:|:------:|:------:|:------:|:------:|:------:|
+|Artix Enlightenment | ok | ? | ? | ok | x | |
+|Artix Xfce | ok | ? | ? | ok | ok | |
+|Debian Bookworm Gnome |x     |1     |2     |3      |5 | |
+|Debian Bookworm Mate |ok    |2     |2     |ok     |ok| |
+|Debian Bookworm KDE  |x     |ok    |ok    |ok     |6| |
+|Fedora 39 Gnome      |ok    |1     |2     |3      |?| |
+|Fedora 40 beta Gnome |x |1 |2 |3 |5 | |
+|Mageia 9 KDE |ok |ok | ok |ok |ok | |
+|Mageia 9 Enlightenment | ok | 2 | 2 | ok | 7 | |
+|MX Linux 21 Xfce | ok | ok | 2 | ok | ok | |
+|MX Linux 23 KDE | ? | ? | ok | ok | ok | |
+|MX Linux 23 Xfce | ok | ? | ? | ok | ok | |
+|Fedora 39 Xfce     |ok    |ok    |ok    |ok     |ok| |
+|Mint 21.3 Cinn    |ok    |ok    |2     |ok     |ok| |
+|PCLinuxOS KDE     |ok    |ok    |2     |ok     |ok| |
+|Ubuntu 24.04 Gnome     |ok    |1     |2     |3      |ok| |
+|Ubuntu 23.04 Xfce      |ok    |1     |ok    |ok     |ok| |
+|Ubuntu 22.04 Gnome     |ok    |4     |x     |ok     |ok| |
+|**Platform**         | **gtk2**| **Qt5**|**Qt6**| **ReOpen** | **SysTray**|**Conclusion**|
 1. To follow theme, install qgnomeplatform-qt5 and set envar QT_QPA_PLATFORMTHEME=gnome.
 
 2. Does not follow theme but qt5ct or qt6ct will force 'a' dark theme.
