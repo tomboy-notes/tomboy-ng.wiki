@@ -117,9 +117,9 @@ The following table, updated in April, 2024 attempts to document the problems di
 
 1. **Theme** To follow theme, install `qgnomeplatform-qt5` and set envar QT_QPA_PLATFORMTHEME=gnome. See [setting-that-environment-variable](https://github.com/tomboy-notes/tomboy-ng/wiki/Bugs-and-Known-Issues#setting-that-environment-variable) for more information.
 
-2. **Colors** Does not follow theme but qt5ct or qt6ct will force 'a' dark theme. Less satisfactory then *Theme*.
+2. **Colors** Does not follow theme but by installing qt5ct or qt6ct you can force 'a' dark theme. Less satisfactory then *Theme*.
 
-3. **PLATFORM** Normally, tomboy-ng remembers where you had a note open previously and displays it in the same place on reopen. However, this does not work using Wayland. Similarly, on some Wayland systems, you cannot copy text out of tomboy-ng. And, again, some Wayland using system do not bring an open note window to the foreground. So, set QT_QPA_PLATFORM=xcb or, better still, switch your desktop to use X11. Note that all recent installs of tomboy-ng add **-platform xcb** to the Desktop file, so, if you launch from the menus (rather than the command line) that settings is already done for you. See [setting-that-environment-variable](https://github.com/tomboy-notes/tomboy-ng/wiki/Bugs-and-Known-Issues#setting-that-environment-variable) for more information.
+3. **PLATFORM** We notice at least three problems often on systems using Wayland. Firstly tomboy-ng is unable to restore a note to the same position on screen it was previously. Second, you cannot copy text out of tomboy-ng to another application. Third, some Wayland using system do not bring an open note window to the foreground when it should. So, set QT_QPA_PLATFORM=xcb or provide a command line switch `-platform xcb` (yes, single dash). Note that all recent installs of tomboy-ng add **-platform xcb** to the Desktop file, so, if you launch from the menus (rather than the command line) that settings is already done for you. See [setting-that-environment-variable](https://github.com/tomboy-notes/tomboy-ng/wiki/Bugs-and-Known-Issues#setting-that-environment-variable) for more information.
 
 4. **Plugins** Older Gnome systems using Wayland require you to install `qt5-style-plugins` (not qgnomeplatform-qt5) and QT_QPA_PLATFORMTHEME needs to be set to eg gtk2 (not gnome).
 
