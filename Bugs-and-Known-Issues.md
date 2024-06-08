@@ -39,23 +39,24 @@ There are many different Linux Distributions, many Desktops, three possible Widg
 |------------------|:------:|:------:|:------:|:------:|:------:|:------:|
 |Artix Enlightenment | ok | ? | ? | ok | x | Only the gtk2 version has been tested.|
 |Artix Xfce | ok | ? | ? | ok | ok | Only the gtk2 version has been tested.|
-|Debian Bookworm Gnome |x     |1     |2     |3      |5 |Suggest Qt5 or Qt6, and follow *SysTray* and either *Theme* or *Colors* instructions.|
-|Debian Bookworm Mate |ok    |2     |2     |ok     |ok|If the colors concern you, see *Colors* instructions below. |
-|Debian Bookworm KDE  |ok     |ok    |ok    |ok     |6|Just learn to click the Tray Icon with Right Mouse Button. Sorry !|
-|Fedora 39 Gnome      |ok    |1     |2     |3      |?|Use gtk2 or follow *SysTray* and either *Theme* or *Colors* instructions. |
+|Debian Bookworm Gnome |x     |1, 8 |2, 8 |3      |5 |Suggest Qt5 or Qt6, and follow *SysTray* and either *Theme* or *Colors* instructions.|
+|Debian Bookworm Mate |ok |2, 8 |2, 8 |ok     |ok|If the colors concern you, see *Colors* instructions below. |
+|Debian Bookworm KDE  |ok |ok, 8 |ok, 8 |ok |6|Just learn to click the Tray Icon with Right Mouse Button. Sorry !|
+|Fedora 39 Gnome      |ok |1, 8 |2, 8 |3      |?|Use gtk2 or follow *SysTray* and either *Theme* or *Colors* instructions. |
 |Fedora 40 beta Gnome |x |1 |2 |3 |5 | to be updated. |
-|Mageia 9 KDE |ok |ok | ok |ok |ok | It just works. |
-|Mageia 9 Enlightenment | ok | 2 | 2 | ok | 7 | Add the SysTray module. |
-|MX Linux 21 Xfce | ok | ok | 2 | ok | ok | If needed, with Qt5, see *Colors* below.|
-|MX Linux 23 KDE | ? | ? | ok | ok | ok | All OK probably|
-|MX Linux 23 Xfce | ok | ? | ? | ok | ok | All OK probably|
-|Fedora 39 Xfce     |ok    |ok    |ok    |ok     |ok| All OK|
-|Mint 21.3 Cinn    |ok    |ok    |2     |ok     |ok| If using a Qt5 version, just install qt5ct |
-|PCLinuxOS KDE     |ok    |ok    |2     |ok     |ok| If using a Qt5 version, just install qt5ct |
-|Ubuntu 24.04 Gnome     |ok    |1     |2     |3      |ok| Use gtk2 or one of *Theme* or *Colors* instructions.|
-|Ubuntu 23.04 Xfce      |ok    |1     |ok    |ok     |ok| Just follow *Theme* instructions |
-|Ubuntu 22.04 Gnome     |ok    |4     |x     |ok     |ok| Suggest gtk2. For Qt5, depending on your distro, *Plugins* might help. Qt6 not recommended. |
-|Ubuntu 20.04 Gnome     |ok    |4     |x     |ok     |ok| Suggest gtk2. For Qt5, depending on your distro, *Plugins* might help. Qt6 not recommended. |
+|Mageia 9 KDE |ok |ok | ok |ok, 8 |ok, 8 | It just works. |
+|Mageia 9 Enlightenment | ok | 2, 8 | 2, 8 | ok | 7 | Add the SysTray module. |
+|**Platform**         | **gtk2**| **Qt5**|**Qt6**| **ReOpen** | **SysTray**|**Conclusion**|
+|MX Linux 21 Xfce     | ok | ok, 8 | 2, 8 | ok | ok | If needed, with Qt5, see *Colors* below.|
+|MX Linux 23 KDE      | ?  | ?     | ok, 8| ok | ok | All OK probably |
+|MX Linux 23 Xfce     | ok | ? | ? | ok   | ok | All OK probably|
+|Fedora 39 Xfce       |ok    |ok, 8|ok, 8 |ok     |ok| All OK|
+|Mint 21.3 Cinn       |ok    |ok, 8|2, 8  |ok     |ok| If using a Qt5 version, just install qt5ct |
+|PCLinuxOS KDE        |ok    |ok, 8|2, 8  |ok     |ok| If using a Qt5 version, just install qt5ct |
+|Ubuntu 24.04 Gnome     |ok    |1  | 2, 8 |3      |ok| Use gtk2 or one of *Theme* or *Colors* instructions.|
+|Ubuntu 23.04 Xfce      |ok    |1     |ok, 8 |ok     |ok| Just follow *Theme* instructions |
+|Ubuntu 22.04 Gnome     |ok    |4, 8 | 8  |ok     |ok| Suggest gtk2. For Qt5, depending on your distro, *Plugins* might help. Qt6 not recommended. |
+|Ubuntu 20.04 Gnome     |ok    |4, 8 |8   |ok     |ok| Suggest gtk2. For Qt5, depending on your distro, *Plugins* might help. Qt6 not recommended. |
 |**Platform**         | **gtk2**| **Qt5**|**Qt6**| **ReOpen** | **SysTray**|**Conclusion**|
 
 1. **Theme** To follow theme, install `qgnomeplatform-qt5` and set envar QT_QPA_PLATFORMTHEME=gnome. See [themes-colors-and-settings](https://github.com/tomboy-notes/tomboy-ng/wiki/Bugs-and-Known-Issues#themes-colors-and-settings) for more information. 
@@ -71,6 +72,8 @@ There are many different Linux Distributions, many Desktops, three possible Widg
 6. **Right Click** Qt5 app only. Some systems using Wayland on KDE  pop up the System Tray Menu in random places with a left click. So, for KDE systems using Wayland, we force a right click to use the menu (`--allow_leftclick` to override if you want to try it yourself). 
 
 7. **Module** Applies to Enlightenment Desktop only. With systray module enabled and added to a shelf. Note tray icon is red, not yellow ??
+
+8. Requires an external libqt5pas or libqt6pas. The one in your distribution is NOT recent enough. Please see [Qt Libraries](https://github.com/tomboy-notes/tomboy-ng/wiki/Bugs-and-Known-Issues#qt5-and-qt6-libraries)
 
 [!NOTE] 
 Both Debian Bookworm Gnome and Fedora 40 Beta Gnome did not get one 'ok' between them. Remarkable !
