@@ -115,19 +115,19 @@ The following table, updated in April, 2024 attempts to document the problems di
 |Ubuntu 20.04 Gnome     |ok    |4     |x     |ok     |ok| Depending on your distro, *Plugins* might help. Qt6 not recommended. |
 |**Platform**         | **gtk2**| **Qt5**|**Qt6**| **ReOpen** | **SysTray**|**Conclusion**|
 
-1. **Theme** To follow theme, install qgnomeplatform-qt5 and set envar QT_QPA_PLATFORMTHEME=gnome. 
+1. **Theme** To follow theme, install `qgnomeplatform-qt5` and set envar QT_QPA_PLATFORMTHEME=gnome. See [setting-that-environment-variable](https://github.com/tomboy-notes/tomboy-ng/wiki/Bugs-and-Known-Issues#setting-that-environment-variable) for more information.
 
 2. **Colors** Does not follow theme but qt5ct or qt6ct will force 'a' dark theme. Less satisfactory then *Theme*.
 
-3. **PLATFORM** Normally, tomboy-ng remembers where you had a note open previously and displays it in the same place on reopen. However, this does not work using Wayland. Similarly, on some Wayland systems, you cannot copy text out of tomboy-ng. And, again, some Wayland using system do not bring an open note window to the foreground. So, set QT_QPA_PLATFORM=xcb or, better still, switch your desktop to use X11. Note that all recent installs of tomboy-ng add **-platform xcb** to the Desktop file, so, if you launch from the menus (rather than the command line) that settings is already done for you.
+3. **PLATFORM** Normally, tomboy-ng remembers where you had a note open previously and displays it in the same place on reopen. However, this does not work using Wayland. Similarly, on some Wayland systems, you cannot copy text out of tomboy-ng. And, again, some Wayland using system do not bring an open note window to the foreground. So, set QT_QPA_PLATFORM=xcb or, better still, switch your desktop to use X11. Note that all recent installs of tomboy-ng add **-platform xcb** to the Desktop file, so, if you launch from the menus (rather than the command line) that settings is already done for you. See [setting-that-environment-variable](https://github.com/tomboy-notes/tomboy-ng/wiki/Bugs-and-Known-Issues#setting-that-environment-variable) for more information.
 
 4. **Plugins** Older Gnome systems using Wayland require you to install `qt5-style-plugins` (not qgnomeplatform-qt5) and QT_QPA_PLATFORMTHEME needs to be set to eg gtk2 (not gnome).
 
-5. **SysTray** Gnome opposes the use of System Tray, you must install and enable gnome-shell-extension-appindicator if you want to use it. Use your distro package manager (ie sudo `apt install gnome-shell-extension-appindicator` or `sudo dnf install gnome-shell-extension-appindicator` ), restart and then start tomboy-ng again. It will ask if it should enable the indicator, click `yes`. 
+5. **SysTray** Gnome opposes the use of System Tray, you must install and enable gnome-shell-extension-appindicator if you want to use it. Use your distro package manager (ie sudo `apt install gnome-shell-extension-appindicator` or `sudo dnf install gnome-shell-extension-appindicator` ), restart and then start tomboy-ng again. It will ask if it should enable the indicator, click `yes`. For more information, see [System Tray](https://github.com/tomboy-notes/tomboy-ng/wiki/System-Tray-on-Linux)
 
 6. **Right Click** Qt5 app only. Some systems using Wayland on KDE  pop up the System Tray Menu in random places with a left click. So, for KDE systems using Wayland, we force a right click to use the menu (`--allow_leftclick` to override if you want to try it yourself). 
 
-7. **Modual** Applies to Enlightenment Desktop only. With systray module enabled and added to a shelf. Note tray icon is red, not yellow ??
+7. **Module** Applies to Enlightenment Desktop only. With systray module enabled and added to a shelf. Note tray icon is red, not yellow ??
 
 [!NOTE] 
 Both Debian Bookworm Gnome and Fedora 40 Beta Gnome did not get one 'ok' between them. Remarkable !
