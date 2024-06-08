@@ -94,41 +94,42 @@ The following table, updated in April, 2024 attempts to document the problems di
  
 |Platform         | gtk2| Qt5|Qt6| ReOpen | SysTray|Conclusion|
 |------------------|:------:|:------:|:------:|:------:|:------:|:------:|
-|Artix Enlightenment | ok | ? | ? | ok | x | |
-|Artix Xfce | ok | ? | ? | ok | ok | |
-|Debian Bookworm Gnome |x     |1     |2     |3      |5 |Suggest Qt5 or Qt6, install and enable gnome-shell-extension-appindicator, install qgnomeplatform-qt5 and set envar "QT_QPA_PLATFORMTHEME=gnome" and "QT_QPA_PLATFORM=xcb"|
-|Debian Bookworm Mate |ok    |2     |2     |ok     |ok|Suggest installing qt5ct or qt6ct and forcing a colou theme of your choice. |
-|Debian Bookworm KDE  |x     |ok    |ok    |ok     |6|Just learn to click the Tray Icon with Right Mouse Button. |
-|Fedora 39 Gnome      |ok    |1     |2     |3      |?|Any requires install and enable gnome-shell-extension-appindicator. Qt5 and Qt6 require install of qgnomeplatform-qt5 and set envar "QT_QPA_PLATFORMTHEME=gnome" and "QT_QPA_PLATFORM=xcb"  |
-|Fedora 40 beta Gnome |x |1 |2 |3 |5 | |
-|Mageia 9 KDE |ok |ok | ok |ok |ok | |
-|Mageia 9 Enlightenment | ok | 2 | 2 | ok | 7 | |
-|MX Linux 21 Xfce | ok | ok | 2 | ok | ok | |
-|MX Linux 23 KDE | ? | ? | ok | ok | ok | |
-|MX Linux 23 Xfce | ok | ? | ? | ok | ok | |
-|Fedora 39 Xfce     |ok    |ok    |ok    |ok     |ok| |
-|Mint 21.3 Cinn    |ok    |ok    |2     |ok     |ok| |
-|PCLinuxOS KDE     |ok    |ok    |2     |ok     |ok| |
-|Ubuntu 24.04 Gnome     |ok    |1     |2     |3      |ok| |
-|Ubuntu 23.04 Xfce      |ok    |1     |ok    |ok     |ok| |
-|Ubuntu 22.04 Gnome     |ok    |4     |x     |ok     |ok| |
+|Artix Enlightenment | ok | ? | ? | ok | x | Only the gtk2 version has been tested.|
+|Artix Xfce | ok | ? | ? | ok | ok | Only the gtk2 version has been tested.|
+|Debian Bookworm Gnome |x     |1     |2     |3      |5 |Suggest Qt5 or Qt6, and follow *SysTray* and either *Theme* or *Colors* instructions.|
+|Debian Bookworm Mate |ok    |2     |2     |ok     |ok|If the colors concern you, see *Colors* instructions below. |
+|Debian Bookworm KDE  |ok     |ok    |ok    |ok     |6|Just learn to click the Tray Icon with Right Mouse Button. Sorry !|
+|Fedora 39 Gnome      |ok    |1     |2     |3      |?|Use gtk2 or follow *SysTray* and either *Theme* or *Colors* instructions. |
+|Fedora 40 beta Gnome |x |1 |2 |3 |5 | to be updated. |
+|Mageia 9 KDE |ok |ok | ok |ok |ok | It just works. |
+|Mageia 9 Enlightenment | ok | 2 | 2 | ok | 7 | Add the SysTray module. |
+|MX Linux 21 Xfce | ok | ok | 2 | ok | ok | If needed, with Qt5, see *Colors* below.|
+|MX Linux 23 KDE | ? | ? | ok | ok | ok | All OK probably|
+|MX Linux 23 Xfce | ok | ? | ? | ok | ok | All OK probably|
+|Fedora 39 Xfce     |ok    |ok    |ok    |ok     |ok| All OK|
+|Mint 21.3 Cinn    |ok    |ok    |2     |ok     |ok| If using a Qt5 version, just install qt5ct |
+|PCLinuxOS KDE     |ok    |ok    |2     |ok     |ok| If using a Qt5 version, just install qt5ct |
+|Ubuntu 24.04 Gnome     |ok    |1     |2     |3      |ok| Use gtk2 or one of *Theme* or *Colors* instructions.|
+|Ubuntu 23.04 Xfce      |ok    |1     |ok    |ok     |ok| Just follow *Theme* instructions |
+|Ubuntu 22.04 Gnome     |ok    |4     |x     |ok     |ok| Depending on your distro, *Plugins* might help. Qt6 not recommended. |
+|Ubuntu 20.04 Gnome     |ok    |4     |x     |ok     |ok| Depending on your distro, *Plugins* might help. Qt6 not recommended. |
 |**Platform**         | **gtk2**| **Qt5**|**Qt6**| **ReOpen** | **SysTray**|**Conclusion**|
 
-1. To follow theme, install qgnomeplatform-qt5 and set envar QT_QPA_PLATFORMTHEME=gnome. 
+1. **Theme** To follow theme, install qgnomeplatform-qt5 and set envar QT_QPA_PLATFORMTHEME=gnome. 
 
-2. Does not follow theme but qt5ct or qt6ct will force 'a' dark theme.
+2. **Colors** Does not follow theme but qt5ct or qt6ct will force 'a' dark theme. Less satisfactory then *Theme*.
 
-3. Normally, tomboy-ng remembers where you had a note open previously and displays it in the same place on reopen. However, this does not work using Wayland. Similarly, on some Wayland systems, you cannot copy text out of tomboy-ng. And, again, some Wayland using system do not bring an open note window to the foreground. So, set QT_QPA_PLATFORM=xcb or, better still, switch your desktop to use X11. Note that all recent installs of tomboy-ng add **-platform xcb** to the Desktop file, so, if you launch from the menus (rather than the command line) that settings is already done for you.
+3. **PLATFORM** Normally, tomboy-ng remembers where you had a note open previously and displays it in the same place on reopen. However, this does not work using Wayland. Similarly, on some Wayland systems, you cannot copy text out of tomboy-ng. And, again, some Wayland using system do not bring an open note window to the foreground. So, set QT_QPA_PLATFORM=xcb or, better still, switch your desktop to use X11. Note that all recent installs of tomboy-ng add **-platform xcb** to the Desktop file, so, if you launch from the menus (rather than the command line) that settings is already done for you.
 
-4. Older Gnome systems using Wayland require you to install qt5-style-plugins (not qgnomeplatform-qt5) and QT_QPA_PLATFORMTHEME needs to be set to eg gtk2 (not gnome).
+4. **Plugins** Older Gnome systems using Wayland require you to install `qt5-style-plugins` (not qgnomeplatform-qt5) and QT_QPA_PLATFORMTHEME needs to be set to eg gtk2 (not gnome).
 
-5. Gnome opposes the use of System Tray, you must install and enable gnome-shell-extension-appindicator if you want to use it. 
+5. **SysTray** Gnome opposes the use of System Tray, you must install and enable gnome-shell-extension-appindicator if you want to use it. Use your distro package manager (ie sudo `apt install gnome-shell-extension-appindicator` or `sudo dnf install gnome-shell-extension-appindicator` ), restart and then start tomboy-ng again. It will ask if it should enable the indicator, click `yes`. 
 
-6. Qt5 app only. Some systems using Wayland on KDE  pop up the System Tray Menu in random places with a left click. So, for KDE, we force a right click to use the menu (--kde-leftclick to override). 
+6. **Right Click** Qt5 app only. Some systems using Wayland on KDE  pop up the System Tray Menu in random places with a left click. So, for KDE systems using Wayland, we force a right click to use the menu (`--allow_leftclick` to override if you want to try it yourself). 
 
-7. With systray module enabled and added to a shelf. Note tray icon is red, not yellow ??
+7. **Modual** Applies to Enlightenment Desktop only. With systray module enabled and added to a shelf. Note tray icon is red, not yellow ??
 
-[!TIP] 
-Both Debian Bookworm Gnome and Fedora 40 Beta Gnome did not get one 'ok' between them. 
+[!NOTE] 
+Both Debian Bookworm Gnome and Fedora 40 Beta Gnome did not get one 'ok' between them. Remarkable !
 
 Thanks to Roy for some of the above testing.
