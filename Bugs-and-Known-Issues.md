@@ -1,9 +1,7 @@
-Bugs-and-Known-Issues
-===========
 
 
 
-<sub>This is the tomboy-ng Known Issues and To-Do list for Github Wiki.  Its generated from a note in the tomboy-ng doc dir, don't edit the wiki directly.</sub>
+<sub>This is the tomboy-ng Known Issues and To-Do list for Github Wiki.  Its no longer generated from a note, you should edit this md file directly.</sub>
 
 
 
@@ -20,20 +18,64 @@ There is some advice about DIY debugging further down this document.
 **Known Issues**
 ========
 
+   * Do not set your notes directory to be on a network share.  Please keep your notes on a local disk and use the sync facility (aimed at the network share) to share them with other machines (or even the same multiboot machine).
+
+**MacOS**
+--------
 
    * On some  older Macs, when using the in note Find tool, a 'shadow highlight' can appear superimposed over the button bar. It does no harm, disappears when you move the mouse over the button but is unsightly. Its a know upstream problem, https://forum.lazarus.freepascal.org/index.php/topic,53055.0.html .
 
-   * Do not set your notes directory to be on a network share.  Please keep your notes on a local disk and use the sync facility (aimed at the network share) to share them with other machines (or even the same multiboot machine).
 
-   * Qt versions do not always pick up System Colours, you need to give the app a hint what colour theme to use, see below.
+**Linux**
+--------
 
-   * Some Linux systems using Wayland to not bring an open note to the foreground when another note's link to it is clicked.
+There are many different Linux Distributions, many Desktops, three possible Widget Sets, 32bit and 64bit, we do not make packages for each individual combination. So, with some of those combination some extra manual configuration and installation may be required. This table attempts to summarize the situation.
 
-   * Some Linux Desktops using Wayland do not report or set window positions correctly. Turn Wayland off and they work perfectly.
+* The widget set columns refer to that widget sets ability to follow the desktops color theme.
+* Reopen refers to a note window remembering where it was previously and opening in the same place.
+* The numbers refer to the numbered "work-arounds" listed below.
+ 
+|Platform         | gtk2| Qt5|Qt6| ReOpen | SysTray|Conclusion|
+|------------------|:------:|:------:|:------:|:------:|:------:|:------:|
+|Artix Enlightenment | ok | ? | ? | ok | x | Only the gtk2 version has been tested.|
+|Artix Xfce | ok | ? | ? | ok | ok | Only the gtk2 version has been tested.|
+|Debian Bookworm Gnome |x     |1     |2     |3      |5 |Suggest Qt5 or Qt6, and follow *SysTray* and either *Theme* or *Colors* instructions.|
+|Debian Bookworm Mate |ok    |2     |2     |ok     |ok|If the colors concern you, see *Colors* instructions below. |
+|Debian Bookworm KDE  |ok     |ok    |ok    |ok     |6|Just learn to click the Tray Icon with Right Mouse Button. Sorry !|
+|Fedora 39 Gnome      |ok    |1     |2     |3      |?|Use gtk2 or follow *SysTray* and either *Theme* or *Colors* instructions. |
+|Fedora 40 beta Gnome |x |1 |2 |3 |5 | to be updated. |
+|Mageia 9 KDE |ok |ok | ok |ok |ok | It just works. |
+|Mageia 9 Enlightenment | ok | 2 | 2 | ok | 7 | Add the SysTray module. |
+|MX Linux 21 Xfce | ok | ok | 2 | ok | ok | If needed, with Qt5, see *Colors* below.|
+|MX Linux 23 KDE | ? | ? | ok | ok | ok | All OK probably|
+|MX Linux 23 Xfce | ok | ? | ? | ok | ok | All OK probably|
+|Fedora 39 Xfce     |ok    |ok    |ok    |ok     |ok| All OK|
+|Mint 21.3 Cinn    |ok    |ok    |2     |ok     |ok| If using a Qt5 version, just install qt5ct |
+|PCLinuxOS KDE     |ok    |ok    |2     |ok     |ok| If using a Qt5 version, just install qt5ct |
+|Ubuntu 24.04 Gnome     |ok    |1     |2     |3      |ok| Use gtk2 or one of *Theme* or *Colors* instructions.|
+|Ubuntu 23.04 Xfce      |ok    |1     |ok    |ok     |ok| Just follow *Theme* instructions |
+|Ubuntu 22.04 Gnome     |ok    |4     |x     |ok     |ok| Suggest gtk2. For Qt5, depending on your distro, *Plugins* might help. Qt6 not recommended. |
+|Ubuntu 20.04 Gnome     |ok    |4     |x     |ok     |ok| Suggest gtk2. For Qt5, depending on your distro, *Plugins* might help. Qt6 not recommended. |
+|**Platform**         | **gtk2**| **Qt5**|**Qt6**| **ReOpen** | **SysTray**|**Conclusion**|
 
+1. **Theme** To follow theme, install `qgnomeplatform-qt5` and set envar QT_QPA_PLATFORMTHEME=gnome. See [themes-colors-and-settings](https://github.com/tomboy-notes/tomboy-ng/wiki/Bugs-and-Known-Issues#themes-colors-and-settings) for more information. 
 
+2. **Colors** Does not follow theme but by installing qt5ct or qt6ct you can force 'a' dark theme. Less satisfactory then *Theme*. See [themes-colors-and-settings](https://github.com/tomboy-notes/tomboy-ng/wiki/Bugs-and-Known-Issues#themes-colors-and-settings) for more information.
 
+3. **PLATFORM** We notice at least three problems often on systems using Wayland. Firstly tomboy-ng is unable to restore a note to the same position on screen it was previously. Second, you cannot copy text out of tomboy-ng to another application. Third, some Wayland using system do not bring an open note window to the foreground when it should. So, set QT_QPA_PLATFORM=xcb or provide a command line switch `-platform xcb` (yes, single dash). Note that all recent installs of tomboy-ng add **-platform xcb** to the Desktop file, so, if you launch from the menus (rather than the command line) that settings is already done for you. See [setting-that-environment-variable](https://github.com/tomboy-notes/tomboy-ng/wiki/Bugs-and-Known-Issues#setting-that-environment-variable) for more information.
 
+4. **Plugins** Older Gnome systems using Wayland require you to install `qt5-style-plugins` (not qgnomeplatform-qt5) and QT_QPA_PLATFORMTHEME needs to be set to eg gtk2 (not gnome).
+
+5. **SysTray** Gnome opposes the use of System Tray, you must install and enable gnome-shell-extension-appindicator if you want to use it. Use your distro package manager (ie sudo `apt install gnome-shell-extension-appindicator` or `sudo dnf install gnome-shell-extension-appindicator` ), restart and then start tomboy-ng again. It will ask if it should enable the indicator, click `yes`. For more information, see [System Tray](https://github.com/tomboy-notes/tomboy-ng/wiki/System-Tray-on-Linux)
+
+6. **Right Click** Qt5 app only. Some systems using Wayland on KDE  pop up the System Tray Menu in random places with a left click. So, for KDE systems using Wayland, we force a right click to use the menu (`--allow_leftclick` to override if you want to try it yourself). 
+
+7. **Module** Applies to Enlightenment Desktop only. With systray module enabled and added to a shelf. Note tray icon is red, not yellow ??
+
+[!NOTE] 
+Both Debian Bookworm Gnome and Fedora 40 Beta Gnome did not get one 'ok' between them. Remarkable !
+
+Thanks to Roy for some of the above testing.
 
 
 
