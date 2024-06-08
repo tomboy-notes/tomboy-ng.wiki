@@ -96,10 +96,10 @@ The following table, updated in April, 2024 attempts to document the problems di
 |------------------|:------:|:------:|:------:|:------:|:------:|:------:|
 |Artix Enlightenment | ok | ? | ? | ok | x | |
 |Artix Xfce | ok | ? | ? | ok | ok | |
-|Debian Bookworm Gnome |x     |1     |2     |3      |5 | |
-|Debian Bookworm Mate |ok    |2     |2     |ok     |ok| |
-|Debian Bookworm KDE  |x     |ok    |ok    |ok     |6| |
-|Fedora 39 Gnome      |ok    |1     |2     |3      |?| |
+|Debian Bookworm Gnome |x     |1     |2     |3      |5 |Suggest Qt5 or Qt6, install and enable gnome-shell-extension-appindicator, install qgnomeplatform-qt5 and set envar "QT_QPA_PLATFORMTHEME=gnome" and "QT_QPA_PLATFORM=xcb"|
+|Debian Bookworm Mate |ok    |2     |2     |ok     |ok|Suggest installing qt5ct or qt6ct and forcing a colou theme of your choice. |
+|Debian Bookworm KDE  |x     |ok    |ok    |ok     |6|Just learn to click the Tray Icon with Right Mouse Button. |
+|Fedora 39 Gnome      |ok    |1     |2     |3      |?|Any requires install and enable gnome-shell-extension-appindicator. Qt5 and Qt6 require install of qgnomeplatform-qt5 and set envar "QT_QPA_PLATFORMTHEME=gnome" and "QT_QPA_PLATFORM=xcb"  |
 |Fedora 40 beta Gnome |x |1 |2 |3 |5 | |
 |Mageia 9 KDE |ok |ok | ok |ok |ok | |
 |Mageia 9 Enlightenment | ok | 2 | 2 | ok | 7 | |
@@ -113,11 +113,12 @@ The following table, updated in April, 2024 attempts to document the problems di
 |Ubuntu 23.04 Xfce      |ok    |1     |ok    |ok     |ok| |
 |Ubuntu 22.04 Gnome     |ok    |4     |x     |ok     |ok| |
 |**Platform**         | **gtk2**| **Qt5**|**Qt6**| **ReOpen** | **SysTray**|**Conclusion**|
-1. To follow theme, install qgnomeplatform-qt5 and set envar QT_QPA_PLATFORMTHEME=gnome.
+
+1. To follow theme, install qgnomeplatform-qt5 and set envar QT_QPA_PLATFORMTHEME=gnome. 
 
 2. Does not follow theme but qt5ct or qt6ct will force 'a' dark theme.
 
-3. Normally, tomboy-ng remembers where you had a note open previously and displays it in the same place on reopen. However, this does not work using Wayland. So, set QT_QPA_PLATFORM=xcb or, better still, switch your desktop to use X11.
+3. Normally, tomboy-ng remembers where you had a note open previously and displays it in the same place on reopen. However, this does not work using Wayland. Similarly, on some Wayland systems, you cannot copy text out of tomboy-ng. And, again, some Wayland using system do not bring an open note window to the foreground. So, set QT_QPA_PLATFORM=xcb or, better still, switch your desktop to use X11. Note that all recent installs of tomboy-ng add **-platform xcb** to the Desktop file, so, if you launch from the menus (rather than the command line) that settings is already done for you.
 
 4. Older Gnome systems using Wayland require you to install qt5-style-plugins (not qgnomeplatform-qt5) and QT_QPA_PLATFORMTHEME needs to be set to eg gtk2 (not gnome).
 
