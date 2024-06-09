@@ -87,21 +87,19 @@ Thanks to Roy for some of the above testing.
 All FPC/Lazarus applications using Qt5 need to use libqt5pas library. A new version of that library was released in late 2023 and it has substantial improvements and is, therefore used with this release of tomboy-ng. Your distribution of Linux will probably not have a suitably up to date library yet (know exceptions : Debian Trixie and Ubuntu 24.04). So, you MUST manually install the library yourself from -
 
 
-
 https://github.com/davidbannon/libqt5pas/releases
 
 https://github.com/davidbannon/libqt6pas/releases
 
+Download and save the appropriate library to the same place you downloaded the tomboy-ng package, then install the library first, or quicker, at the same time -
 
-
-Establishing colours can be a problem on some Linux Desktops. If you are lucky, your desktop will already have suitable setting for all Qt apps in place, if not, you may need to do it yourself using the QT_QPA_PLATFORMTHEME Environment variable. See the Dark Theme heading below.
-
-
-
+`$> sudo apt install ./tomboy-ng_0.40-0_amd64Qt5.deb  ./libqt5pas1_2.15-1_amd64.deb`
 
 
 **Dark Theme**
 ========
+
+Establishing colours can be a problem on some Linux Desktops. If you are lucky, your desktop will already have suitable setting for all Qt apps in place, if not, you may need to do it yourself using the QT_QPA_PLATFORMTHEME Environment variable. See the Dark Theme heading below.
 
 
 **Themes, colors and settings.**
