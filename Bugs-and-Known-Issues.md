@@ -29,6 +29,8 @@ There is some advice about DIY debugging further down this document.
 **Linux**
 --------
 
+*Linux Systems using Wayland* the Qt5 version of tomboy-ng MUST be started with "-platform xcb" or a number of things don't work. See item 3 below for more details. If you start from the menu system, the default install takes care of this for you. If you start from the command line, you must address it yourself. 
+
 There are many different Linux Distributions, many Desktops, three possible Widget Sets, 32bit and 64bit, we do not make packages for each individual combination. So, with some of those combination some extra manual configuration and installation may be required. This table attempts to summarize the situation.
 
 * The widget set columns refer to that widget sets ability to follow the desktops color theme.
@@ -63,7 +65,11 @@ There are many different Linux Distributions, many Desktops, three possible Widg
 
 2. **Colors** Does not follow theme but by installing qt5ct or qt6ct you can force 'a' dark theme. Less satisfactory then *Theme*. See [themes-colors-and-settings](https://github.com/tomboy-notes/tomboy-ng/wiki/Bugs-and-Known-Issues#themes-colors-and-settings) for more information.
 
-3. **PLATFORM** We notice at least three problems often on systems using Wayland. Firstly tomboy-ng is unable to restore a note to the same position on screen it was previously. Second, you cannot copy text out of tomboy-ng to another application. Third, some Wayland using system do not bring an open note window to the foreground when it should. So, set QT_QPA_PLATFORM=xcb or provide a command line switch `-platform xcb` (yes, single dash). Note that all recent installs of tomboy-ng add **-platform xcb** to the Desktop file, so, if you launch from the menus (rather than the command line) that settings is already done for you. See [setting-that-environment-variable](https://github.com/tomboy-notes/tomboy-ng/wiki/Bugs-and-Known-Issues#setting-that-environment-variable) for more information.
+3. **PLATFORM** We notice at least three problems often on systems using Wayland. Firstly tomboy-ng is unable to restore a note to the same position on screen it was previously. Second, you cannot copy text out of tomboy-ng to another application. Third, some Wayland using system do not bring an open note window to the foreground when it should. So, set QT_QPA_PLATFORM=xcb or provide a command line switch `-platform xcb` (yes, single dash). Note that all recent installs of tomboy-ng add **-platform xcb** to the Desktop file, so, if you launch from the menus (rather than the command line) that settings is already done for you. See [setting-that-environment-variable](https://github.com/tomboy-notes/tomboy-ng/wiki/Bugs-and-Known-Issues#setting-that-environment-variable) for more information. You can also start tomboy-ng from the command line using gtk-launch because it will look to the desktop file for this settings.
+
+`$> tomboy-ng -platform xcb`
+`or`
+`$> gtk-launch tomboy-ng [enter]`
 
 4. **Plugins** Older Gnome systems using Wayland require you to install `qt5-style-plugins` (not qgnomeplatform-qt5) and QT_QPA_PLATFORMTHEME needs to be set to eg gtk2 (not gnome).
 
