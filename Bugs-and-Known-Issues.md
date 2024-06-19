@@ -17,6 +17,7 @@ There is some advice about DIY debugging further down this document.
 
 **Known Issues**
 ========
+   * Switching tomboy-ng to not render links (to notes, websites, files or directories) while a note is open will result in any links in that note remaining as hyperlinks, even if the link is edited so the link is invalid. If you switch off displaying links as hyperlinks, close and reopen any open notes.
 
    * Do not set your notes directory to be on a network share.  Please keep your notes on a local disk and use the sync facility (aimed at the network share) to share them with other machines (or even the same multiboot machine).
 
