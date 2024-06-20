@@ -2,7 +2,7 @@ The normal way that  a user interacts with tomboy-ng is via a small yellow icon 
 
 ![TrayIcon](https://github.com/tomboy-notes/tomboy-ng/blob/master/doc/gallery/TrayIcon.png)
 
-If you can see a **small, yellow icon**, possibly upper right of your screen, you don't have a problem, well done in choosing a user focused Desktop. If you cannot see it, you are probably using a Desktop that may not display the System Tray, possibly a Gnome Desktop. You might be able to configured your desktop to display a SysTray or, if you prefer, use tomboy-ng with a System Tray, perhaps (easiest) by setting a Hot Key to call tomboy-ng or adding it to a dock. 
+If you can see a **small, yellow icon**, possibly upper right of your screen, you don't have a problem, well done in choosing a user focused Desktop. If you cannot see it, you are probably using a Desktop that may not display the System Tray, possibly a Gnome Desktop. You might be able to configured your desktop to display a SysTray or, if you prefer, use tomboy-ng without a System Tray, perhaps (easiest) by setting a Hot Key to call tomboy-ng or adding it to a dock. 
 
 ## Index
 
