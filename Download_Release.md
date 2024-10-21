@@ -4,7 +4,7 @@ tomboy-ng v0.40 Release Page
 <sub>Don't edit this file, its generated from Releases.note in doc dir, converted to md and processed by releasepage tool.</sub>
 
 ### Beta Release v0.4b also available.
-There is also available a beta release that fixe an important bug (and a few obscure ones). Firstly, the big one, when exiting the application, releases prior to this one could fail to save your recent changes. Secondly we have fixed a possible crash when deleting a note created within a notebook and not yet saved, a bogus warning about the config file when opening tomboy-ng for the first time. Considering these bugs, I suggest **it might be a good idea to look at https://github.com/tomboy-notes/tomboy-ng/releases/tag/v0.40a**
+There is also available a beta release that fixe an important bug (and a few obscure ones). Firstly, the big one, when exiting the application, releases prior to this one could fail to save your recent changes. Secondly we have fixed a possible crash when deleting a note created within a notebook and not yet saved, a bogus warning about the config file when opening tomboy-ng for the first time. Considering these bugs, I suggest **it might be a good idea to look at https://github.com/tomboy-notes/tomboy-ng/releases/tag/v0.40b**
 
 Additionally, v0.40b has a new right-click menu on the search list allowing selection of multiple notes to open or delete. It has a new packaging model, AppImage for, at this stage, Linux x86_64 only. 
 
