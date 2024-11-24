@@ -1,15 +1,13 @@
-tomboy-ng v0.40 Release Page
+Download_Release
 ===========
 
+
+
+**tomboy-ng v0.41 Release Page**
+========
+
+
 <sub>Don't edit this file, its generated from Releases.note in doc dir, converted to md and processed by releasepage tool.</sub>
-
-### Beta Release v0.4b also available.
-There is also available a beta release that fixe an important bug (and a few obscure ones). Firstly, the big one, when exiting the application, releases prior to this one could fail to save your recent changes. Secondly we have fixed a possible crash when deleting a note created within a notebook and not yet saved, a bogus warning about the config file when opening tomboy-ng for the first time. Considering these bugs, I suggest **it might be a good idea to look at https://github.com/tomboy-notes/tomboy-ng/releases/tag/v0.40b**
-
-Additionally, v0.40b has a new right-click menu on the search list allowing selection of multiple notes to open or delete. It has a new packaging model, AppImage for, at this stage, Linux x86_64 only. 
-
-
-**WARNING:** if you used File Sync, previous to v0.34 and have not upgraded since, you must go into Settings->Sync>FileSync and tick the Enable box. Its a new setting and I cannot tell if you have it unticked because its new or because you want it unticked !
 
 
 
@@ -33,23 +31,29 @@ Downloads and information for specific platforms further down the page.
 ========
 
 
-   * New - File Links, much the same way that you can embed a link to a web site, you can now embed a link to a file or directory on your local computer. Maybe a link to an image or PDF document for example. Syntax is just a URL, eg file://Pictures/myphoto.jpeg - any file your operating system knows how to open. You can press Alt-F or Alt-D to get a dialog to select a File or Directory. Or use the menus.
-
-   * Support for OpenSSL3.
-
-   * Improved PDF export.
-
-   * Linux - Qt5 and Qt6 will require new libQt5Pas or libQt6Pas libraries unless you are using newly released OS such as Debian Trixie or Ubuntu24.04 which have current libQt5Pas (no one seems to have libQt6Pas yet). See below.
-
-   * Linux Qt5 version now prefers use of libxcb rather than Wayland. This is mainly due to incomplete features in Wayland itself. Its expected that when Wayland complies with its own spec, this constraint can be removed. While the default install ensure this is automatic (using a "desktop" file), if you start tomboy-ng from the command line you MUST add `-platform xcb` or use a launcher that observes the desktop file, eg `gtk-launch tomboy-ng` .
-
-   * Linux Gnome systems, fixes to try and make usable under Wayland despite its missing features.
-
-   * Linux altered command line switch that attempt to work around deficiencies in Wayland, --allow-leftclick; --useappind=yes|no
+While this release is mainly a bug fix one, there are some new features -
 
 
 
-**Qt5 and Qt6 users probably MUST install a new libqt5pas1 or libqt6pas6 library, your distro version is almost certainly not suitable yet. Get the new libraries from the links below and install them before or at the same time as you install tomboy-ng**
+   * Search using Title only or full note content (Search Form, Options).
+
+   * Improved flexibility when making PDF, particularly significant for Chinese text users who can select an appropriate font for their own needs.
+
+   * Its now possible to open or delete multiple notes and to manage a note's notebook membership from the Search window with a right-click.
+
+   * The addition of AppImage packages, Linux only. These self contained packages do not need installation, can be downloaded, set executable and run directly. While larger than a normal install that make no system level changes and may be useful if you just want to evaulate tomboy-ng or use a feature in a one-off situation. Available in Qt5 or Qt6, 64bit linux only.
+
+Bug fixes -
+
+   * A bug that could cause a crash if a note was deleted, within a notebook, if no content had been added.
+
+   * If tomboy-ng was closed immediatly after new content was added to a note, it could have been lost.
+
+
+
+
+
+**Qt5 and Qt6 users may need to install a new libqt5pas1 or libqt6pas6 library, your distro version may be out of date unless you are using eg Fedora 41, Ubuntu 24.04, 24.10, any Arch system or Debian Trixie. Other Linux systems should get the new libraries from the links below and install them before or at the same time as you install tomboy-ng. (New libraries are not needed if you choose the GTK2 version.)**
 
 
 
@@ -63,19 +67,19 @@ https://github.com/davidbannon/libqt6pas/releases
 ========
 
 
-tomboy-ng is available for Linux, Mac and Windows. For Debian derivatives (Ubuntu, Mint, Neon etc), tomboy-ng is available from the normal repositories (note, v0.35 and later will be Qt5 based). However, usually newer releases are available here.  Others, please see your operating system below -
+tomboy-ng is available for Linux, Mac and Windows. Some Linux Distributions have tomboy-ng in its repositories but newer releases are usually available here.
 
 
 
 **Windows**
 --------
-Tested on 32bit Windows Vista and 64bit Windows 11.  Windows users should download the Windows Installer, https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.40/tomboy-ng-setup-0.40.exe, it works for both 32 and 64bit installs.  Windows Defender will (quite rightly) tell you it stopped an unrecognised app, warning its risky. Click "More Info" and you will see a "Run Anyway". Now you will be asked if you want to allow an unknown publisher (me!) to change your device. If you do, click yes. Depending on your build of Win11, you may need to go through a process of clicking the More Info link and Run Anyway, possibly through several stages.
+Tested on 32bit Windows Vista and 64bit Windows 10 and 11.  Windows users should download the Windows Installer, https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.41/tomboy-ng-setup-0.41.exe, it works for both 32 and 64bit installs.  Windows Defender will (quite rightly) tell you it stopped an unrecognised app, warning its risky. Click "More Info" and you will see a "Run Anyway". Now you will be asked if you want to allow an unknown publisher (me!) to change your device. If you do, click yes. Depending on your build of Win11, you may need to go through a process of clicking the More Info link and Run Anyway, possibly through several stages.
 
 
 
 **MacOS**
 --------
-Tested and built on an Intel based Mac Monterey but Apple Silicon (aka aarch64) is now also directly supported. Use (https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.40/tomboy-ng64_0.40.dmg). Install by double clicking the .dmg file and drag the tomboy-ng icon into the nearby Applications Folder. Because I don't pay a fee to Apple, first time users will need to control click (that is, hold the Control Key down and click) the tomboy-ng icon in Applications and select "Open".
+Tested and built on an Intel based Mac Monterey but Apple Silicon (aka aarch64) is now also directly supported. Use (https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.41/tomboy-ng64_0.41.dmg). Install by double clicking the .dmg file and drag the tomboy-ng icon into the nearby Applications Folder. Because I don't pay a fee to Apple, first time users will need to control click (that is, hold the Control Key down and click) the tomboy-ng icon in Applications and select "Open".
 
 
 
@@ -97,9 +101,13 @@ As a general rule, the gtk2 version is your best bet on older operating systems,
 
 
 
+**NEW in v0.41**, Linux users running x86_64 hardware can, if they choose, download an AppImage based on [Qt5](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.41/tomboy-ng-x86_64-Qt5.AppImage) or [Qt6](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.41/tomboy-ng-x86_64-Qt6.AppImage). While I am not totally convinced about this sort of packaging, the **AppImage** is open, unobtrusive and requires no further "run time environment". Download the file, mark it executable and run it. Certainly good for a test !
+
+
+
 **Linux Qt5 and Qt6 Libraries**
 --------
-New in 0.37, is the need to install a new, non-standard, libqt5pas or libqt6pas library. If using the Qt5 or Qt6 tomboy-ng of 0.37 or later, you MUST install special libraries until the distros catch up. They are at
+New in 0.37, is the need to install a new, non-standard, libqt5pas or libqt6pas library. If using the Qt5 or Qt6 tomboy-ng of 0.37 or later, you MUST install special libraries unless your distro has caught up. At the last check, Fedora 41, Ubuntu 24.04, 24.10, Debian Trixie and any Arch based distro do not need these manually loaded libraries. They are at
 
 
 
@@ -117,27 +125,29 @@ Download the appropriate library (for your system and for the type of tomboy-ng 
 
 **PPA using distros, Ubuntu, Linux Mint etc**
 --------
-Ubuntu and derivative users (of 64bit U18.04 and U20.04 to U22.04) can use a PPA to install and update this and subsequent releases of tomboy-ng.  Please see https://launchpad.net/~d-bannon/+archive/Ubuntu/ppa-tomboy-ng for details. Available a few days after release here. New in version 0.37, the PPA will not be updating the Qt5 versions until the distros have caught up with the new LibQt5Pas library. So, it will be gtk2 only and that works badly with Gnome. Sorry, not anything I can do other than suggest a manual install.
+Sadly, I am finding the effort of maintaining the tomboy-ng PPA just a bit too much. I have not given up yet but it is way out of date right now. Please consider downloading from here.
+
+<sub>Ubuntu and derivative users (of 64bit U18.04 and U20.04 to U24.04) can use a PPA to install and update this and subsequent releases of tomboy-ng.  Please see https://launchpad.net/~d-bannon/+archive/Ubuntu/ppa-tomboy-ng for details. Available a few days after release here. New in version 0.37, the PPA will not be updating the Qt5 versions until the distros have caught up with the new LibQt5Pas library. So, it will be gtk2 only and that works badly with Gnome. Sorry, not anything I can do other than suggest a manual install.</sub>
 
 
 
-For GTK based distributions that use .deb packages (but cannot use the PPA), do yourself a favour, install Gdebi before you start. But it will require a lot of gtk2 libraries you might otherwise not need.
+For GTK based distributions that use .deb packages, do yourself a favour, install Gdebi before you start. But it will require a lot of gtk2 libraries you might otherwise not need.
 
 
 
 **Ubuntu**
 --------
-Ubuntu 24.04 has tomboy-ng v0.39 but v0.40 fixes some bugs and has new features.
+Ubuntu 24.04 has tomboy-ng v0.39 but v0.41 fixes some important bugs and has a few new minor features.
 
 
 
 Generally, all versions work fine but earlier distributions should use GTK2 and recent ones may use Qt5 based version.
 
-   * 16.04 and 18.04 (while out of date, we still test with tomboy-ng) Use GTK2 version [32bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.40/tomboy-ng_0.40-0_i386.deb) or [64bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.40/tomboy-ng_0.40-0_amd64.deb). Will not work with QT5.
+   * 16.04 and 18.04 (while out of date, we still test with tomboy-ng) Use GTK2 version [32bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.41/tomboy-ng_0.41-0_i386.deb) or [64bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.41/tomboy-ng_0.41-0_amd64.deb). Will not work with QT5.
 
-   * 20.04  the GTK2 [64bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.40/tomboy-ng_0.40-0_amd64.deb) version which needs only a couple of extra things and is probably a better choice than the Qt5  [64bit QT](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.40/tomboy-ng_0.40-0_amd64Qt5.deb) version which needs the Qt5 libraries
+   * 20.04  the GTK2 [64bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.41/tomboy-ng_0.41-0_amd64.deb) version which needs only a couple of extra things and is probably a better choice than the Qt5  [64bit QT](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.41/tomboy-ng_0.41-0_amd64Qt5.deb) version which needs the Qt5 libraries
 
-   * 22.04 and beyond, I suggest the the Qt5 [64bit QT](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.40/tomboy-ng_0.40-0_amd64Qt5.deb) version or Qt6 [64bit QT](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.40/tomboy-ng_0.40-0_amd64Qt6.deb) version. The GTK2 [64bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.40/tomboy-ng_0.40-0_amd64.deb) version is probably OK too as long as you are not using Gnome.
+   * 22.04 and beyond, I suggest the the Qt5 [64bit QT](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.41/tomboy-ng_0.41-0_amd64Qt5.deb) version or Qt6 [64bit QT](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.41/tomboy-ng_0.41-0_amd64Qt6.deb) version. The GTK2 [64bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.41/tomboy-ng_0.41-0_amd64.deb) version is probably OK too as long as you are not using Gnome.
 
    * If using **Qt5 or Qt6**, see the "Linux Qt5 and Qt6 Libraries" section above.
 
@@ -159,7 +169,7 @@ On Ubuntu, you can install the appropriate package in one of several way  -
 
 Like this -
 
-    sudo apt install ./tomboy-ng_0.40-0_amd64.deb [enter]
+    sudo apt install ./tomboy-ng_0.41-0_amd64.deb [enter]
 
 
 **Linux Mint**
@@ -170,7 +180,7 @@ Pretty much the same as Ubuntu
 
 **Fedora**
 --------
-Tested on Fedora 36, 37, 38, 39 and 40beta. Generally, earlier Fedora the [GTK2 32bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.40/tomboy-ng-0.40-1.i686.rpm) or [GTK2 64bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.40/tomboy-ng-0.40-1.x86_64.rpm) version is recommended. Newer versions should use Qt5 [64bit QT](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.40/tomboy-ngQt5-0.40-1.x86_64.rpm) version or Qt6 [64bit QT](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.40/tomboy-ngQt6-0.40-1.x86_64.rpm) version. If using Qt5 or Qt6, see the "Linux Qt5 and Qt6 Libraries" section above.
+Tested on Fedora 38, 39, 40 and 41. Generally, earlier Fedora the [GTK2 32bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.41/tomboy-ng-0.41-1.i686.rpm) or [GTK2 64bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.41/tomboy-ng-0.41-1.x86_64.rpm) version is recommended. Newer versions should use Qt5 [64bit QT](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.41/tomboy-ngQt5-0.41-1.x86_64.rpm) version or Qt6 [64bit QT](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.41/tomboy-ngQt6-0.41-1.x86_64.rpm) version. If using Qt5 or Qt6, see the "Linux Qt5 and Qt6 Libraries" section above.
 
 
 
@@ -178,7 +188,7 @@ To install, please click on appropriate link, download and save, then use the yu
 
 
 
-    sudo yum localinstall ./tomboy-ng-0.40-0.x86_64.rpm [enter]
+    sudo yum localinstall ./tomboy-ng-0.41-0.x86_64.rpm [enter]
 
 
 **Fedora's default install is based on Gnome** and  recent Gnome versions block the System Tray icon. Please see https://github.com/tomboy-notes/tomboy-ng/wiki/System-Tray-on-Linux .  Other flavours of Fedora (eg  **Plasma, Cinnamon, XFce**) all seem happy to display the System Tray Icon.
@@ -189,7 +199,7 @@ To install, please click on appropriate link, download and save, then use the yu
 
 **Debian**
 --------
-An older version of tomboy-ng, v0.32 is available in the Debian **Bullseye** repository and 0.36c in Bookworm. **Trixie** will have v0.40 shortly and does already have a correct libQt5Pas library. Please see https://github.com/tomboy-notes/tomboy-ng/wiki/System-Tray-on-Linux if using Gnome. Both Bullseye (11) and Bookworm (12) benefit from manually installing the latest release from here, I recommend the gtk2 type for simplicity, debs : [32bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.40/tomboy-ng_0.40-0_i386.deb) or [64bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.40/tomboy-ng_0.40-0_amd64.deb) .  Also available is the  Qt5 [64bit QT](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.40/tomboy-ng_0.40-0_amd64Qt5.deb) version or Qt6 [64bit QT](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.40/tomboy-ng_0.40-0_amd64Qt6.deb) type.
+An older version of tomboy-ng, v0.32 is available in the Debian **Bullseye** repository and 0.36c in Bookworm. **Trixie** will have v0.41 shortly and does already have a correct libQt5Pas library. Please see https://github.com/tomboy-notes/tomboy-ng/wiki/System-Tray-on-Linux if using Gnome. Both Bullseye (11) and Bookworm (12) benefit from manually installing the latest release from here, I recommend the gtk2 type for simplicity, debs : [32bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.41/tomboy-ng_0.41-0_i386.deb) or [64bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.41/tomboy-ng_0.41-0_amd64.deb) .  Also available is the  Qt5 [64bit QT](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.41/tomboy-ng_0.41-0_amd64Qt5.deb) version or Qt6 [64bit QT](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.41/tomboy-ng_0.41-0_amd64Qt6.deb) type.
 
 
 
@@ -198,7 +208,7 @@ I recommend downloading the file and using the apt command (note the full path t
 
 
     cd ~/Downloads
-    sudo apt install ./tomboy-ng_0.40-0_amd64.deb [enter]    -- note the Qt5 version has a slightly different file name.
+    sudo apt install ./tomboy-ng_0.41-0_amd64.deb [enter]    -- note the Qt5 version has a slightly different file name.
 
 
 If you wish to sync to a SMB: network share, open that connection before configuring tomboy-ng sync. If you cannot see it in the File Dialog, you probably will need to install gvfs and gvfs-fuse (but bookworm seems to have them preinstalled, good).
@@ -209,11 +219,11 @@ If you wish to sync to a SMB: network share, open that connection before configu
 
 **Arch and Manjaro**
 --------
-And other Linux Distributions that use the Arch, Pacman package system. From this release, I will be transitioning from  gtk2 to Qt6, this release we have both. So, a [GTK 64bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.40/tomboy-ng-0.40-1-x86_64.pkg.tar.zst) and, perhaps recommended, [Qt6 64bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.40/tomboy-ng-0.40-2-x86_64.pkg.tar.zst) version, other combinations on request. Click the link, choose download and install with this command from ~/Downloads -
+And other Linux Distributions that use the Arch, Pacman package system. I have made only a [GTK 64bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.40/tomboy-ng-0.41-1-x86_64.pkg.tar.zst) version and, recommended, a [Qt6 64bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.40/tomboy-ng-0.41-1-Qt6-x86_64.pkg.tar.zst] at this stage, could make other combinations if needed. Click the link, choose download and install with this command from ~/Downloads -
 
 
 
-sudo pacman -U ./tomboy-ng-0.40-2-x86_64.pkg.tar.zst
+sudo pacman -U ./tomboy-ng-0.41-1-x86_64.pkg.tar.zst
 
 
 
@@ -221,7 +231,7 @@ sudo pacman -U ./tomboy-ng-0.40-2-x86_64.pkg.tar.zst
 
 **OpenSuse**
 --------
-Generally use the  [Qt5 64bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.40/tomboy-ngQt5-0.40-1.x86_64.rpm) version or  [Qt6 64bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.40/tomboy-ngQt6-0.40-1.x86_64.rpm) and look at https://github.com/tomboy-notes/tomboy-ng/wiki/System-Tray-on-Linux if you are using Gnome . Other Desktops should be OK with [GTK2 32bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.40/tomboy-ng-0.40-1.i686.rpm) or [GTK2 64bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.40/tomboy-ng-0.40-1.x86_64.rpm). Almost all the necessary libraries seem to be pre installed in either case. If using **Qt5 or Qt6**, see the "Linux Qt5 and Qt6 Libraries" section above.
+Generally use the  [Qt5 64bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.41/tomboy-ngQt5-0.41-1.x86_64.rpm) version or  [Qt6 64bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.41/tomboy-ngQt6-0.41-1.x86_64.rpm) and look at https://github.com/tomboy-notes/tomboy-ng/wiki/System-Tray-on-Linux if you are using Gnome. Other Desktops should be OK with [GTK2 32bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.41/tomboy-ng-0.41-1.i686.rpm) or [GTK2 64bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.41/tomboy-ng-0.41-1.x86_64.rpm). Almost all the necessary libraries seem to be pre installed in either case. If using **Qt5 or Qt6**, see the "Linux Qt5 and Qt6 Libraries" section above.
 
 
 
@@ -236,7 +246,7 @@ Next, to install tomboy-ng, please click on appropriate link, and if it suggests
 
 
 
-    sudo zypper install ~/Downloads/tomboy-ngQt-0.36a-1-x86_64.rpm [enter]
+    sudo zypper install ~/Downloads/tomboy-ngQt-0.41-1-x86_64.rpm [enter]
 
 
 **Mageia**
@@ -248,11 +258,11 @@ Mageia warns you if you try to install a package who's signature it does not rec
     sudo rpm --import tomboy-ng-GPG-KEY [enter]
 
 
-Then, you can just click on the appropriate tomboy rpm link  [GTK2 32bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.40/tomboy-ng-0.40-1.i686.rpm) , [GTK2 64bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.40/tomboy-ng-0.40-1.x86_64.rpm) ,  [Qt5 64bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.40/tomboy-ngQt5-0.40-1.x86_64.rpm) or  [Qt6 64bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.40/tomboy-ngQt6-0.40-1.x86_64.rpm) and allow Software Installer to install it for you but I found it occasionally generated an error that you don't get to see ! Try it by all means but if you don't find your tomboy-ng installed or upgraded, then revert to old fashioned way, download the file, save it, and use a command a bit like this -
+Then, you can just click on the appropriate tomboy rpm link  [GTK2 32bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.41/tomboy-ng-0.41-1.i686.rpm) , [GTK2 64bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.41/tomboy-ng-0.41-1.x86_64.rpm) ,  [Qt5 64bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.41/tomboy-ngQt5-0.41-1.x86_64.rpm) or  [Qt6 64bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.41/tomboy-ngQt6-0.41-1.x86_64.rpm) and allow Software Installer to install it for you but I found it occasionally generated an error that you don't get to see ! Try it by all means but if you don't find your tomboy-ng installed or upgraded, then revert to old fashioned way, download the file, save it, and use a command a bit like this -
 
 
 
-    sudo -c "yum localinstall ./tomboy-ng-0.40-1.x86_64.rpm" [enter]
+    sudo -c "yum localinstall ./tomboy-ng-0.41-1.x86_64.rpm" [enter]
 
 
    * **Mate, XFCE, KDE (ie Plasma) and Cinnamon** work fine.
@@ -269,13 +279,13 @@ To install, please download and save the file, then use the rpm command, note th
 
 **Raspberry PI**
 --------
-Users of the official Raspberry Pi OS (previously know as Raspbian) can now download a deb and install it using the apt commands mentioned above.
+Users of the official Raspberry Pi OS (previously know as Raspbian) or, better still, other deb based Linux Distros made for Raspberry Pi, can now download a deb and install it using the apt commands mentioned above.
 
 
 
-If your Operating System is 32bit download [Qt5 32bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.40/tomboy-ng_0.40-0_armhf.deb)
+If your Operating System is 32bit download [Qt5 32bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.41/tomboy-ng_0.41-0_armhf.deb)
 
-If your Operating System is a 64bit download [gtk2 64bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.40/tomboy-ng_0.40-0_arm64.deb)
+If your Operating System is a 64bit download [gtk2 64bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.41/tomboy-ng_0.41-0_arm64.deb) or, recommended,  [Qt5 64bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.41/tomboy-ng_0.41-0_arm64Qt5.deb) I note that the official RasPi OS is using Wayland (even though its desktop is XFCe), the Qt5 version of tomboy-ng works least badly there. These problems do not exists in other Linux distributions.
 
 
 
