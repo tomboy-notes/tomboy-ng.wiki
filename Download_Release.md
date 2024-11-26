@@ -219,7 +219,7 @@ If you wish to sync to a SMB: network share, open that connection before configu
 
 **Arch and Manjaro**
 --------
-And other Linux Distributions that use the Arch, Pacman package system. I have made only a [GTK 64bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.40/tomboy-ng-0.41-1-x86_64.pkg.tar.zst) version and, recommended, a [Qt6 64bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.40/tomboy-ng-0.41-1-Qt6-x86_64.pkg.tar.zst] at this stage, could make other combinations if needed. Click the link, choose download and install with this command from ~/Downloads -
+And other Linux Distributions that use the Arch, Pacman package system. I have made only a [GTK 64bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.40/tomboy-ng-0.41-1-x86_64.pkg.tar.zst) version and, recommended, a [Qt6 64bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.40/tomboy-ng-0.41-1-Qt6-x86_64.pkg.tar.zst) at this stage, could make other combinations if needed. Click the link, choose download and install with this command from ~/Downloads -
 
 
 
