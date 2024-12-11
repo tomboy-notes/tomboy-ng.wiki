@@ -281,11 +281,11 @@ To install, please download and save the file, then use the rpm command, note th
 --------
 Users of the official Raspberry Pi OS (previously know as Raspbian) or, better still, other deb based Linux Distros made for Raspberry Pi, can now download a deb and install it using the apt commands mentioned above.
 
-
+These packages may work on other Linux ARM systems but they have NOT been tested.
 
 If your Operating System is 32bit download [Qt5 32bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.41/tomboy-ng_0.41-0_armhf.deb)
 
-If your Operating System is a 64bit download [gtk2 64bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.41/tomboy-ng_0.41-0_arm64.deb) or, recommended,  [Qt5 64bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.41/tomboy-ng_0.41-0_arm64Qt5.deb) I note that the official RasPi OS is using Wayland (even though its desktop is XFCe), the Qt5 version of tomboy-ng works least badly there. These problems do not exists in other Linux distributions.
+If your Operating System is a 64bit download [gtk2 64bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.41/tomboy-ng_0.41-1_arm64.deb) or, recommended,  [Qt5 64bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.41/tomboy-ng_0.41-1_arm64Qt5.deb) I note that the official RasPi OS is using Wayland (even though its desktop is XFCe), the Qt5 version of tomboy-ng works least badly there. These problems do not exists in other Linux distributions.
 
 
 
