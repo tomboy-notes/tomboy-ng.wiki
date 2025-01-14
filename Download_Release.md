@@ -28,7 +28,7 @@ Downloads and information for specific platforms further down the page.
 
 
 **Release Notes**
-
+========
 
 
    * Allow --disableaccurateform switch for RasPiOS, this will prevent a small, non-responsive window appearing when you start tomboy-ng. Why ?  Ask the RasPiOS developers.
@@ -164,7 +164,7 @@ For GTK based distributions that use .deb packages, do yourself a favour, instal
 
 **Ubuntu**
 --------
-Ubuntu 24.04 has tomboy-ng v0.39 but v0.41 fixes some important bugs and has a few new minor features.
+Ubuntu 24.04 has tomboy-ng v0.39 but v0.42 fixes some important bugs and has a few new minor features.
 
 
 
