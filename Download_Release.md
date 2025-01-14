@@ -27,7 +27,7 @@ Downloads and information for specific platforms further down the page.
 
 
 
-   * **Release Notes**
+**Release Notes**
 
 
 
