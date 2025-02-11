@@ -125,6 +125,19 @@ Willing to play a bit, maybe. Github keeps every revision of your notes it has s
 
 **I get a message about OpenSSL InOut Error when trying to Sync**
 --------
+**DRAFT** - You should be using openssl 3 or greater. Earlier versions may be rejected by Github as unsafe, possibly quite rightly so.
+
+On my **Windows** box, I use ssl libraries from https://wiki.overbyte.eu/wiki/index.php/ICS_Download#Download_OpenSSL_Binaries . This site is mentioned (but not guaranteed) on the OpenSSL website, has existed, apparently, securely for some considerable time. I suggest the libraries from there are both safe and effective. Download the most recent version of the '3' series, unzip and copy (for 64bit systems) \x64\bin\\*.dll into the same directory that your tomboy-ng.exe file lives in. 
+
+Or, better still, can you consider updating your system wide openssl install if you are confident something else is not dependent on old protocols. 
+
+Note that while built for use with Delphi components, these are general purpose OpenSSL libraries.
+
+**Linux** users will have (hopefully) current OpenSSL supplied and updated (and, to some extent, guaranteed) by their distro. A compiler bug requires that users of tomboy-ng earlier than 0.40 also install the ssl-dev package (it is trivial).
+
+**MacOS** user will probably be getting their OpenSSL from one of the recognised third party package managers, just keep it up to date.
+
+**LEGACY CONTENT, remove when above confirmed.**
 tomboy-ng uses openSSL to connect to github and transfer files. Windows users may not have openSSL installed system wide (or have an old version installed). You will need to download current OpenSSL libraries, I suggest you get them from the Indy people, https://indy.fulgan.com/SSL/ - they are tested and keep up to date. Extract the two DLL files and put them in the same directory as the tomboy-ng binary, in my case thats c:\Program Files\tomboy-ng
 
 If you have your own favourite OpenSSL libraries, try then in the tomboy-ng binary directory if you prefer.
