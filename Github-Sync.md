@@ -127,7 +127,7 @@ Willing to play a bit, maybe. Github keeps every revision of your notes it has s
 --------
 **DRAFT** - You should be using openssl 3 or greater. Earlier versions may be rejected by Github as unsafe, possibly quite rightly so.
 
-On my **Windows** box, I use ssl libraries from https://wiki.overbyte.eu/wiki/index.php/ICS_Download#Download_OpenSSL_Binaries . This site is mentioned (but not guaranteed) on the OpenSSL website, has existed, apparently, securely for some considerable time. I suggest the libraries from there are both safe and effective. Download the most recent version of the '3' series, unzip and copy (for 64bit systems) \x64\bin\\*.dll into the same directory that your tomboy-ng.exe file lives in. 
+On my **Windows** box, I use ssl libraries from https://wiki.overbyte.eu/wiki/index.php/ICS_Download#Download_OpenSSL_Binaries . This site is mentioned (but not guaranteed) on the OpenSSL website, has existed, apparently, securely for some considerable time. I suggest the libraries from there are both safe and effective. Download the most recent version of the '3' series, unzip and copy (for 64bit systems) \x64\bin\\*.dll or, in later packages, just *.dll, into the same directory that your tomboy-ng.exe file lives in. 
 
 Or, better still, can you consider updating your system wide openssl install if you are confident something else is not dependent on old protocols. 
 
