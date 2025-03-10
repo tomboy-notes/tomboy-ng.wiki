@@ -87,13 +87,17 @@ Tested and built on an Intel based Mac Monterey but Apple Silicon (aka aarch64) 
 
 
 
+On macOS 15 and later, it has become even harder to launch non-codesigned installers and applications. Here's an explanation of what you have to do: https://www.idownloadblog.com/2024/08/07/apple-macos-sequoia-gatekeeper-change-install-unsigned-apps-mac/ . I'd like to point out that a malware writer, who stands to make a lot of money from his project, is quite likely to pay Apple a signing fee. On the other hand, I make no money from this project and cannot justify paying an arbitrary fee to Apple.
+
+
+
 This is a "Universal Package", will install on both Intel based and ARM64 based systems.
 
 
 
 **Linux**
 ========
-Linux users need to be a bit careful about which version they download. With quite a range of Distributions,  Desktops, 32bit and 64bit and GTK2 v. Qt5 v. Qt6 to cater for, its not easy ! The Qt5 version requires Qt5.12 (preferably Qt5.15) or later and 64bit. The GTK version, needs GTK2, pre installed on most Distros at present.
+Linux users need to be a bit careful about which version they download. With quite a range of Distributions,  Desktops, 32bit and 64bit and GTK2 v. Qt5 v. Qt6 to cater for, its not easy ! The Qt5 version requires Qt5.12 (preferably Qt5.15) or later and 64bit. The GTK version, needs GTK2, pre installed on many Distros at present.
 
 
 
@@ -246,11 +250,11 @@ If you wish to sync to a SMB: network share, open that connection before configu
 
 **Arch and Manjaro**
 --------
-And other Linux Distributions that use the Arch, Pacman package system. I have made only a [GTK 64bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.42/tomboy-ng-0.42-2-x86_64.pkg.tar.zst) version and, recommended, a [Qt6 64bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.42/tomboy-ng-0.42-1-Qt6-x86_64.pkg.tar.zst) at this stage, could make other combinations if needed. Click the link, choose download and install with this command from ~/Downloads -
+And other Linux Distributions that use the Arch, Pacman package system. I have made only a [GTK 64bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.42/tomboy-ng-0.42-2-x86_64.pkg.tar.zst) version and, recommended, a [Qt6 64bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.42/tomboy-ng-0.42-1-Qt6-x86_64.pkg.tar.zst) at this stage, could make other combinations if needed. Click the link, choose download and install with this command (eg) from ~/Downloads -
 
 
 
-sudo pacman -U ./tomboy-ng-0.42-2-x86_64.pkg.tar.zst
+sudo pacman -U ./tomboy-ng-0.42-1-Qt6-x86_64.pkg.tar.zst
 
 
 
