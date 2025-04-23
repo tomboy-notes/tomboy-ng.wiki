@@ -30,6 +30,7 @@ Downloads and information for specific platforms further down the page.
 **Release Notes**
 ========
 
+Note that the MacOS version has been updated, 23rd April, 2025 to deal with a bug, #328, that caused a double space issue.
 
    * Allow --disableaccurateform switch for RasPiOS, this will prevent a small, non-responsive window appearing when you start tomboy-ng. Why ?  Ask the RasPiOS developers.
 
@@ -83,9 +84,9 @@ Tested on 32bit Windows Vista and 64bit Windows 10 and 11.  Windows users should
 
 **MacOS**
 --------
-Tested and built on an Intel based Mac Monterey but Apple Silicon (aka aarch64) is now also directly supported. Use (https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.42/tomboy-ng64_0.42.dmg). Install by double clicking the .dmg file and drag the tomboy-ng icon into the nearby Applications Folder. Because I don't pay a fee to Apple, first time users will need to control click (that is, hold the Control Key down and click) the tomboy-ng icon in Applications and select "Open".
+Tested and built on an Intel based Mac Monterey but Apple Silicon (aka aarch64) is now also directly supported. Use (https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.42/tomboy-ng64_0.42a.dmg). Install by double clicking the .dmg file and drag the tomboy-ng icon into the nearby Applications Folder. Because I don't pay a fee to Apple, first time users will need to control click (that is, hold the Control Key down and click) the tomboy-ng icon in Applications and select "Open".
 
-
+The letter 'a' in the package version number indicates a later bug fix, see #328
 
 On macOS 15 and later, it has become even harder to launch non-codesigned installers and applications. Here's an explanation of what you have to do: https://www.idownloadblog.com/2024/08/07/apple-macos-sequoia-gatekeeper-change-install-unsigned-apps-mac/ . I'd like to point out that a malware writer, who stands to make a lot of money from his project, is quite likely to pay Apple a signing fee. On the other hand, I make no money from this project and cannot justify paying an arbitrary fee to Apple.
 
