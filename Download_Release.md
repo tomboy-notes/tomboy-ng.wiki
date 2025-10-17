@@ -10,6 +10,7 @@ Download_Release
 <sub>Don't edit this file, its generated from Releases.note in doc dir, converted to md and processed by releasepage tool.</sub>
 
 
+If you are feeling brave, there is a **beta release** with a few bug fixes and a couple of new features https://github.com/tomboy-notes/tomboy-ng/releases
 
 Downloads and information for specific platforms further down the page.
 
