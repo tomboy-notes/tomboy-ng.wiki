@@ -37,7 +37,7 @@ Downloads and information for specific platforms further down the page.
 
    * On Linux, an experimental GTK3 release, I have been using it for several months.
 
-   * On all platforms, support for Misty, a new, web based Sync Server. Not packaged with tomboy-ng but available from its github page. Sync between different machines running tomboy-ng. At this stage, no on-line reading or editing of notes.
+   * On all platforms, support for [Misty](https://github.com/tomboy-notes/tomboy-ng/wiki/Misty\_Sync.md), a new, web based Sync Server. Not packaged with tomboy-ng but available from its github page. Sync between different machines running tomboy-ng. At this stage, no on-line reading or editing of notes. Download Misty as a zip from - [Linux x86\_64, Intel or Amd](https://github.com/tomboy-notes/tomboy-ng/releases/download/0.43/MistyReleaseX86\_64.zip) or [Raspberry Pi aarch64](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.43/MistyReleaseRasPi64.zip) or [Raspberry Pi armhf 32bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.43/MistyReleaseRasPi32.zip) or [Windows 64 bit](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.43/MistyReleaseWin64.zip).
 
    * A number of bug fixes including : Qt versions now internally forced to use xcb to avoid Wayland problems; strikethrough fix; better triple click operation.
 
@@ -150,6 +150,12 @@ x86\_64 64 bit  -  [Qt5](https://github.com/tomboy-notes/tomboy-ng/releases/down
 **AppImage - most x86\_64 distros.**
 
 [Qt5](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.43/tomboy-ng-x86_64-Qt5.AppImage) and  [Qt6](https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.43/tomboy-ng-x86_64-Qt6.AppImage)
+
+
+
+Misty - a web based Sync Server, ideally suited to home networks.
+
+
 
 
 
